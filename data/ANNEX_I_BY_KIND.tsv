@@ -1,0 +1,1086 @@
+# One row per Annex I item. kind: substantial if the item is in data/ANNEX_I_FLAGGED.tsv; otherwise read from the conclusion of the item's Formal line (the record's formal field). The conclusion is the text after the last implication (⟹, =>, implies, then) outside brackets, with any leading clause that starts with ∀, for, if, given or let removed up to the last colon outside brackets (or else the first comma), a trailing "where" clause removed, and only its first conjunct kept. In this order: existence if the conclusion starts with ∃ or "there is"; measurability, continuity or integrability if it names one of these (or a.e., summable); finiteness or cardinality if it names finiteness, a cardinality (# or card), countability or < ∞; otherwise by its first relation symbol outside brackets: positivity or nonvanishing for 0 < x, 0 ≤ x, x > 0, x ≥ 0, x ≠ 0; membership for ∈, ∉, ⊆, ⊂; inequality or bound for ≤, <, ≥, >; equality or identity for =, ⟺, ≡; other for another symbol (∣, ≢); without a symbol, the same classes by words (positive, nonzero; lies in; at most, at least; equals, exactly, iff); otherwise other. The kind describes the form of the conclusion, not the difficulty of the step. record_ids: the records whose annex_i is this item.
+item_id	kind	record_ids
+A0001	positivity or nonvanishing	grh:lambdaClass_nonneg_and_abs_le
+A0002	inequality or bound	grh:abs_lambdaSum_exp_le
+A0003	inequality or bound	grh:Parameters.lt_d
+A0004	other	grh:Parameters.pow_d_ne_neg_one
+A0005	inequality or bound	grh:Parameters.thirteen_le_of_chiK_ne_one
+A0006	equality or identity	grh:Parameters.algHom_eq_of_mk_eq
+A0007	equality or identity	grh:Parameters.phi_algebraMap
+A0008	equality or identity	grh:Parameters.expand_pow_cyclotomic
+A0009	equality or identity	grh:Parameters.expand_towerDeg_cyclotomic
+A0010	finiteness or cardinality	grh:Parameters.card_infinitePlace_E
+A0011	finiteness or cardinality	grh:Parameters.card_placeClass_eq
+A0012	other	grh:Parameters.isPrimitiveRoot_zeta
+A0013	equality or identity	grh:Parameters.phi_mul
+A0014	equality or identity	grh:Parameters.star_ζ
+A0015	equality or identity	grh:Parameters.galOfPlace_zeta
+A0016	other	grh:Parameters.two_pow_dvd_N₁
+A0017	equality or identity	grh:Parameters.placeOfInt_pow
+A0018	equality or identity	grh:Parameters.placeClass_placeOfInt
+A0019	equality or identity	grh:Parameters.galOfPlace_placeOfInt_zeta
+A0020	equality or identity	grh:Parameters.placePerm_spec
+A0021	existence	grh:Parameters.exists_zeta_pow_eq
+A0022	equality or identity	grh:Parameters.prod_phi_eq_norm
+A0023	equality or identity	grh:Parameters.coe_zetaInt
+A0024	other	grh:Parameters.isPrimitiveRoot_zetaInt
+A0025	equality or identity	grh:Parameters.star_zetaInt_pow_mul
+A0026	other	grh:Parameters.irreducible_cyclotomic
+A0027	existence	grh:Parameters.exists_smul_eq_or_star
+A0028	membership	grh:Parameters.mem_smul
+A0029	other	grh:Parameters.relDifferentGen_ne_zero
+A0030	inequality or bound	grh:Data.c_ge
+A0031	inequality or bound	grh:Data.hasLogUpper_of_le
+A0032	inequality or bound	grh:Data.hasLogLower_of_le
+A0033	inequality or bound	grh:Data.lt_of_hasLogBound
+A0034	inequality or bound	grh:Data.nat_lt_of_hasLogBound
+A0035	inequality or bound	grh:Data.nat_le_of_hasLogBound
+A0036	positivity or nonvanishing	grh:Data.HasLogBound.pos
+A0037	other	grh:Data.HasLogBound.of_mem_Icc
+A0038	inequality or bound	grh:Data.hasLogUpper_of_abs_le
+A0039	inequality or bound	grh:Data.hasLogUpper_of_le_of_nonneg
+A0040	other	grh:Parameters.N₁_mul_d_dvd_M_omega
+A0041	equality or identity	grh:span_piGBar
+A0042	inequality or bound	grh:Data.roundUp_mem_Icc
+A0043	inequality or bound	grh:Data.hundred_mul_m_le_k
+A0044	positivity or nonvanishing	grh:Data.k_pos
+A0045	other	grh:Data.n_mono
+A0046	inequality or bound	grh:Data.r_add_six_le_t
+A0047	inequality or bound	grh:Data.k_add_t_add_one_le_h₂
+A0048	inequality or bound	grh:Data.nominalWeight_mem_Icc
+A0049	positivity or nonvanishing	grh:Data.nominalWeight_nonneg
+A0050	inequality or bound	grh:Data.nominalWeight_add_le
+A0051	inequality or bound	grh:Data.nominalWeight_le_w_sub
+A0052	inequality or bound	grh:Data.w_le_nominalWeight_add
+A0053	inequality or bound	grh:Data.w_le_two_mul_b
+A0054	equality or identity	grh:Data.v_N_eq_exp_neg_one
+A0055	equality or identity	grh:Data.intValuation_pi
+A0056	equality or identity	grh:Parameters.c₀InE
+A0057	membership	grh:Parameters.sqrtNegDInE
+A0058	equality or identity	grh:Parameters.star_sqrtNegDInE
+A0059	other	grh:Parameters.sqrtNegDInE_dvd
+A0060	equality or identity	grh:Parameters.c₀InE_mul_one_sub
+A0061	equality or identity	grh:Parameters.star_c₀InE
+A0062	membership	grh:Parameters.cycloConductor_mem_different
+A0063	inequality or bound	grh:Data.le_m
+A0064	inequality or bound	grh:Data.k_le_r
+A0065	other	grh:Data.k_even
+A0066	other	grh:Data.t_odd
+A0067	other	grh:Parameters.not_dvd_N₁_mul_d_of_modEq_one
+A0068	equality or identity	grh:Parameters.frobElem_eq_one
+A0069	other	grh:Parameters.smul_ne_star
+A0070	equality or identity	grh:Parameters.smul_eq_self_iff_eq_one
+A0071	equality or identity	grh:Parameters.q_eq_of_modEq_one
+A0072	membership	grh:Parameters.star_mem_iff
+A0073	equality or identity	grh:Parameters.intValuation_eq_of_mul_star
+A0074	existence	grh:Parameters.nonempty_infinitePlace_equiv_finPlace
+A0075	finiteness or cardinality	grh:Data.card_X₀
+A0076	equality or identity	grh:Data.decrPosition_paramW
+A0077	other	grh:IndexDvd.trans
+A0078	equality or identity	grh:Parameters.valuation_map_relDifferentGen
+A0079	membership	grh:Parameters.inv_α_mem
+A0080	equality or identity	grh:Parameters.v_alpha_mul_relDifferentGen
+A0081	membership	grh:Parameters.N₁_mul_α_mem
+A0082	equality or identity	grh:Data.exists_last_stage_map
+A0083	finiteness or cardinality	grh:Data.isLiftWeight_kappa
+A0084	existence	grh:exists_norm_eq_inv_pow_bounds
+A0085	inequality or bound	grh:Parameters.norm_periodFactor_mul_conj_le_one
+A0086	equality or identity	grh:Parameters.norm_iota_periodFactor_eq_one
+A0087	membership	grh:Parameters.herm_mem_quadInt
+A0088	equality or identity	grh:Parameters.norm_finMultiplier_eq_one
+A0089	equality or identity	grh:Data.valuation_shift_const_eq_ideleA_norm
+A0090	other	grh:Data.isStd_spaceY
+A0091	other	grh:Parameters.latticeModule_cmCurve
+A0092	other	grh:coverMultiplicity_smul
+A0093	other	grh:IsAdmissibleComb.of_sum
+A0094	other	grh:IsAdmissibleComb.single
+A0095	equality or identity	grh:IsAdmissibleComb.smul
+A0096	equality or identity	grh:IsAdmissibleComb.of_eq_isOfFinOrder_smul
+A0097	other	grh:IsAdmissibleComb.pure
+A0098	other	grh:IsAdmissibleComb.normUnit_smul
+A0099	other	grh:Data.isGeneric_unfoldStage
+A0100	other	grh:Grading.hasNearLines_zero
+A0101	finiteness or cardinality	grh:zeroTermFin_spec
+A0102	equality or identity	grh:zeroTermFin_finHeisOp_finFrameVector
+A0103	equality or identity	grh:ArrowPair.arrowTensor_finEval
+A0104	other	grh:Data.isAdmissibleEval_pairEvalY
+A0105	equality or identity	grh:Data.evaluatedDatum_out
+A0106	equality or identity	grh:IsSplitLevel.LiftLaw.eq_zero_of_smul_invariant
+A0107	other	grh:Data.classAut_columnLevel_eq_bot
+A0108	inequality or bound	grh:Data.sum_height_mul_kappa_le
+A0109	other	grh:Data.not_isChosen_of_N_mem
+A0110	membership	grh:Data.mem_columnLevel
+A0111	membership	grh:Data.scalarFin_centralGen_mem
+A0112	other	grh:Data.piIdele_spec
+A0113	inequality or bound	grh:Data.finrank_ker_one_sub_centralGen_le
+A0114	other	grh:HasType.prod
+A0115	finiteness or cardinality	grh:IndexDvd.sup
+A0116	other	grh:IndexDvd.comp
+A0117	inequality or bound	grh:Data.le_loss
+A0118	finiteness or cardinality	grh:Data.card_chosenPlace
+A0119	other	grh:Data.isChosen_star_iff
+A0120	other	grh:Data.card_GL_dvd_chosenGroupOrder
+A0121	other	grh:Data.isConjApart_chosen
+A0122	equality or identity	grh:Data.range_chosen
+A0123	other	grh:Data.IsChosen.not_star
+A0124	equality or identity	grh:Filling.eq_one_of_reduceAt_eq_one
+A0125	equality or identity	grh:Parameters.intValuation_p
+A0126	other	grh:Parameters.not_dvd_N₁_mul_d_of_inert
+A0127	equality or identity	grh:Parameters.smul_eq_iff_inert
+A0128	equality or identity	grh:Parameters.smul_eq_star_iff_inert
+A0129	equality or identity	grh:Parameters.q_eq_inert
+A0130	other	grh:Parameters.isCoprime_N₀_of_not_dvd
+A0131	equality or identity	grh:Parameters.frob_ext
+A0132	equality or identity	grh:Parameters.frob_iff_eq_frobElem_pow
+A0133	equality or identity	grh:Parameters.smul_eq_iff_exists_frobElem_pow
+A0134	equality or identity	grh:Parameters.q_eq_pow
+A0135	membership	grh:Parameters.natCast_notMem_sq
+A0136	membership	grh:Data.principalLevel_le_chosenLevel
+A0137	inequality or bound	grh:TwistingData.degree_le_of_coeff_frobOperator
+A0138	membership	grh:TwistingData.X_mem_gaussFiltration
+A0139	membership	grh:aeval_sub_mem_of_gaussFiltration
+A0140	finiteness or cardinality	grh:TwistingData.card_le_finrank_translatesIn
+A0141	other	grh:TwistingData.p_dvd_cj_frobenius_sub
+A0142	other	grh:TwistingData.frobenius_pow_congr
+A0143	other	grh:ClassMean.map_C_mul_mul_C
+A0144	membership	grh:Data.mem_chosenLevel_of_supportedOn
+A0145	other	grh:Data.isSplitLevel_piPlaces
+A0146	membership	grh:Data.principalLevel_le_columnLevel
+A0147	other	grh:Data.isLevel_columnLevel
+A0148	membership	grh:Data.IsMarked.maxCompactAt_le_columnLevel
+A0149	membership	grh:Data.levelY_le_chosenLevel
+A0150	other	grh:Data.charUnramifiedAt_rankTwist_of_N_mem
+A0151	equality or identity	grh:Filling.classSum_eq_sum
+A0152	other	grh:isUnimodular_latMiddleGram
+A0153	equality or identity	grh:gram_besselLatticeBasis
+A0154	equality or identity	grh:Filling.tailVector_evalPlaces
+A0155	equality or identity	grh:form_tailVector
+A0156	other	grh:Filling.Fits.mem_unipotent_iff
+A0157	equality or identity	grh:Filling.Fits.adelicToFin_adelicEquiv_inclX
+A0158	equality or identity	grh:Filling.Fits.finiteEquiv_inclX
+A0159	equality or identity	grh:Filling.Fits.adelicToInf_inclX
+A0160	equality or identity	grh:Data.columnLevel_zero_eq_comap
+A0161	equality or identity	grh:IntegralPlace.md_evalPlaces_rpow_half
+A0162	membership	grh:Filling.IsFillingLevel.mem_principalLevel_iff
+A0163	membership	grh:Filling.IsFillingLevel.reduction_eq_iff
+A0164	other	grh:Filling.eventually_mem_integralOff
+A0165	other	grh:Filling.eventually_isIntegralOff
+A0166	existence	grh:Filling.exists_places_integralOff
+A0167	existence	grh:Filling.exists_toPlaces_eq
+A0168	membership	grh:Filling.mem_unitaryLevel_iff
+A0169	membership	grh:Filling.mem_latStabilizer_iff
+A0170	other	grh:Filling.isIntMatrix_middleBaseChange_mul
+A0171	equality or identity	grh:Filling.forall_inclHFin_sub_one_iff
+A0172	other	grh:Filling.isIntMatrix_scaleAt_sub_one
+A0173	membership	grh:Filling.inclHFin_mem_latStabilizer
+A0174	equality or identity	grh:Filling.reduction_inclHFin_eq_one_iff
+A0175	equality or identity	grh:Filling.card_resField_eq_levelPrime
+A0176	equality or identity	grh:Filling.intGL_map_reduceAboveG
+A0177	finiteness or cardinality	grh:Filling.gIdele_val
+A0178	membership	grh:Filling.gIdele_mem
+A0179	equality or identity	grh:Filling.forall_selfDualChar_mul_eq_one_iff
+A0180	equality or identity	grh:Filling.selfDualChar_eq_one_of_mem
+A0181	membership	grh:Filling.inv_gIdele_smul_mem_iff
+A0182	equality or identity	grh:Filling.principalLevel_eq_unitaryLevel
+A0183	membership	grh:Membership.mem.map_mem_unitriangularOn
+A0184	membership	grh:Filling.toLatBasis_mem_besselU
+A0185	membership	grh:Filling.ratToFin_mem_besselU
+A0186	membership	grh:Filling.inclHFin_mem_besselH
+A0187	finiteness or cardinality	grh:Filling.range_inclHFin
+A0188	equality or identity	grh:Filling.ratToFin_toBesselH
+A0189	equality or identity	grh:Filling.coe_termPosition
+A0190	membership	grh:Membership.mem.termPosition_mem_besselU
+A0191	other	grh:Filling.termsOver.mul
+A0192	equality or identity	grh:Filling.simpleRootSum_adelicToFin
+A0193	equality or identity	grh:Filling.norm_selfDualChar
+A0194	membership	grh:Membership.mem.ratToInf_mem_unitriangularOn
+A0195	equality or identity	grh:Filling.besselFn_adelicToInf_mul
+A0196	equality or identity	grh:Filling.besselFn_ratToInf_mul
+A0197	equality or identity	grh:Filling.map_splitGram_ratMiddle
+A0198	equality or identity	grh:Filling.adelicToInf_apply
+A0199	equality or identity	grh:Filling.ratToInf_apply
+A0200	equality or identity	grh:Filling.coe_ratToFin
+A0201	positivity or nonvanishing	grh:Filling.varpi_ne_zero
+A0202	existence	grh:IntegralPlace.exists_besselU_of_phase_ne_zero
+A0203	equality or identity	grh:IntegralPlace.phase_besselS_mul
+A0204	equality or identity	grh:IntegralPlace.phase_mul_of_mem_unitaryLevel
+A0205	equality or identity	grh:IntegralPlace.phase_besselU_mul
+A0206	existence	grh:Filling.exists_step_function
+A0207	measurability, continuity or integrability	grh:IntegralPlace.IsStdLevel.continuous_topKernel
+A0208	equality or identity	grh:Filling.Fits.adelicEquiv_ratEquiv
+A0209	equality or identity	grh:Filling.Fits.realHomeo_mul
+A0210	equality or identity	grh:Filling.Fits.finiteEquiv_eq_adelicToFin
+A0211	equality or identity	grh:Filling.Fits.reduction_finiteEquiv_iff
+A0212	membership	grh:Filling.Fits.mem_stdPrincipalLevel_iff
+A0213	inequality or bound	grh:Filling.enorm_amplitude_le
+A0214	finiteness or cardinality	grh:Filling.finite_classUnip_inter_compact
+A0215	measurability, continuity or integrability	grh:Filling.continuous_besselKernel
+A0216	equality or identity	grh:Filling.enorm_besselKernel
+A0217	equality or identity	grh:Filling.IsFillingLevel.psi_simpleRootSum_eq_unipotentChar
+A0218	equality or identity	grh:Filling.IsFillingLevel.md_g
+A0219	equality or identity	grh:Filling.IsFillingLevel.g_pow_mul_unipotentMass
+A0220	finiteness or cardinality	grh:Filling.IsFillingLevel.card_reducedImage_mul
+A0221	equality or identity	grh:Filling.card_reducedImage_besselS
+A0222	equality or identity	grh:IntegralPlace.IsStdLevel.ascConv_unitaryLevel
+A0223	equality or identity	grh:IntegralPlace.IsStdLevel.unfold_besselU
+A0224	positivity or nonvanishing	grh:Filling.frameScaleSq_pos
+A0225	positivity or nonvanishing	grh:Filling.frameScaleProd_pos
+A0226	positivity or nonvanishing	grh:Filling.unipCovolume_pos
+A0227	existence	grh:Filling.Fits.tsum_cutBessel_le
+A0228	equality or identity	grh:Filling.Fits.cutBessel_ratEquiv_mul
+A0229	equality or identity	grh:Filling.Fits.tsum_cutBessel_classUnip
+A0230	equality or identity	grh:Filling.Fits.petersson_poincare
+A0231	equality or identity	grh:IntegralPlace.phase_eq
+A0232	equality or identity	grh:Filling.lintegral_classCutoff_eq_unipCovolume
+A0233	finiteness or cardinality	grh:Data.IsMarked.card_le
+A0234	equality or identity	grh:Data.IsMarked.not_dvd_gProd_mul_N
+A0235	membership	grh:Data.IsMarked.p_mem
+A0236	other	grh:Data.IsMarked.valuation_p
+A0237	other	grh:Data.IsMarked.star_ne
+A0238	finiteness or cardinality	grh:Shape.besselGraphMeasure_finiteOnCompacts
+A0239	other	grh:Shape.besselGraphMeasure_isMulRightInvariant
+A0240	membership	grh:besselGraph_fst_mem_besselS
+A0241	inequality or bound	grh:norm_weightMinors_sq_le_exp
+A0242	equality or identity	grh:dsCoeff_mul_eq_of_zero_weight_block
+A0243	inequality or bound	grh:norm_sq_add_re_trace_le
+A0244	equality or identity	grh:IsTwoFactor.phase_logOneAdd
+A0245	existence	grh:exists_unitary_sub_one_eq_inclMatrix
+A0246	other	grh:Level.isNear_mul_iff
+A0247	other	grh:Level.IsNear.of_floorGroup_mul
+A0248	measurability, continuity or integrability	grh:Level.measurableSet_isNear
+A0249	other	grh:Level.measurePreserving_mulVec_orbitPoint
+A0250	measurability, continuity or integrability	grh:Level.ae_floorMeasure_mem
+A0251	equality or identity	grh:Level.lintegral_floorMeasure_congr
+A0252	equality or identity	grh:Level.floorMeasure_top
+A0253	equality or identity	grh:Level.upperMeasure_eq_succ_mconv
+A0254	equality or identity	grh:Level.descConv_floorMeasure_succ
+A0255	equality or identity	grh:Level.lintegral_weylRatio_mul
+A0256	equality or identity	grh:Level.lintegral_floorMeasure_mul_right
+A0257	measurability, continuity or integrability	grh:Level.ae_stackMeasure_mem
+A0258	equality or identity	grh:Level.stackMeasure_mconv_dirac
+A0259	other	grh:Level.isMulRightInvariant_groupMeasure
+A0260	equality or identity	grh:Level.stackMeasure_zero_eq
+A0261	positivity or nonvanishing	grh:Level.stackMeasure_ne_zero
+A0262	equality or identity	grh:Level.lintegral_mul_left_eq_of_factor
+A0263	equality or identity	grh:Level.lintegral_stackMeasure_mul_left
+A0264	other	grh:Level.measurePreserving_orbitPoint
+A0265	equality or identity	grh:Level.stackMeasure_top
+A0266	other	grh:Size.mem_vecsOfSize_of_heisenbergElem
+A0267	measurability, continuity or integrability	grh:Gauge.measurableSet_vecsOfSize
+A0268	other	grh:Gauge.mem_vecsOfSize_of_floorBasis_mulVec
+A0269	inequality or bound	grh:Gauge.one_le_Lambda
+A0270	other	grh:Gauge.isCompact_hasMatSize
+A0271	equality or identity	grh:coe_weylRatio
+A0272	equality or identity	grh:weylRatio_inv
+A0273	finiteness or cardinality	grh:card_succ_le_floorOf
+A0274	other	grh:Size.IsHead.star_head
+A0275	membership	grh:Size.mem_ofSize_mono
+A0276	membership	grh:Size.sub_mem_ofSize
+A0277	other	grh:Size.HasMatSize.mono
+A0278	other	grh:Size.HasMatSize.one
+A0279	other	grh:Size.HasMatSize.sub
+A0280	membership	grh:Size.dotProduct_mem_ofSize
+A0281	other	grh:Size.HasMatSize.mulVec
+A0282	other	grh:Size.HasMatSize.mul
+A0283	membership	grh:Size.det_mem_ofSize
+A0284	membership	grh:Size.adjoint_apply_mem_ofSize
+A0285	other	grh:Size.HasMatSize.inv
+A0286	inequality or bound	grh:Level.upperMeasure_isNear_le
+A0287	equality or identity	grh:Level.floorValues_mul
+A0288	equality or identity	grh:Level.floorWeight_mul_left
+A0289	measurability, continuity or integrability	grh:Gauge.measurableSet_positionsOfSize
+A0290	existence	grh:Level.exists_ne_zero_of_pivotModulus
+A0291	measurability, continuity or integrability	grh:Level.IsPairingKernel.integrable_upperMeasure
+A0292	measurability, continuity or integrability	grh:Level.IsPairingKernel.upperPairing_eq_integral_succ
+A0293	inequality or bound	grh:Level.IsPairingKernel.enorm_upperPairing_le
+A0294	equality or identity	grh:Level.IsPairingKernel.upperPairing_invariant
+A0295	other	grh:Level.IsCut.isNear_of_ne_zero
+A0296	other	grh:Gauge.isPairingKernel_translatePairing
+A0297	equality or identity	grh:Gauge.isPairingKernel_self
+A0298	other	grh:Level.IsPairingKernel.weightedSquare_invariant_support
+A0299	other	grh:Level.IsPairingKernel.weightedSquareSum_invariant_support
+A0300	inequality or bound	grh:Level.enorm_floorForm_le
+A0301	inequality or bound	grh:Level.IsCut.formModulus_le_formMajorant
+A0302	existence	grh:exists_orthonormal_ker_lintegral_le
+A0303	other	grh:Gauge.hasMatSize_of_ne_zero
+A0304	inequality or bound	grh:RealPlaceSizes.ten_le
+A0305	other	grh:IsCutBessel.isCut_complexLevel
+A0306	equality or identity	grh:IsCutBessel.volumeExponent_eq
+A0307	finiteness or cardinality	grh:IsCutBessel.lintegral_formMajorant_ne_top
+A0308	other	grh:Filling.inCut_of_besselKernel_ne_zero
+A0309	equality or identity	grh:BesselSystem.orthonormal
+A0310	measurability, continuity or integrability	grh:IsCutBessel.continuous_sieveVector
+A0311	equality or identity	grh:Gauge.inner_besselCorrelation
+A0312	membership	grh:mem_openCell_iff
+A0313	measurability, continuity or integrability	grh:continuous_gramDiscReal
+A0314	other	grh:isOpen_openCell
+A0315	positivity or nonvanishing	grh:cornerDefect_pos
+A0316	equality or identity	grh:diagLast_sqrt_mul_inv
+A0317	equality or identity	grh:coe_gramSection
+A0318	equality or identity	grh:gramSection_eventuallyEq
+A0319	existence	grh:exists_eq_mul_gramSection_mul
+A0320	positivity or nonvanishing	grh:Shape.openCellConst_pos
+A0321	other	grh:Filling.isUnimodular_latMiddle
+A0322	equality or identity	grh:Filling.transpose_splitGram
+A0323	equality or identity	grh:Filling.map_splitGram_latMiddle
+A0324	other	grh:Level.IntermediateGroup.isOpen
+A0325	existence	grh:Level.IntermediateGroup.exists_coset
+A0326	equality or identity	grh:IntegralPlace.inv_md_eq_sqrt_genIndex_sq
+A0327	finiteness or cardinality	grh:IntegralPlace.IsStdLevel.groupMeasure_ne_top
+A0328	finiteness or cardinality	grh:IntegralPlace.IsStdLevel.massRatio_ne_zero_and_ne_top
+A0329	other	grh:IntegralPlace.IsStdLevel.isCut_besselVector
+A0330	inequality or bound	grh:IntegralPlace.IsStdLevel.pairingNorm_mul_le_massRatio
+A0331	equality or identity	grh:IntegralPlace.IsStdLevel.enorm_integral_phase_eq_upperPairing
+A0332	inequality or bound	grh:IntegralPlace.norm_phase_le_one
+A0333	membership	grh:IntegralPlace.unitaryLevel_le_unitaryLevel_one
+A0334	finiteness or cardinality	grh:Level.unipotentMass_ne_zero_and_ne_top
+A0335	existence	grh:Level.exists_of_inner_besselVector_ne_zero
+A0336	existence	grh:IntegralPlace.IsStdLevel.exists_close_of_inner_ne_zero
+A0337	existence	grh:IntegralPlace.IsStdLevel.exists_gauge_depth_of_ne_zero
+A0338	finiteness or cardinality	grh:IntegralPlace.IsStdLevel.lintegral_formMajorant_ne_top
+A0339	positivity or nonvanishing	grh:Filling.submoduleIndex_smul_ne_zero
+A0340	equality or identity	grh:Filling.finAdeleMat_conjTranspose
+A0341	equality or identity	grh:Filling.map_conjTranspose
+A0342	equality or identity	grh:Filling.mul_eq_zero_of_range_le_ker
+A0343	existence	grh:Filling.exists_basis_extend_ker
+A0344	equality or identity	grh:Filling.realFrameGram_ratToInf
+A0345	equality or identity	grh:Filling.det_submatrix_realFrameGram_ratToInf
+A0346	positivity or nonvanishing	grh:Filling.linkMetric_posDef
+A0347	positivity or nonvanishing	grh:Filling.det_gram_linkMetric_ne_zero
+A0348	equality or identity	grh:Filling.gram_linkMatrix_mul
+A0349	equality or identity	grh:Filling.framePair_last_eq_zFormPair_mul
+A0350	equality or identity	grh:SieveSystem.nonneg_and_lowerSemicontinuous
+A0351	equality or identity	grh:frameImage_one_mulVec
+A0352	equality or identity	grh:frameImage_mulVec
+A0353	existence	grh:exists_star_vecMul_eq
+A0354	equality or identity	grh:splitGram_mulVec
+A0355	membership	grh:isotropicFramePair_mulVec_eq_zero_iff
+A0356	membership	grh:mem_link
+A0357	equality or identity	grh:Filling.frameDisc_weylElem_mul
+A0358	other	grh:Filling.link_big_cell_eq_iff
+A0359	equality or identity	grh:Filling.det_paddedLeading
+A0360	equality or identity	grh:Filling.HasLevel.paddedLeading_mul_inv
+A0361	existence	grh:Filling.HasLevel.exists_shared_frame_vector
+A0362	equality or identity	grh:Filling.xRows_conjTranspose_mul_eq
+A0363	equality or identity	grh:Filling.frameVector_sub_eq_sum
+A0364	equality or identity	grh:Filling.hasCommonFlagVector_of_le
+A0365	existence	grh:Filling.HasLevel.exists_mem_link_termDisc_eq
+A0366	equality or identity	grh:Filling.eq_zero_of_ratMiddle_form_eq_zero
+A0367	other	grh:Filling.norm_sq_middle_part_eq
+A0368	equality or identity	grh:Filling.map_termDisc_eq_norm
+A0369	other	grh:Filling.hasLevel_last
+A0370	equality or identity	grh:Filling.gramDiscReal_realFrameGram_ratToInf
+A0371	other	grh:IsNormalForm.inv
+A0372	existence	grh:Filling.exists_frameImage_eq_of_isNormalForm
+A0373	other	grh:IsNormalForm.besselU_mul
+A0374	equality or identity	grh:Filling.link_besselU_mul
+A0375	equality or identity	grh:Filling.frameDisc_frameGram_besselU_mul
+A0376	other	grh:Filling.isStable_hasLevel
+A0377	other	grh:Filling.of_size_bounds
+A0378	equality or identity	grh:Filling.frameImage_mul
+A0379	equality or identity	grh:Filling.frameImage_mul_of_mem_besselU0
+A0380	equality or identity	grh:Filling.frameImage_inv_mul_eq_iff
+A0381	equality or identity	grh:Filling.star_mul_last_eq_of_frameImage_eq
+A0382	equality or identity	grh:Filling.frameProducts_mulVec_of_frameImage_eq
+A0383	membership	grh:Filling.ratToInf_mem_besselU0
+A0384	other	grh:Filling.mul_mem_boxedPoints_iff
+A0385	other	grh:Filling.termsOver.isIntMatrix_termPosition
+A0386	equality or identity	grh:Filling.classCoord_conj_splitGram
+A0387	finiteness or cardinality	grh:Filling.frameImage_termPosition
+A0388	finiteness or cardinality	grh:Filling.frameGram_termPosition
+A0389	other	grh:Filling.IsNear.mul_of_mem_besselU0
+A0390	membership	grh:Filling.mem_besselS_iff_frameImage
+A0391	equality or identity	grh:Filling.submoduleIndex_gIdele_smul
+A0392	finiteness or cardinality	grh:Filling.tsum_inv_index_pow_le_of_congr
+A0393	inequality or bound	grh:Filling.IsNear.norm_frameProducts_le
+A0394	inequality or bound	grh:Filling.IsNear.norm_map_leadingMinor_le
+A0395	other	grh:Filling.isIntegral_frameProducts
+A0396	inequality or bound	grh:norm_inner_J₁_le
+A0397	equality or identity	grh:realFrameGram_eq_inner
+A0398	equality or identity	grh:realFrameGram_mul_invariant
+A0399	equality or identity	grh:realFrameGram_eq_frameMatrix_mul
+A0400	inequality or bound	grh:norm_realFrameGram_le_mul
+A0401	other	grh:Filling.HasLevel.middle_shared_vector_le
+A0402	equality or identity	grh:Filling.col_eq_zero_of_norm_lt_one
+A0403	equality or identity	grh:Filling.IsLabelledTerm.eq_of_frameImage_eq
+A0404	existence	grh:Filling.HasLevel.exists_frameImage_toRows₂_eq_add
+A0405	other	grh:Filling.terms_of_class_spec
+A0406	existence	grh:Filling.exists_mem_classUnip
+A0407	equality or identity	grh:Filling.tsum_classCutoff_eq_one
+A0408	inequality or bound	grh:Filling.tsum_classCutoff_box_le
+A0409	existence	grh:Filling.exists_classUnip_mul_mem_boxedPoints
+A0410	equality or identity	grh:Filling.reduction_apply_congr
+A0411	existence	grh:Filling.exists_reduceAboveG_eq
+A0412	equality or identity	grh:exists_mem_besselU_eq_eichlerMap
+A0413	equality or identity	grh:Filling.tsum_integral_apply
+A0414	positivity or nonvanishing	grh:frameVolume_pos
+A0415	equality or identity	grh:frameX₀Part_unipotentOf_inv_mul
+A0416	positivity or nonvanishing	grh:Filling.HasLevel.minorNorm_pos
+A0417	positivity or nonvanishing	grh:Filling.besselDegree_pos
+A0418	equality or identity	grh:Filling.amplitudeSum_split
+A0419	inequality or bound	grh:Filling.energy_add_le
+A0420	equality or identity	grh:Filling.basisScale_besselFrame
+A0421	positivity or nonvanishing	grh:Filling.basisScale_ne_zero
+A0422	equality or identity	grh:Filling.gram_basisScaleGL
+A0423	equality or identity	grh:Filling.abs_kappa_eq
+A0424	finiteness or cardinality	grh:SieveSystem.pi
+A0425	equality or identity	grh:Filling.charOnPlaces_evalPlaces
+A0426	existence	grh:Filling.IsFillingLevel.exists_intermediateGroup_one_prime
+A0427	other	grh:Filling.IsFillingLevel.exists_intermediateGroup_lines
+A0428	existence	grh:Filling.IsFillingLevel.exists_finite_sieveSystem
+A0429	membership	grh:Filling.isStable_besselS
+A0430	equality or identity	grh:Filling.amplitudeSum_move
+A0431	equality or identity	grh:Filling.amplitudeSum_besselU_mul
+A0432	equality or identity	grh:Filling.besselFn_mul_of_mem_classUnip
+A0433	equality or identity	grh:Filling.besselKernel_besselU_mul
+A0434	equality or identity	grh:Filling.lintegral_classCutoff_mul_prod
+A0435	existence	grh:Filling.exists_besselU_approx
+A0436	equality or identity	grh:Filling.unipotentChar_eq_of_mem_principalLevel
+A0437	equality or identity	grh:Filling.eq_and_mem_classUnip_of_besselS
+A0438	existence	grh:Filling.exists_rat_approx_unipotentChar_eq
+A0439	existence	grh:Filling.exists_besselS_mem_termsOver
+A0440	equality or identity	grh:Filling.termsOver.eq_and_mem_classUnip₀
+A0441	membership	grh:besselU_dense
+A0442	inequality or bound	grh:Filling.sum_le_of_positive_type
+A0443	inequality or bound	grh:Data.finrank_rows_le_mass
+A0444	equality or identity	grh:Filling.coe_kappa
+A0445	inequality or bound	grh:IntegralPlace.IsStdLevel.le_stackMeasure_boxSet
+A0446	other	grh:IntegralPlace.IsStdLevel.isHaarMeasure_groupMeasure
+A0447	inequality or bound	grh:IntegralPlace.IsStdLevel.inv_two_pow_le_groupMeasure
+A0448	other	grh:Data.stdClassSum_carrierXi_eq_lineMultiplier
+A0449	inequality or bound	grh:inner_dyadSum
+A0450	existence	grh:exists_contDiff_witt
+A0451	existence	grh:exists_integrable_kernel_bound
+A0452	other	grh:Data.iotaPlus_adjoint_weightedChain
+A0453	equality or identity	grh:Data.gridLevelForms_eq_map_iotaPlus
+A0454	existence	grh:IntegralFrame.exists_stdRowDatum_eq_stdDatum
+A0455	equality or identity	grh:slice_zero_comp
+A0456	existence	grh:exists_rapid_with_realSlice
+A0457	existence	grh:exists_stdExchange_top
+A0458	equality or identity	grh:mul_firstCols
+A0459	membership	grh:matchingPairs.translate_mem
+A0460	measurability, continuity or integrability	grh:TameLocalChar.isClopen_primitive
+A0461	equality or identity	grh:partner_block
+A0462	equality or identity	grh:graphKernel_invLastRows_firstCols
+A0463	existence	grh:exists_eq_of_graphKernel_ne_zero
+A0464	equality or identity	grh:graphKernel_equivariant
+A0465	equality or identity	grh:inclMatrix_inl
+A0466	equality or identity	grh:sum_eq_sum_fromRows
+A0467	equality or identity	grh:sum_eq_sum_fromCols
+A0468	other	grh:injective_gl_inv_mul_mul
+A0469	existence	grh:exists_common_coset_reps
+A0470	existence	grh:exists_isEquivariantLift
+A0471	existence	grh:exists_isBaseAdapted
+A0472	equality or identity	grh:slice_zero_congr
+A0473	existence	grh:exists_stdExchange_removing_planes
+A0474	equality or identity	grh:thetaLarge_move
+A0475	equality or identity	grh:isForm_neg_iff_and_integral_neg
+A0476	other	grh:Data.isPrimitiveMulChar_of_isTameFor
+A0477	finiteness or cardinality	grh:Data.card_Y_le
+A0478	finiteness or cardinality	grh:Data.card_V
+A0479	finiteness or cardinality	grh:Data.card_filter_basisNumber
+A0480	finiteness or cardinality	grh:Data.card_neg_signsW
+A0481	other	grh:Data.isStd_gridSpace
+A0482	finiteness or cardinality	grh:Data.card_gridIndex_mod_two
+A0483	equality or identity	grh:Data.gridSigns_eq_one
+A0484	finiteness or cardinality	grh:Data.card_gridIndex_le
+A0485	equality or identity	grh:Data.card_neg_gridSigns_eq_sum
+A0486	other	grh:Data.isHCParam_Y
+A0487	other	grh:Data.varsigma_strictAnti
+A0488	inequality or bound	grh:Data.paramW_lt_iff
+A0489	other	grh:Data.fitsParams_auxPair
+A0490	other	grh:LValueData.fitsParams_auxPair
+A0491	inequality or bound	grh:Data.w_add_gap_le
+A0492	inequality or bound	grh:Data.abs_gridParam_le
+A0493	other	grh:Data.paramsCorrespond_first_arrow
+A0494	equality or identity	grh:IsEdgeFamily.exists_adjoint_first_arrow
+A0495	equality or identity	grh:Data.triNegEquiv_formRep
+A0496	equality or identity	grh:Data.diagonalPeriodForm_formRep
+A0497	inequality or bound	grh:Modulus.card_resRing_le
+A0498	equality or identity	grh:Data.formRep_legDescents_tupleAction
+A0499	equality or identity	grh:Data.diagonalPeriodForm_tupleAction
+A0500	equality or identity	grh:Data.places_modulus_eq_union
+A0501	other	grh:Data.isTameFor_of_hasWeight
+A0502	equality or identity	grh:Data.isTameFor_twistedChi
+A0503	positivity or nonvanishing	grh:Data.instNeZeroNatB₁
+A0504	equality or identity	grh:Data.gridModulus_one_ideal
+A0505	other	grh:Data.piGBar_dvd_gridLevelGen
+A0506	equality or identity	grh:Data.edgeCharProd_mul
+A0507	other	grh:Data.IsShortSum.bind
+A0508	inequality or bound	grh:Data.card_matrix_le_tupleBound
+A0509	existence	grh:Data.exists_isTidy_diagonalPeriodForm_eq
+A0510	equality or identity	grh:Data.legDescents_congr
+A0511	equality or identity	grh:Data.gridPathMap_congr
+A0512	equality or identity	grh:apply_eq_mul_of_formRep_one
+A0513	existence	grh:Data.triangleOrder_eq_mul_levelIndex
+A0514	membership	grh:Data.endLevel_le_principalLevel
+A0515	equality or identity	grh:Data.endBlockPoint
+A0516	other	grh:Data.endChain
+A0517	equality or identity	grh:integral_integral_sum_eq
+A0518	existence	grh:Data.gridPeriod_eq_endPeriod
+A0519	existence	grh:Data.endPeriod_mem
+A0520	equality or identity	grh:IsTriangle.weightedChain_descent
+A0521	equality or identity	grh:IsTriangle.eq_zero_of_weightedChain
+A0522	existence	grh:Data.stdLevelIndex_lastResLevel_eq
+A0523	equality or identity	grh:Data.inner_auxLift
+A0524	other	grh:Data.auxLift_injective_and_hasSum_inner
+A0525	equality or identity	grh:Data.auxLift_injective
+A0526	equality or identity	grh:Data.auxLift_principalRep
+A0527	other	grh:Data.exists_isSphericalWith_iota
+A0528	other	grh:AuxPair.heckePolyOnForms_testValue_eq_zero
+A0529	finiteness or cardinality	grh:Data.hasSum_inner_triLift
+A0530	finiteness or cardinality	grh:Data.inner_iotaAtLevel
+A0531	other	grh:Data.CostsSquares.of_norm_sq_eq_mul_card_zpow
+A0532	finiteness or cardinality	grh:Data.boxes_endWeightData_le
+A0533	equality or identity	grh:Data.entrySign_eq
+A0534	finiteness or cardinality	grh:Data.card_gridIndex
+A0535	equality or identity	grh:Data.card_neg_gridSigns
+A0536	equality or identity	grh:Data.gridSigns_zero
+A0537	equality or identity	grh:Data.gridDiagEquiv_spec
+A0538	other	grh:Data.hasGap_gridParam
+A0539	other	grh:isRapid_modKernel
+A0540	other	grh:Data.gridChar_hasWeight
+A0541	equality or identity	grh:Data.groupAlgAction_auxLift
+A0542	inequality or bound	grh:Data.rank_bounds_card_bigIndex
+A0543	finiteness or cardinality	grh:Data.two_mul_card_detIndex_add_le
+A0544	other	grh:Data.isPosFirstOrder_orderW
+A0545	inequality or bound	grh:Data.paramW_lt_of_orderW_lt
+A0546	existence	grh:Data.exists_isSteep
+A0547	inequality or bound	grh:Data.nStar_bounds
+A0548	equality or identity	grh:Data.conjHolWeight_eq_add_kernelWeight
+A0549	other	grh:Data.conjHolWeight_kernelWeight_bounds
+A0550	equality or identity	grh:Parameters.exists_algEquiv_norm_eq
+A0551	inequality or bound	grh:Data.GaugeLe.restrictToY_of_diag
+A0552	other	grh:DividedSplitting.reduceAt_liftMod_congruenceGroup
+A0553	existence	grh:DividedSplitting.exists_congruenceGroup_inv_eq_one_sub
+A0554	finiteness or cardinality	grh:Data.card_detIndex_add_bigCharExp
+A0555	equality or identity	grh:Data.toPoly_linePolyCoords
+A0556	inequality or bound	grh:HasWeightNormLe.prod
+A0557	inequality or bound	grh:Data.weylNormSq_restrictToY_le
+A0558	other	grh:Data.carrierChar_hasWeight
+A0559	membership	grh:obeyingCocycles.mem_selmerModule
+A0560	other	grh:coprime_q_of_isAuxiliary
+A0561	equality or identity	grh:IsColumn.eq_one_of_mem_inertiaAbove
+A0562	membership	grh:Lift.KummerChart.JumpLattice.kisinLocAinf_le_fracSpan
+A0563	other	grh:Lift.KummerChart.JumpLattice.phi_pow_mem_kisinLoc
+A0564	membership	grh:Lift.KummerChart.JumpLattice.frobE_smul_mem_kisinLocAinf_iff
+A0565	membership	grh:Lift.KummerChart.JumpLattice.frobEUnit_zpow_smul_mem_kisinLoc
+A0566	membership	grh:Lift.KummerChart.JumpLattice.Hom.wittMap_mem_kisinLocAinf
+A0567	membership	grh:Lift.KummerChart.JumpLattice.Hom.wittMap_mem_kisinLoc
+A0568	other	grh:Lift.KummerChart.JumpLattice.gal_smul_mem_kisinLocAinf
+A0569	other	grh:Lift.KummerChart.JumpLattice.mem_withExponents_of_mem_hodgeFil
+A0570	other	grh:Lift.KummerChart.JumpLattice.mem_withExponents_of_le
+A0571	membership	grh:Lift.KummerChart.JumpLattice.valueAt_mem_hodgeFil_of_mem_ainfLattice
+A0572	equality or identity	grh:Lift.KummerChart.JumpLattice.valueAt_smul_sub
+A0573	other	grh:Lift.KummerChart.JumpLattice.smul_sub_mem_withExponents
+A0574	other	grh:Lift.KummerChart.JumpLattice.span_kisinLoc
+A0575	equality or identity	grh:Lift.KummerChart.JumpLattice.coordRetract_sum
+A0576	equality or identity	grh:Lift.KummerChart.JumpLattice.coordRetract_of_mem_kisinLoc
+A0577	membership	grh:Lift.KummerChart.JumpLattice.valueAt_mem_valueField
+A0578	other	grh:Lift.KummerChart.JumpLattice.valueAt_coordRetract_sub_mem_hodgeFil
+A0579	membership	grh:Lift.KummerChart.JumpLattice.letterProj_mem_of_valueFieldPoints
+A0580	other	grh:Lift.KummerChart.JumpLattice.galMonoid_smul_localFieldOf
+A0581	membership	grh:Lift.KummerChart.PairingSide.constantAt_mem_locLetterPart
+A0582	membership	grh:Lift.KummerChart.PairingSide.kerWithExponents_le_deepElements
+A0583	equality or identity	grh:Lift.KummerChart.PairingSide.wittFst_inclKer
+A0584	equality or identity	grh:Lift.KummerChart.PairingSide.phi_pow_smul_constantAt
+A0585	inequality or bound	grh:Lift.KummerChart.JumpLattice.phi_pow_mem_withExponents
+A0586	other	grh:Lift.KummerChart.JumpLattice.letterProj_mem_withExponents
+A0587	equality or identity	grh:Lift.KummerChart.JumpLattice.cost_le_of_isUnramified
+A0588	membership	grh:Lift.KummerChart.PairingSide.Reaches.mem_of_stable
+A0589	membership	grh:Lift.KummerChart.PairingSide.smul_sub_mem_kerWithExponents
+A0590	equality or identity	grh:Lift.KummerChart.PairingSide.sub_mem_kerWithExponents_of_pointsOver
+A0591	other	grh:Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver
+A0592	equality or identity	grh:Lift.KummerChart.JumpLattice.wittPairing_letterProj_left
+A0593	other	grh:Lift.KummerChart.JumpLattice.wittPairing_mem_saturateBy
+A0594	other	grh:Lift.KummerChart.PairingSide.isSafe_sum
+A0595	other	grh:Lift.KummerChart.PairingSide.wittPairing_constantAt_and_thirdPairing
+A0596	membership	grh:Lift.KummerChart.JumpLattice.tau_pow_smul_mem_ainfLattice_of_chi
+A0597	other	grh:Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds
+A0598	membership	grh:mem_selmerZ1_of_mem_selmerModule
+A0599	equality or identity	grh:mul_weightedSum
+A0600	equality or identity	grh:AuxPair.heckePolyOnForms_eq_smul
+A0601	equality or identity	grh:IsSplitLevel.liftFn_eq_residueDatum
+A0602	other	grh:DescentsVanish.integral_sourceTerm_eq_zero
+A0603	substantial	grh:LValueData.map_trivialLift
+A0604	inequality or bound	grh:Data.IsFitFamily.heightLe_of_eq_zpow_mul
+A0605	existence	grh:Data.Pair.log_norm_map_norm_sq_trivialLift
+A0606	other	grh:Data.exists_isTameFor_costsSquares_one
+A0607	positivity or nonvanishing	grh:Data.Pair.intAlgPart_ne_zero
+A0608	positivity or nonvanishing	grh:Data.Pair.trivialLift_ne_zero
+A0609	equality or identity	grh:LValueData.trivialLift_eq_stdClassSum_translate
+A0610	finiteness or cardinality	grh:LevelPlaces.LevelForm.inner_eq_petersson
+A0611	equality or identity	grh:Data.card_𝔪
+A0612	existence	grh:Data.Pair.intAlgPart_eq_mul_L
+A0613	finiteness or cardinality	grh:AuxPair.lift_auxDatum_eq_lift_modDatum
+A0614	other	grh:Data.twist_one_spec
+A0615	other	grh:Data.TameChar.IsIntegralMeasure.norm_sq
+A0616	other	grh:LValueData.isLiftWeight
+A0617	other	grh:LValueData.a_hasWeight
+A0618	other	grh:LValueData.b_hasWeight
+A0619	other	grh:LValueData.kernelForm_invariant
+A0620	equality or identity	grh:LValueData.theta_pairWeil_fockDatum
+A0621	equality or identity	grh:LValueData.theta_eq_inner_kernelForm
+A0622	equality or identity	grh:Data.Pair.trivialLift_apply
+A0623	positivity or nonvanishing	grh:Data.Pair.ratio_ne_zero_and_real
+A0624	equality or identity	grh:LValueData.toPoly_eq_rename_harmonicPoly
+A0625	equality or identity	grh:LValueData.kernelForm_of_jetDeg_eq_zero
+A0626	equality or identity	grh:AuxPair.adjoint_theta_eq_formLift
+A0627	other	grh:LValueData.auxPair_lifts_trivialLift
+A0628	other	grh:Data.twistedChi_hasWeight
+A0629	other	grh:theta_pointForm
+A0630	membership	grh:Data.Pair.xiSum_mem
+A0631	equality or identity	grh:Data.Pair.smul_apply_xiSum
+A0632	equality or identity	grh:invAvatar_eq_of_artinMap_eq
+A0633	existence	grh:exists_tameChar_invAvatar_eq
+A0634	measurability, continuity or integrability	grh:Data.summable_localAsk
+A0635	measurability, continuity or integrability	grh:Filling.Fits.measurable_cutBessel
+A0636	measurability, continuity or integrability	grh:Filling.measurable_boxCutoff
+A0637	measurability, continuity or integrability	grh:Filling.measurable_schurWeight
+A0638	equality or identity	grh:linkMatrix_mulVec
+A0639	measurability, continuity or integrability	grh:continuous_tailVector
+A0640	equality or identity	grh:euclidean_enorm_sq_eq_sum
+A0641	other	grh:Data.notMem_piPlaces_of_ne
+A0642	other	grh:Data.projOn_translateDatum
+A0643	membership	grh:Data.IsGoodDatum.translateDatum_mem_standardData
+A0644	inequality or bound	grh:Data.norm_star_piG_le_one
+A0645	other	grh:IsShort.sub_translate
+A0646	positivity or nonvanishing	grh:Data.π_ne_zero
+A0647	membership	grh:Data.mem_piPlaces
+A0648	membership	grh:Data.p_mem_inducedPlace
+A0649	equality or identity	grh:Data.inducedPlace_mul
+A0650	membership	grh:Parameters.integralAfter.of_integral
+A0651	other	grh:Data.ne_d_of_placeClass_eq
+A0652	equality or identity	grh:Space.eq_zero_of_jetSeries_eq_zero
+A0653	equality or identity	grh:Parameters.norm_map_psi₀
+A0654	inequality or bound	grh:Parameters.norm_dataInner_le
+A0655	equality or identity	grh:Parameters.coe_trace_eq_sum
+A0656	other	grh:isProperMap_fst_besselPairHom
+A0657	other	grh:Data.isEigenform_of_hasHeckePolyAt
+A0658	inequality or bound	grh:inner_sum_sum_eq_card_mul
+A0659	equality or identity	grh:Lift.KummerChart.JumpLattice.valueAt_zero
+A0660	equality or identity	grh:Lift.KummerChart.PairingSide.stepBack_zero
+A0661	membership	grh:Data.norm_mul_gProd_pow_mem_modulus
+A0662	other	grh:Data.ideal_untwistedModulus_eq_span
+A0663	other	grh:sum_mem_integralAbove
+A0664	inequality or bound	grh:boxes_le_of_isHCParam
+A0665	existence	grh:exists_isHCParam_of_le
+A0666	finiteness or cardinality	grh:Data.iota_goodProjTranslate_apply
+A0667	other	grh:Data.negIndex_posRowIndex_spec
+A0668	equality or identity	grh:posBlockEmb_spec
+A0669	finiteness or cardinality	grh:realPairWeil_stackedDetProd
+A0670	other	grh:Data.goodForms_mem_rapidOfLevel
+A0671	inequality or bound	grh:one_le_maxOpNorm
+A0672	membership	grh:map_block_eq_blockGL
+A0673	membership	grh:levelModulus_ideal_le
+A0674	equality or identity	grh:places_levelModulus_false
+A0675	other	grh:liftMod_mem_supportedOn
+A0676	other	grh:atPlace_twistPlace_eq_one
+A0677	equality or identity	grh:genIdele_apply_of_notMem
+A0678	membership	grh:reduction_levelModulus_eq_zero_iff
+A0679	equality or identity	grh:DividedSplitting.genResidue_smul_eq_iff
+A0680	existence	grh:exists_det_fromCols
+A0681	equality or identity	grh:twoSidedSubst_firstColsCoord
+A0682	other	grh:mulVec_mem_weightedTranslations
+A0683	other	grh:star_mem_weightedTranslations
+A0684	other	grh:inv_xFin_mulVec_mem_of_spansLattice
+A0685	equality or identity	grh:inclX_mul_stringMap_mul_inclX_inv
+A0686	other	grh:Grading.IsAdaptedBasis.inv
+A0687	inequality or bound	grh:Grading.IsAdaptedBasis.ideleLogVal_le
+A0688	equality or identity	grh:Grading.IsAdaptedBasis.ideleLogVal_eq
+A0689	equality or identity	grh:isUnimodular_gradedLatticeBasis_gram
+A0690	finiteness or cardinality	grh:Data.projOnFinPart_pairTranslates
+A0691	finiteness or cardinality	grh:card_parabolic_blockNumber
+A0692	equality or identity	grh:LevelPlaces.ker_reductionK₀_eq
+A0693	finiteness or cardinality	grh:LevelPlaces.card_levelModulus_resRing
+A0694	finiteness or cardinality	grh:LevelPlaces.card_GL_levelModulus
+A0695	equality or identity	grh:Data.liftTamePart_eq_of_mem_Q
+A0696	equality or identity	grh:blockNumber_eq_zero
+A0697	other	grh:Data.hasWeight_liftChar
+A0698	finiteness or cardinality	grh:BlockIndex.card
+A0699	equality or identity	grh:Data.ite_odd_eq_sub_emod
+A0700	equality or identity	grh:Data.piGBar_mul_star
+A0701	positivity or nonvanishing	grh:Data.piGBar_ne_zero
+A0702	equality or identity	grh:Data.exists_cofactor
+A0703	equality or identity	grh:Data.isChosen_iff
+A0704	existence	grh:Data.finite_isChosen
+A0705	equality or identity	grh:Data.omega_eq_one_of_not_isChosen
+A0706	equality or identity	grh:Data.omega_zpow_mul_pow_eq_one
+A0707	other	grh:div_mem_integralAway
+A0708	membership	grh:localLevel_le_integralAbove_of_coprime
+A0709	equality or identity	grh:AutChar.HasWeight.norm_padic_det
+A0710	other	grh:Data.mem_ramified_of_mem_ramifiedColumns
+A0711	other	grh:Data.isSplitLevel_nonInducedPlaces
+A0712	membership	grh:Data.adeleExtension_map_diagN
+A0713	inequality or bound	grh:Data.lastColDatum_conj_ne_zero_iff
+A0714	membership	grh:Data.atPlaces_conj_mem_mirabolic
+A0715	existence	grh:IsSplitLevel.exists_inclGL_eq
+A0716	positivity or nonvanishing	grh:IsSplitLevel.lastColDatum_ne_zero
+A0717	equality or identity	grh:IsSplitLevel.liftFn_comp_eq_sum_smul
+A0718	equality or identity	grh:IsSplitLevel.LiftLaw.inclGL_lastColDatum
+A0719	other	grh:exists_linear_chain_eq_pure
+A0720	equality or identity	grh:pairWeilFinite_scalarFin
+A0721	equality or identity	grh:IsSplitLevel.atPlaces_embedGL
+A0722	other	grh:IsSplitLevel.embedGL_mem_supportedOn
+A0723	other	grh:IsSplitLevel.disjoint_star
+A0724	membership	grh:IsSplitLevel.natCast_mem
+A0725	other	grh:IsSplitLevel.mem_integralAbove_of_inclGL_eq
+A0726	equality or identity	grh:IsSplitLevel.reduction_eq_iff_idem_mul_mem
+A0727	equality or identity	grh:idem_mul_residueOverN
+A0728	finiteness or cardinality	grh:IsSplitLevel.isSchwartzBruhat_liftFn
+A0729	equality or identity	grh:IsSplitLevel.reduction_eq_iff
+A0730	other	grh:Data.isConjKernelPair_gridKernel
+A0731	equality or identity	grh:Data.absNorm_piGBar
+A0732	equality or identity	grh:Data.v_chosenIdele
+A0733	finiteness or cardinality	grh:Data.spansLattice_gradingY
+A0734	inequality or bound	grh:Data.chosenLevel_inf_trivialOn_le
+A0735	membership	grh:Grading.inclXFin_mem_Kf
+A0736	other	grh:Data.unfoldStage_update
+A0737	finiteness or cardinality	grh:card_le_of_subset_placesAboveG
+A0738	existence	grh:exists_chosen_notMem_placesDividing
+A0739	measurability, continuity or integrability	grh:IsLatticeIn.continuous
+A0740	equality or identity	grh:IsLatticeIn.eq_one
+A0741	equality or identity	grh:IsLatticeIn.trace_eq
+A0742	inequality or bound	grh:IsApt.card_le
+A0743	other	grh:IsApt.isSymmetric_tupleProj
+A0744	equality or identity	grh:IsApt.tupleProj_eq_self_of_mem_range
+A0745	other	grh:IsApt.range_tupleProj_mem_invtSubmodule
+A0746	existence	grh:frequently_isSplit_notMem_places
+A0747	other	grh:four_dvd_cycChar_sub_one
+A0748	equality or identity	grh:IsNewPlaces.cycInv_withConjInv
+A0749	membership	grh:idOrConjInv_mem_inertiaAbove
+A0750	inequality or bound	grh:sum_complexEmbOf_le
+A0751	equality or identity	grh:localChart
+A0752	equality or identity	grh:obeying_crysRels
+A0753	membership	grh:coeffEmb_surjective
+A0754	other	grh:tateTwist_smul
+A0755	equality or identity	grh:IsCompletionGroup.complexEmbOf_eq_iff
+A0756	finiteness or cardinality	grh:IsCompletionGroup.index_eq_card_range
+A0757	other	grh:Data.dvd_card_resField_sub_one
+A0758	other	grh:Data.commute_heckeAlgebra_principalRep
+A0759	membership	grh:Data.principalRep_mem_eigenPart
+A0760	finiteness or cardinality	grh:Data.finite_eigenPart
+A0761	finiteness or cardinality	grh:AuxPair.isOfFinOrder_prod_psi_det
+A0762	other	grh:AuxPair.range_groupAlgAction_mem_invtSubmodule
+A0763	other	grh:orthogonal_mem_invtSubmodule_hecke
+A0764	membership	grh:Data.algebraMap_mem_cycloField
+A0765	other	grh:placesDividing_union_subset_badPlaces
+A0766	equality or identity	grh:cycInv_eq_of_isFrob
+A0767	other	grh:isChosen_chosenPlace
+A0768	other	grh:dvd_one_add_mul_pow_sub_one
+A0769	inequality or bound	grh:LValueData.inner_twistedCentralOp
+A0770	equality or identity	grh:LValueData.twistedCentralOp_trivialLift
+A0771	equality or identity	grh:primeBelowPlus_star
+A0772	other	grh:fixes_emb_of_fixes_rootsOfUnity
+A0773	equality or identity	grh:cmSign_spec
+A0774	equality or identity	grh:IsPencil.char_tame_gen
+A0775	equality or identity	grh:AuxPair.exists_atPlace_eq
+A0776	existence	grh:AuxPair.exists_annihilator_or_congr_inclMatrix
+A0777	other	grh:AuxPair.isAutomorphic_star_algFormCoeff
+A0778	other	grh:Data.hasGap_signsY_paramW
+A0779	other	grh:Data.hasGap_paramW
+A0780	membership	grh:Data.levelNorm_mem_and_notMem_of_mem_Q
+A0781	inequality or bound	grh:Data.nonempty_modulus_places
+A0782	membership	grh:mem_adicFiltration_of_nonpos
+A0783	membership	grh:monomial_mem_gaussFiltration
+A0784	inequality or bound	grh:TwistingData.one_lt_P
+A0785	inequality or bound	grh:TwistingData.one_lt_q
+A0786	positivity or nonvanishing	grh:TwistingData.w_ne_zero
+A0787	substantial	grh:TwistingData.p_dvd_letterMatrix_of_mem_parahoric
+A0788	equality or identity	grh:TwistingData.diagonal_pow_depth
+A0789	equality or identity	grh:TwistingData.letterRep_map
+A0790	equality or identity	grh:TwistingData.one_add_val_sub_one_sub
+A0791	inequality or bound	grh:TwistingData.five_mul_P_pow_le_q
+A0792	membership	grh:TwistingData.excessWeight_mem_Icc
+A0793	inequality or bound	grh:Data.le_of_hasLogBound
+A0794	existence	grh:Data.exists_spaceY
+A0795	other	grh:IsPolar.exists_window_sub_mul_le
+A0796	inequality or bound	grh:Data.jetSize_le_add
+A0797	other	grh:Space.taylor_line_eq_subst_jetSeries
+A0798	inequality or bound	grh:norm_coeff_le_of_deriv
+A0799	equality or identity	grh:coeff_sum_frob_ne_zero_iff
+A0800	finiteness or cardinality	grh:Parameters.smul_vacuumDatum_mem_standardData
+A0801	other	grh:Kernel.smul_mem_raises
+A0802	membership	grh:Parameters.mem_raises_of_dvd
+A0803	equality or identity	grh:integral_theta_eq_lift₂
+A0804	membership	grh:Data.mem_integralAfter
+A0805	positivity or nonvanishing	grh:IsSplitLevel.exists_GL_last_col_and_row
+A0806	equality or identity	grh:IsSplitLevel.lastRowDatum_conj_u₀
+A0807	inequality or bound	grh:Data.name_lastColDatum_mem_raises
+A0808	other	grh:Data.exists_centralGen
+A0809	other	grh:Data.exists_eq_sub_centralGen
+A0810	existence	grh:ClassMean.exists_invariant_diagonal_form
+A0811	other	grh:ClassMean.eq_top_of_eval_monomial
+A0812	equality or identity	grh:chain_equivariant
+A0813	equality or identity	grh:chain₂_equivariant
+A0814	equality or identity	grh:TwistingData.frobOperator_map
+A0815	other	grh:isBounded_inter_slab
+A0816	inequality or bound	grh:index_borel_le
+A0817	inequality or bound	grh:volume_sum_mem_Icc_le
+A0818	substantial	grh:Data.card_classAut_dvd_chosenGroupOrder
+A0819	equality or identity	grh:IsSplitLevel.detCharAt_inclGL
+A0820	existence	grh:Filling.exists_isFillingLevel
+A0821	existence	grh:IntegralPlace.IsStdLevel.exists_gauge_isHead
+A0822	other	grh:Filling.Fits.exists_besselFin_mul_mem_of_ne_zero
+A0823	equality or identity	grh:Filling.ratToInf_weylElem_mul
+A0824	membership	grh:Filling.termPosition_floorGroup_spec
+A0825	substantial	grh:Filling.exists_hasSum_cosetAmplitude
+A0826	finiteness or cardinality	grh:Space.card_classes_le
+A0827	inequality or bound	grh:besselSize_le_norm_mul
+A0828	inequality or bound	grh:Level.lintegral_upperPairing_sq_le
+A0829	finiteness or cardinality	grh:Gauge.parseval_heisenbergMeasure_of_box
+A0830	equality or identity	grh:frameGram_diag_mul
+A0831	other	grh:Size.hasMatSize_of_isHead
+A0832	equality or identity	grh:logDerivU_unipotentOf_mul_embedH
+A0833	existence	grh:exists_symm_eq_chartCoords_skewOfReal
+A0834	other	grh:differentiableAt_sectionMatrix
+A0835	inequality or bound	grh:norm_sectionMatrix_le
+A0836	equality or identity	grh:frameVector_eq_sum
+A0837	inequality or bound	grh:norm_inclMatrix_le_one
+A0838	equality or identity	grh:Filling.HasIntegralLifts.exists_isIntMatrix
+A0839	existence	grh:Filling.HasIntegralLifts.exists_orthogonal_split
+A0840	finiteness or cardinality	grh:Filling.submoduleIndex_smul_intVectors
+A0841	other	grh:Filling.classCoord_eq_fromBlocks
+A0842	equality or identity	grh:Filling.gram_classCoordX₀
+A0843	equality or identity	grh:Filling.classCoord_gram
+A0844	finiteness or cardinality	grh:Filling.card_eq_finrank_colSpan
+A0845	equality or identity	grh:Filling.classCoord_mul_framePair
+A0846	equality or identity	grh:Filling.classCoord_mul_isotropicFramePair
+A0847	inequality or bound	grh:Filling.tsum_le_of_encard_range_le
+A0848	other	grh:Filling.exists_eichler_classUnip
+A0849	inequality or bound	grh:Filling.volume_nonunits_le
+A0850	other	grh:Data.filling_fits
+A0851	other	grh:Filling.Fits.poincare_rat_mul
+A0852	substantial	grh:Filling.Fits.poincare_bessel_normal_form
+A0853	substantial	grh:Filling.Fits.isGeneric_poincare
+A0854	substantial	grh:Filling.amplitudeSum_besselS_one
+A0855	substantial	grh:Data.reflectionSum_mul_e₀
+A0856	other	grh:Data.hasParahoricType_chosenGLRep
+A0857	equality or identity	grh:Data.trace_heckeOnGood_eq
+A0858	other	grh:Data.goodForms_inf_eigenPart_eq_bot
+A0859	other	grh:exists_isHCParam_of_hasGap
+A0860	other	grh:AuxPair.innerAt_groupAlgAction
+A0861	other	grh:IsPrimitiveLabel.isPrimitiveRoot_prod_roots
+A0862	other	grh:Data.hasRigidLabels_spaceW
+A0863	other	grh:Data.hasRigidLabels_spaceY_zero
+A0864	inequality or bound	grh:finrank_sub_le_re_inner_dyadSum
+A0865	equality or identity	grh:AuxPair.realPairWeil_harmonicPoly
+A0866	substantial	grh:AuxPair.FitsParams.exists_isJointHarmonic
+A0867	measurability, continuity or integrability	grh:thetaTerm_stdDatum_spec
+A0868	equality or identity	grh:sum_graphKernel_mul
+A0869	substantial	grh:IsPartner.mem_matchingPairs
+A0870	equality or identity	grh:SquareLaw.sum_eq_nextDatum
+A0871	other	grh:AuxPair.FitsParams.isEdge
+A0872	equality or identity	grh:detKernel_embFin_mul
+A0873	equality or identity	grh:detPeriod_eq_stdClassSum_sum
+A0874	other	grh:Data.CostsSquares.mul
+A0875	other	grh:Data.gridSpace_diag
+A0876	inequality or bound	grh:Data.varsigma_add_w_gap
+A0877	equality or identity	grh:Data.thetaKernelY_omega_upsilonY
+A0878	other	grh:Data.levelIndex_eq_untwisted
+A0879	substantial	grh:Data.exists_restrict_bordered
+A0880	other	grh:Data.endWeightData
+A0881	equality or identity	grh:AuxPair.smul_chosenGLRep_eq
+A0882	equality or identity	grh:AuxPair.upsilon_eq_sum
+A0883	existence	grh:Data.exists_common_hecke_rallis
+A0884	inequality or bound	grh:Data.range_goodLift_le
+A0885	inequality or bound	grh:HeightLe.of_le
+A0886	membership	grh:DividedLattice.reduceAt_conj_eq_one
+A0887	equality or identity	grh:DividedSplitting.theta_stdClassSum_productForm
+A0888	finiteness or cardinality	grh:modKernel_embFin_mul
+A0889	finiteness or cardinality	grh:AuxPair.theta_eq_smul_star_lift_swap
+A0890	equality or identity	grh:avatar_conjGal_mul
+A0891	equality or identity	grh:IsPencil.pointChar_idOrConjInv
+A0892	other	grh:Data.isSphericalWith_of_mem_eigenPart
+A0893	equality or identity	grh:chiOneInv_spec
+A0894	finiteness or cardinality	grh:local_clauses_of_conjPlace
+A0895	other	grh:IsLabelledColumn.twist_avatar
+A0896	other	grh:Data.lifts_auxLift
+A0897	other	grh:Lift.KummerChart.JumpLattice.Hom.map_mem_withExponents
+A0898	other	grh:Lift.KummerChart.JumpLattice.mem_withExponents_of_smul
+A0899	membership	grh:Lift.KummerChart.JumpLattice.valueAt_mem_of_hodgeFil_le
+A0900	other	grh:Lift.KummerChart.JumpLattice.smul_sub_mem_zTauUnit_smul_of_deep
+A0901	membership	grh:Lift.KummerChart.JumpLattice.letterProj_mem_constantsModE
+A0902	other	grh:Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_killsCokernel
+A0903	membership	grh:Lift.KummerChart.JumpLattice.mem_hodgeFil_of_hodge_basis
+A0904	other	grh:inClass_of_isLatticeIn
+A0905	other	grh:exists_corepresenting_coords
+A0906	other	grh:isApt_auxPair
+A0907	equality or identity	grh:isApt_rank_one
+A0908	equality or identity	grh:BaseLevel.weightedSum_ext
+A0909	other	grh:Data.iSup_eigenPart
+A0910	other	grh:Data.exists_hecke_proj_eigenPart
+A0911	membership	grh:le_of_isotypic_mem
+A0912	substantial	grh:Data.exists_char_hasWeight
+A0913	equality or identity	grh:LValueData.harmonicPoly_eq_schurCoeffPoly
+A0914	equality or identity	grh:stdClassSum_rowStabilizer_eq
+A0915	other	grh:Data.exists_residue_char_of_order
+A0916	equality or identity	grh:Data.Pair.ratio_eq_intAlgPart_div
+A0917	inequality or bound	grh:IsPolar.eventually_moment_le
+A0918	finiteness or cardinality	grh:Data.card_piPlaces
+A0919	inequality or bound	grh:Data.occurringLabels_subsingleton
+A0920	inequality or bound	grh:FitsRanks.sum_diagramWeight_eq_boxes
+A0921	equality or identity	grh:dataInner_traceChar
+A0922	finiteness or cardinality	grh:twoSidedSubst_stackedDetProd
+A0923	existence	grh:exists_frame_gradedGram
+A0924	inequality or bound	grh:Data.isArrow_datumY
+A0925	equality or identity	grh:Data.algFormRep_iota
+A0926	equality or identity	grh:Data.q_eq_g
+A0927	other	grh:Data.mu₀_hasWeight
+A0928	finiteness or cardinality	grh:Data.spaceChar_rankTwist
+A0929	existence	grh:IsSplitLevel.exists_embedGL_scalar_eq_scalarFin
+A0930	equality or identity	grh:IsSplitLevel.pairWeilFinite_name
+A0931	equality or identity	grh:IsSplitLevel.exists_sub_residueOverN_mem_iff
+A0932	other	grh:Data.gridSpace_subdiag
+A0933	equality or identity	grh:Data.gridChar_det
+A0934	other	grh:g_pow_sub_one_dvd_chosenGroupOrder
+A0935	existence	grh:IsLatticeIn.exists_algHom
+A0936	other	grh:AuxPair.innerAt_formAction
+A0937	equality or identity	grh:AuxPair.theta_mul_eq_theta_formAction
+A0938	other	grh:Data.exists_theta_to_principalForms
+A0939	membership	grh:trivialLift_mem_range_tupleProj_rank_one
+A0940	inequality or bound	grh:norm_natCast_le_norm_sub_of_pow_eq_one
+A0941	substantial	grh:not_thick_of_short_arc
+A0942	other	grh:cmSign_eq_of_thick
+A0943	other	grh:Data.isCuspKernel_paramW
+A0944	other	grh:TwistingData.polyAction_X
+A0945	other	grh:TwistingData.polyAction_polyOfCoeffs
+A0946	equality or identity	grh:coeff_subst_tangent
+A0947	existence	grh:exists_integral_multiple_eval_one
+A0948	existence	grh:exists_tensor_dual
+A0949	equality or identity	grh:norm_pow_sub_pow_eq_one
+A0950	equality or identity	grh:isTameType_of_roots
+A0951	equality or identity	grh:columnDatum_mul_ite_eq
+A0952	other	grh:exists_labelIdem_eq_off_irreducible
+A0953	equality or identity	grh:AuxPair.pairWeil_upsilon
+A0954	equality or identity	grh:AuxPair.pairWeil_fockDatum
+A0955	equality or identity	grh:AuxPair.conjKernel_equivariant
+A0956	other	grh:Data.diagramWeight_le_by_index
+A0957	equality or identity	grh:Data.norm_map_star_piG_sq
+A0958	membership	grh:Data.range_tupleIdem_le
+A0959	existence	grh:exists_baseLevel
+A0960	substantial	grh:SquareLaw.sum_fourier_eq_nextDatum
+A0961	equality or identity	grh:frameAt_real_unitary
+A0962	membership	grh:add_conjGal_mem_evenClasses
+A0963	equality or identity	grh:sum_pow_eq_zero_of_null
+A0964	substantial	grh:exists_partner_kernel
+A0965	substantial	grh:span_isShort_eq_top
+A0966	inequality or bound	grh:CMLattice.katz_divisibility_limit
+A0967	existence	grh:Lift.exists_tameChart
+A0968	equality or identity	grh:PositivePart.exists_slice_eq
+A0969	existence	grh:exists_rat_log_eq_and_padic_norm_eq
+A0970	equality or identity	grh:log_product_formula
+A0971	existence	grh:exists_extend_basis_of_span_eq_top
+A0972	inequality or bound	grh:Data.IsGoodDatum.gaugeLe_chain
+A0973	equality or identity	grh:Data.inducedPlace_eq_or_star_iff
+A0974	other	grh:DividedSplitting.stdClassSum_inner_productForm_eq_zero
+A0975	positivity or nonvanishing	grh:Parameters.bigOmega_pos
+A0976	positivity or nonvanishing	grh:Parameters.jetScale_ne_zero
+A0977	equality or identity	grh:Space.jetSeries_eq_prod
+A0978	membership	grh:Parameters.omega₀_mem_cmCurve_lattice
+A0979	finiteness or cardinality	grh:isAdmissibleComb_name
+A0980	inequality or bound	grh:hasSum_live_inv_pow
+A0981	equality or identity	grh:Lift.KummerChart.PairingSide.mem_liftIdeal_iff
+A0982	membership	grh:Lift.KummerChart.JumpLattice.wittPairing_mem_withExponents
+A0983	other	grh:Lift.KummerChart.PairingSide.pointsOver_nonempty_of_noMultipleNear
+A0984	equality or identity	grh:lintegral_unfold_besselGraphMeasure
+A0985	other	grh:AuxPair.isHCParam_paramV
+A0986	equality or identity	grh:Data.det_heckeOnGood_eq
+A0987	equality or identity	grh:Data.finrank_rows_eq_finrank_goodForms
+A0988	equality or identity	grh:Data.isCentralProj_e₀
+A0989	equality or identity	grh:map_eq_of_weights_modEq
+A0990	membership	grh:BaseLevel.charpoly_mem_heckeAlgebra
+A0991	inequality or bound	grh:ellVal_le_crudeUnit
+A0992	other	grh:AuxPair.heckePolyOnForms_comm
+A0993	equality or identity	grh:isLabelledAt_avatar
+A0994	equality or identity	grh:eq_zero_of_mem_evenClasses
+A0995	equality or identity	grh:placeClass_ratio
+A0996	membership	grh:IsAdmissibleComb.smul_mem
+A0997	existence	grh:zeroTermFin_support
+A0998	equality or identity	grh:Data.orderOf_ω
+A0999	other	grh:Data.muFlat_hasWeight
+A1000	other	grh:Data.chi_hasWeight
+A1001	equality or identity	grh:measure_union_cosets
+A1002	membership	grh:isAdmissibleComb_weil_vacElem
+A1003	equality or identity	grh:IsSplitLevel.mirabolic_fix_fourierOp
+A1004	inequality or bound	grh:IsSplitLevel.norm_detCharAt_diagN_anti
+A1005	other	grh:IndexDvd.comap
+A1006	other	grh:Parameters.dvd_norm_c₀
+A1007	equality or identity	grh:Parameters.different_eq_span_relDifferentGen_mul
+A1008	equality or identity	grh:Parameters.infinitePlace_apply_varpi
+A1009	finiteness or cardinality	grh:LValueData.inner_trivialLift
+A1010	existence	grh:localSection_of_primitive
+A1011	equality or identity	grh:posProj_eq
+A1012	equality or identity	grh:thetaOnRealData_boxProd_eq_mul
+A1013	other	grh:Filling.measurePreserving_pi_orbitMeasure
+A1014	equality or identity	grh:Filling.hasSum_amplitudeSum_change_of_weight
+A1015	other	grh:Filling.isIntMatrix_framePair
+A1016	finiteness or cardinality	grh:Filling.tsum_le_of_colouring
+A1017	inequality or bound	grh:HyperbolicBasis.eventually_mass_near_quadric_le
+A1018	inequality or bound	grh:Gauge.setLIntegral_le_of_hasFibreBound
+A1019	other	grh:Gauge.hasFibreBound_floorQuadric_of_le
+A1020	inequality or bound	grh:Gauge.lintegral_heisenbergMeasure_le
+A1021	inequality or bound	grh:Gauge.setLIntegral_orthonormalPart_le
+A1022	other	grh:Gauge.orbitPoint_mem_vecsOfSize
+A1023	inequality or bound	grh:Level.IsPairingKernel.pivotModulus_sq_le
+A1024	equality or identity	grh:frameVector_mul
+A1025	inequality or bound	grh:norm_frameVector_le
+A1026	inequality or bound	grh:norm_sum_le_mul_norm_sum_frameVector
+A1027	inequality or bound	grh:besselSize_le
+A1028	existence	grh:exists_norm_le_of_besselSize_le
+A1029	equality or identity	grh:norm_J₁
+A1030	other	grh:differentiableAt_sectionMatrix_uncurry
+A1031	equality or identity	grh:Level.formIntegrandOne_eq
+A1032	measurability, continuity or integrability	grh:Level.integral_succ_floor_eq
+A1033	membership	grh:Size.head_entries_mem_ofSize
+A1034	inequality or bound	grh:Gauge.floorMassLe_of_chart
+A1035	finiteness or cardinality	grh:Gauge.floorMassLe_one
+A1036	measurability, continuity or integrability	grh:Gauge.amplitude_support_and_plancherel
+A1037	equality or identity	grh:realPairWeil_fockLetters
+A1038	existence	grh:HasPeakAt.exists_cut_isCutPair
+A1039	equality or identity	grh:Parameters.coe_galOfPlaceInt
+A1040	equality or identity	grh:Parameters.coe_sqrtNegDInE
+A1041	positivity or nonvanishing	grh:Data.piG_ne_zero
+A1042	equality or identity	grh:Parameters.placeClass_placeOfInt_eq_neg_one
+A1043	other	grh:IndexDvd.of_le
+A1044	equality or identity	grh:ratCoordMatrix_sum
+A1045	equality or identity	grh:residueOverN_apply
+A1046	equality or identity	grh:scalarFin_atPlace
+A1047	other	grh:Filling.termsOver.inv
+A1048	equality or identity	grh:Filling.unipotentChar_one
+A1049	measurability, continuity or integrability	grh:IntegralPlace.continuous_phase
+A1050	equality or identity	grh:Filling.simpleRootSum_ratToAdelic
+A1051	measurability, continuity or integrability	grh:Filling.measurable_classCutoff
+A1052	inequality or bound	grh:Data.κ_le
+A1053	measurability, continuity or integrability	grh:continuous_besselSize
+A1054	finiteness or cardinality	grh:Level.floorWeight_ne_zero_and_ne_top
+A1055	other	grh:Level.isOpen_floorValues
+A1056	measurability, continuity or integrability	grh:measurable_floorWeight
+A1057	equality or identity	grh:Level.invWeight_mul
+A1058	measurability, continuity or integrability	grh:Level.measurable_invWeight
+A1059	other	grh:Level.IsPairingKernel.mono
+A1060	measurability, continuity or integrability	grh:Level.IsPairingKernel.stronglyMeasurable_upperPairing
+A1061	measurability, continuity or integrability	grh:Level.IsPairingKernel.measurable_weightedSquareSum
+A1062	measurability, continuity or integrability	grh:measurable_gramSection
+A1063	equality or identity	grh:sqrt_eq_sqrt_cornerDefect
+A1064	equality or identity	grh:Filling.finAdeleMat_smul
+A1065	measurability, continuity or integrability	grh:continuous_frameVector
+A1066	measurability, continuity or integrability	grh:continuous_frameVolume
+A1067	other	grh:IsNormalForm.ratToInf
+A1068	inequality or bound	grh:Data.log_w_le
+A1069	inequality or bound	grh:Data.rowParameter_sub_mem
+A1070	positivity or nonvanishing	grh:Filling.kappa_ne_zero
+A1071	measurability, continuity or integrability	grh:Filling.continuous_besselFn
+A1072	equality or identity	grh:graphKernel_mul_right
+A1073	equality or identity	grh:name_vacElem_of_isEmpty
+A1074	finiteness or cardinality	grh:card_neg_blockSigns
+A1075	other	grh:Data.CostsSquares.one
+A1076	equality or identity	grh:AuxPair.tensorPoly_vecMulVec
+A1077	measurability, continuity or integrability	grh:continuous_cycInv
+A1078	equality or identity	grh:cmSign_star
+A1079	membership	grh:Lift.KummerChart.PairingSide.p_pow_mem_liftIdeal_self
+A1080	equality or identity	grh:Lift.Pairing.smul_wittPairing
+A1081	equality or identity	grh:Lift.wittFst_smul
+A1082	equality or identity	grh:star_mem_placesAboveG
+A1083	equality or identity	grh:LValueData.conjWeylRep_eq_one
+A1084	other	grh:Filling.HasLevel.inv

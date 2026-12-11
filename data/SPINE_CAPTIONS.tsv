@@ -1,0 +1,17 @@
+# One row per record of map/SPINE.svg: a plain-language caption written for this work (caption), the part of the argument it belongs to (group), as in README.md, The argument in one page, and the character of the step as the paper describes it (origin). origin is construction for a step the paper calls construction-specific or places in the covolume comparison (paper text lines 62-80 and 17703-17716: upper bound, spanning, lower bound and their cancellation); classical for a step the paper describes as built from classical methods (lines 59-61 and 17713-17716: the Mellin transform, Landau's positivity principle, the quadratic-twist argument, and the passage from the zero-free half-plane to the critical line); theorem for New.grh. The paper adds that construction-specific is not a historical priority claim (lines 86-88); neither is this column. tools/build_map.py requires one row for each spine record and no other.
+declaration	group	origin	caption
+New.zeta_zeros_on_line	conclusion	classical	The Riemann hypothesis for the zeta function
+New.zeros_on_line	conclusion	classical	Nontrivial zeros of every L(s, χ) have real part 1/2
+New.grh	conclusion	theorem	GRH: L(s, χ) ≠ 0 whenever Re s > 1/2
+entireL_ne_zero_of_primeError_le	zeros	classical	If R(x) ≤ x^(β−1), no L(s, χ) vanishes for Re s > β
+isPolar_primeError	zeros	classical	Zeros of the L-functions are poles of the Mellin transform of R
+eventually_primeError_le_rpow	cancel	construction	The prime-count error: R(x) ≤ x^(−1/2+8ε) for large x
+star_inequality	cancel	construction	The main term cancels: m·R ≤ (log b)²·budget
+Data.integral_forms_long	lower	construction	Lower bound: such a family has covolume at least about e^(D·H)
+Data.heightLe_volume_ratio_sq	lower	construction	Height bound on ratios of lifted volumes
+Data.exists_family_covolumeSq_le	upper	construction	Upper bound: almost D independent forms of small covolume
+Data.short_forms	upper	construction	Integral forms whose lifts are short
+Data.enough_forms	upper	construction	Few translates span all but 4/b² of the space
+Data.finrank_rows_ne_zero	upper	construction	The space of rows is not zero
+Data.ramifiedColumns_fill_rows	upper	construction	Translates of the ramified forms spread over the rows
+Filling.Fits.exists_translate_finrank_comap_le	upper	construction	Filling: a translate cuts any subspace to about half its share

@@ -1,0 +1,22 @@
+-- Excerpt of grh-compact New/Filling/LevelBridge.lean:62 at commit 72fead1, modified as described in REFERENCE.md.
+import New.Filling.LevelBridge
+
+noncomputable section
+namespace Filling
+open NumberField Matrix Complex Circle Finset Real Prod intGL IsHermUnit
+section
+variable {E} [Field E] [CMType E] {𝔰} {S : Filling E 𝔰} {R R' : Type}
+  [CommRing R] [CommRing R'] (f : R →+* R')
+attribute [local simp] BlockTriangular coe_ratToFin GT unipotentChar toLatBasis h termPosition
+  val_toBesselH_apply_coe mul_assoc fourierChar_apply inclHFin funext_iff
+attribute [local aesop simp] selfDualChar gIdele splitGram middleGram latMiddleGram
+  besselLatticeBasis FI.level
+variable {c s c' t c'' x} {γ δ : S.G E} (u)
+
+lemma excerpt_termPosition_mem_besselU c : γ ∈ besselU → S.termPosition c c γ ∈
+  besselU := (besselS_le_normalizer_besselU (mem_unitriGroup_of_mem_floorGroup
+  (inv_mem (inclHFin_mem_besselH _))) _).1 ∘ ratToFin_mem_besselU.2
+
+end
+end Filling
+end

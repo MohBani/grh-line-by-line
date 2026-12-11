@@ -1,0 +1,111 @@
+# Instances of New/ in grh-compact at commit 72fead1 that have no record in this work: every declaration with the keyword instance, named or anonymous, outside comments, whose file and line are not the source line of a record (109 of the 128 instances of New/). The 19 instances that have records are the named instances whose name the Lean source writes outside the instance declarations of their own file (REFERENCE.md, Scope); the others are not mapped. One row per instance, by file and line. name: the full Lean name, from the namespaces in force at the line, or "anonymous" when the source gives none. class: the class as written, the first word of the instance type once leading binders are removed. type: the instance type as written in the source, whitespace normalised. tools/validate.py checks, with --source, that every such instance of the source is listed here, with this name, class and type, and that every row is such an instance.
+file	line	name	class	type
+New/Columns/JetExponentBound.lean	15	Data.instUbCastRealRrLogLx₁	D.HasLogUpper	D.HasLogUpper (D.ceilLogM p) (log D.logX₁)
+New/Data/AdmissibleData.lean	121	anonymous	Fact	Fact (D.g j).Prime
+New/Data/ChosenPlaceLevels.lean	92	anonymous	D.HasLogUpper	D.HasLogUpper (P.Mω D.s) (D.logB / 9)
+New/Data/ChosenPlaceLevels.lean	95	anonymous	D.HasLogUpper	D.HasLogUpper (.log D.chosenGroupOrder) (32 * D.logX)
+New/Data/Different.lean	34	anonymous	NeZero	NeZero P.N₀
+New/Data/Different.lean	89	anonymous	IsCyclotomicExtension	IsCyclotomicExtension {P.N₁ s} P.K (P.E s)
+New/Data/Different.lean	110	anonymous	IsAbelianGalois	IsAbelianGalois ℚ (P.E s)
+New/Data/Different.lean	112	anonymous	IsAbelianGalois	IsAbelianGalois P.K (P.E s)
+New/Data/Different.lean	114	anonymous	IsTotallyComplex	IsTotallyComplex (P.E s)
+New/Data/Different.lean	120	anonymous	CommGroup	CommGroup (P.Φ s)
+New/Data/Different.lean	145	anonymous	CMType	CMType (P.E s)
+New/Data/Different.lean	294	anonymous	StablyUnram	StablyUnram (P.E s)
+New/Data/Magnitudes.lean	53	Data.hasLogBound_natCast	HasLogBound	HasLogBound D u A (ite u A 0)
+New/Data/Magnitudes.lean	56	anonymous	HasLogBound	HasLogBound D u ofNat(A) (ite u ofNat(A) 0)
+New/Data/Magnitudes.lean	59	anonymous	HasLogBound	HasLogBound D u 1 0
+New/Data/Magnitudes.lean	61	anonymous	HasLogBound	HasLogBound D u c.exp c
+New/Data/Magnitudes.lean	63	Data.hasLogBound_mul	HasLogBound	HasLogBound D u (F * G) (l + l')
+New/Data/Magnitudes.lean	65	Data.hasLogBound_add	HasLogBound	HasLogBound D u (F + G) (max l l' + ite u 1 0)
+New/Data/Magnitudes.lean	68	anonymous	D.HasLogUpper	D.HasLogUpper F⁻¹ (-l)
+New/Data/Magnitudes.lean	70	anonymous	D.HasLogLower	D.HasLogLower F⁻¹ (-l)
+New/Data/Magnitudes.lean	72	anonymous	HasLogBound	HasLogBound D u (F / G) (l + l')
+New/Data/Magnitudes.lean	74	anonymous	HasLogBound	HasLogBound D u (F ^ A) (A * l)
+New/Data/Magnitudes.lean	76	anonymous	HasLogBound	HasLogBound D u √F (l / 2)
+New/Data/Magnitudes.lean	78	anonymous	HasLogBound	HasLogBound D u ↑(A * B) l
+New/Data/Magnitudes.lean	80	anonymous	HasLogBound	HasLogBound D u ↑(A + B) l
+New/Data/Magnitudes.lean	82	anonymous	HasLogBound	HasLogBound D u ↑(A ^ B) l
+New/Data/Magnitudes.lean	84	anonymous	HasLogBound	HasLogBound D u ⌈F⌉₊ (ite u c l)
+New/Data/Magnitudes.lean	86	anonymous	HasLogBound	HasLogBound D u D.logB D.logB.log
+New/Data/Magnitudes.lean	88	anonymous	HasLogBound	HasLogBound D u D.logX₁ D.logX₁.log
+New/Data/Magnitudes.lean	90	anonymous	D.HasLogUpper	D.HasLogUpper D.s D.logX₁.log
+New/Data/Magnitudes.lean	99	anonymous	D.HasLogUpper	D.HasLogUpper |F| l
+New/Data/Magnitudes.lean	101	anonymous	D.HasLogUpper	D.HasLogUpper (F - G) (max l l' + 1)
+New/Data/Magnitudes.lean	104	anonymous	D.HasLogUpper	D.HasLogUpper F.log (max (99 + D.logB.log) (max l (-l') - 99 * D.logB) + 1)
+New/Data/Magnitudes.lean	129	anonymous	HasLogBound	HasLogBound D u π (ite u 4 0)
+New/Data/Magnitudes.lean	131	anonymous	HasLogBound	HasLogBound D u D.m (D.logX / 2 + ite u 2 0)
+New/Data/Magnitudes.lean	133	anonymous	HasLogBound	HasLogBound D u D.r (5 * D.logX + ite u 3 0)
+New/Data/Magnitudes.lean	135	anonymous	D.HasLogUpper	D.HasLogUpper P.c D.logB.log
+New/Data/Magnitudes.lean	143	anonymous	HasLogBound	HasLogBound D u D.k (5 * D.logX + ite u 3 (-2))
+New/Data/Magnitudes.lean	146	anonymous	HasLogBound	HasLogBound D u D.t (5 * D.logX + ite u 8 0)
+New/Data/Magnitudes.lean	148	anonymous	HasLogBound	HasLogBound D u (ofNat(2) ^ D.s) l
+New/Data/Magnitudes.lean	151	anonymous	HasLogBound	HasLogBound D u (towerDeg D.s) (11 * D.logX + ite u (D.logB.log / 5) 0)
+New/Data/Magnitudes.lean	155	Data.hasLogBound_f	HasLogBound	HasLogBound D u D.f (11 * D.logX + ite u (D.logB.log / 5 + P.c) 0)
+New/Data/Magnitudes.lean	158	anonymous	D.HasLogUpper	D.HasLogUpper #S l
+New/Data/Magnitudes.lean	161	anonymous	HasLogBound	HasLogBound D u (D.n D.m) (5.5 * D.logX + ite u 12 0)
+New/Data/Magnitudes.lean	163	anonymous	HasLogBound	HasLogBound D u (D.g i) (ite u 11 10 * D.logB)
+New/Data/Magnitudes.lean	165	anonymous	HasLogBound	HasLogBound D u D.gProd (ite u 22 20 * D.logB)
+New/Data/Magnitudes.lean	173	anonymous	HasLogBound	HasLogBound D u D.h₂ (40 * D.logX + ite u 25 0)
+New/Data/Magnitudes.lean	175	anonymous	HasLogBound	HasLogBound D u D.h (40 * D.logX + ite u 27 0)
+New/Data/Magnitudes.lean	177	anonymous	HasLogBound	HasLogBound D u D.a (D.logB + D.logX + ite u 1 0)
+New/Data/Magnitudes.lean	179	anonymous	HasLogBound	HasLogBound D u D.b₁ (D.logB + ite u 2 (-2))
+New/Data/Magnitudes.lean	181	anonymous	HasLogBound	HasLogBound D u D.b₂ (D.logB - D.logX₁ + D.logX + ite u 2 0)
+New/Data/Magnitudes.lean	184	anonymous	D.HasLogUpper	D.HasLogUpper (∑ y ∈ S, v y) (l + l')
+New/Data/Magnitudes.lean	188	anonymous	D.HasLogUpper	D.HasLogUpper (F * G).log l
+New/Data/Magnitudes.lean	190	anonymous	D.HasLogUpper	D.HasLogUpper (F ^ A).log l
+New/Data/Magnitudes.lean	192	anonymous	D.HasLogUpper	D.HasLogUpper (log A !) l
+New/Data/Weights.lean	18	anonymous	D.HasLogBound	D.HasLogBound u (D.nominalWeight σ) (D.logB + ite u 1 (-D.logX₁))
+New/Data/Weights.lean	43	anonymous	D.HasLogUpper	D.HasLogUpper (D.w 0 σ) (2 + D.logB)
+New/Data/Weights.lean	46	anonymous	D.HasLogLower	D.HasLogLower (D.w j σ) l
+New/Data/WeilDataOfE.lean	28	anonymous	SMul	SMul (P.Φ s) (FinPlace (P.E s))
+New/Data/WeilDataOfE.lean	225	Parameters.instWeilDataE	WeilData	WeilData (P.E s)
+New/DiscreteSeries/BesselExistence.lean	39	anonymous	IsClosed	IsClosed (SetLike.coe 𝔰.besselGraph)
+New/DiscreteSeries/BesselExistence.lean	53	anonymous	𝔰.besselGraphMeasure.IsOpenPosMeasure	𝔰.besselGraphMeasure.IsOpenPosMeasure
+New/Exchange/GridFirstColumns.lean	15	anonymous	IsLocalHom	IsLocalHom (reduceToTriangle ϑ false)
+New/Exchange/GridModuli.lean	97	Data.instFactNeRingOfIntegersEHPowGbOfNat	Fact	Fact (D.piGBar ^ c ≠ 0)
+New/Exchange/GridParameters.lean	149	anonymous	Nonempty	Nonempty (D.GridIndex z i j)
+New/Exchange/LValueRatio.lean	14	Data.finite_pair	Finite	Finite (@Pair P D)
+New/Exchange/LValueRatio.lean	34	Data.instOneTws	One	One D.MFoldTwist
+New/Exchange/LValueRatio.lean	36	Data.instCoeTwsTwist	Coe	Coe D.MFoldTwist D.Twist
+New/Exchange/TriangleLevelExponent.lean	48	anonymous	D.HasLogUpper	D.HasLogUpper p.z l
+New/Exchange/TriangleLevelExponent.lean	175	anonymous	NeZero	NeZero (cond z D.b₁ 1)
+New/Filling/AmplitudeSums.lean	22	anonymous	SigmaFinite	SigmaFinite (orbitMeasure ν (@volume 𝔰.G₁ _))
+New/Filling/AmplitudeSums.lean	39	anonymous	Fintype	Fintype S.GRes
+New/Filling/FillingAdmissible.lean	40	anonymous	D.filling.IsAdmissible	D.filling.IsAdmissible
+New/Filling/FillingData.lean	122	Data.instLbHPowRealNatOfNatϱHMulLb	D.HasLogLower	D.HasLogLower (ofNat(2) ^ D.ϱ) (10 * D.logB)
+New/Filling/LevelBridge.lean	35	anonymous	IsHermUnit	IsHermUnit (S.ratMiddle E)
+New/Filling/LevelBridge.lean	111	anonymous	IsHermUnit	IsHermUnit (S.latMiddle F)
+New/Filling/NearTerms.lean	89	anonymous	TraceOne	TraceOne (𝔸f E)
+New/Filling/Setup.lean	225	anonymous	Fintype	Fintype S.Classes
+New/Filling/Setup.lean	328	anonymous	Countable	Countable (S.G E)
+New/Filling/TopFloor.lean	85	anonymous	Fintype	Fintype Z.Cosets
+New/Forms/AuxiliaryPair.lean	20	anonymous	Fintype	Fintype (S.TwistGL n)
+New/Lift/HodgeExpansion.lean	19	anonymous	Module	Module ℤ_[p] L.kisinLoc
+New/RealPlace/ComplexGauge.lean	113	anonymous	hF.complexLevel.groupMeasure.IsHaarMeasure	hF.complexLevel.groupMeasure.IsHaarMeasure
+New/RealPlace/LevelGauge.lean	49	anonymous	SFinite	SFinite (F.floorMeasure l)
+New/Rows/ComparisonForms.lean	24	anonymous	NormedAddCommGroup	NormedAddCommGroup (SmallFormValues j)
+New/Rows/ComparisonForms.lean	26	anonymous	InnerProductSpace	InnerProductSpace ℂ (SmallFormValues j)
+New/Rows/ComparisonForms.lean	28	anonymous	Module.Finite	Module.Finite ℂ (SmallFormValues j)
+New/Rows/LineCoordinates.lean	29	anonymous	NeZero	NeZero D.m
+New/Seesaw/GradingsOfY.lean	72	Data.instNonemptyY	Nonempty	Nonempty (D.Y j)
+New/Seesaw/IndexTypes.lean	19	Data.hasLogBound_varpi	D.HasLogBound	D.HasLogBound u (v (P.ϖ D.s)) (ite u 12 10 * D.logX)
+New/Seesaw/IndexTypes.lean	30	Data.hasLogBound_rootDisc	D.HasLogBound	D.HasLogBound u D.rootDisc (ite u 12 10 * D.logX)
+New/Seesaw/IndexTypes.lean	128	anonymous	D.HasLogBound	D.HasLogBound u (P.bigOmega D.s) (ite u 0 (-13 * D.logX))
+New/Seesaw/IndexTypes.lean	164	anonymous	D.HasLogBound	D.HasLogBound u (.log D.N) (D.logX / 2 + D.logB.log + ite u 32 0)
+New/Seesaw/IndexTypes.lean	167	anonymous	Fact	Fact D.N.Prime
+New/Seesaw/IndexTypes.lean	169	anonymous	D.HasLogLower	D.HasLogLower D.N (101 * D.logB)
+New/Seesaw/IndexTypes.lean	201	anonymous	One	One D.Twist
+New/Seesaw/IndexTypes.lean	203	anonymous	Coe	Coe D.Twist D.TameChar
+New/Seesaw/IndexTypes.lean	245	instFintypeYT	Fintype	∀ j, Fintype (BlockIndex S T j)
+New/Seesaw/IndexTypes.lean	276	anonymous	D.HasLogBound	D.HasLogBound u (Fintype.card D.RowIndex) l
+New/Seesaw/IndexTypes.lean	304	anonymous	Fintype	Fintype (D.ChosenPlace i)
+New/Seesaw/NamesAtSplitLevel.lean	69	anonymous	IsLocalHom	IsLocalHom Λ.reduction
+New/Selmer/BlocksAndCocycles.lean	46	anonymous	Fintype	Fintype (@RowBlockIndex d t i)
+New/Selmer/LevelPlacesChosen.lean	17	anonymous	UnramCMField	UnramCMField D.E
+New/Trace/GoodIdempotent.lean	29	anonymous	D.HasLogBound	D.HasLogBound u D.ϱ (D.logX / 2 + ite u 2 (-4))
+New/Trace/GoodIdempotent.lean	134	anonymous	(D.spaceW D.m).IsStd	(D.spaceW D.m).IsStd
+New/Trace/GoodIdempotent.lean	157	anonymous	Module.Finite	Module.Finite ℂ (@D.principalForms _ s V)
+New/TwistedHecke/Counting.lean	24	anonymous	(@parahoric k W _ _ τ).FiniteIndex	(@parahoric k W _ _ τ).FiniteIndex
+New/TwistedHecke/RootLemma.lean	46	anonymous	IsRealFiltration	IsRealFiltration (adicFiltration w)
+New/TwistedHecke/RootLemma.lean	64	anonymous	IsRealFiltration	IsRealFiltration (gaussFiltration F c)

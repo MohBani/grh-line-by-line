@@ -1,0 +1,2503 @@
+# One row per record. role: P if any paper reference has role P; else Annex I if the record points to an Annex I item; else C if it has a C reference; else none. section: the paper section of the first reference with that role (for Annex I: the section heading the item stands under in the annex).
+record_id	section	role
+grh:Data.heightLe_volume_ratio_sq	14	P
+grh:Data.heightLe_volume_rows	14	P
+grh:Data.integral_forms_long	14	P
+grh:Data.exists_family_covolumeSq_le	4	P
+grh:entireL_ne_zero_of_primeError_le	22	P
+grh:IsPolar.eventually_moment_le	22	Annex I
+grh:IsPolar.exists_window_sub_mul_le	4	Annex I
+grh:lambdaClass	2	P
+grh:lambdaSum	2	C
+grh:logDerivMean	2	P
+grh:primeError	2	P
+grh:lambdaClass_nonneg_and_abs_le	2	Annex I
+grh:abs_lambdaSum_exp_le	2	Annex I
+grh:re_logDerivMean_one	2	P
+grh:primeError_eq_sum	2	P
+grh:isPolar_primeError	2	P
+grh:exists_rat_log_eq_and_padic_norm_eq	20	Annex I
+grh:Data.mainHeight	14	C
+grh:Data.mainAsk	5	P
+grh:Data.remainder	5	P
+grh:Data.heightPerRow_le	5	P
+grh:Data.abs_mainHeight_add_remainder_le	3	P
+grh:Data.remainder_eq	2	P
+grh:Data.scaledInclusion	6	C
+grh:Data.projectedPoincare	5	P
+grh:Data.integralRamified	5	P
+grh:Data.IndexLe	5	P
+grh:Data.short_forms	5	P
+grh:Data.enough_forms	12	P
+grh:PrimePadicIso	20	C
+grh:HeightLe	14	P
+grh:log_product_formula	14	Annex I
+grh:HeightLe.mono	14	P
+grh:HeightLe.of_le	14	Annex I
+grh:HeightLe.mul	14	P
+grh:HeightLe.prod	14	P
+grh:HeightLe.pow	14	P
+grh:HeightLe.nonneg	14	P
+grh:inner_sum_sum_eq_card_mul	none	Annex I
+grh:card_mul_sum_det_le	11	P
+grh:dyadSum	12	C
+grh:inner_dyadSum	12	Annex I
+grh:finrank_sub_le_re_inner_dyadSum	12	Annex I
+grh:IsSpread	12	P
+grh:exists_few_translates	12	P
+grh:exists_extend_basis_of_span_eq_top	14	Annex I
+grh:one_determinant	14	P
+grh:detKernel	13	C
+grh:detPeriod	13	P
+grh:detKernel_embFin_mul	13	Annex I
+grh:detPeriod_eq_stdClassSum_sum	13	Annex I
+grh:detPeriod_insert	20	P
+grh:IsShort	6	C
+grh:IsShort.sub_translate	none	Annex I
+grh:span_isShort_eq_top	6	P
+grh:algFormCentralRep	6	C
+grh:Data.not_isChosen_of_N_mem	6	Annex I
+grh:Data.mem_columnLevel	4	Annex I
+grh:Data.mem_chosenLevel_of_supportedOn	8	Annex I
+grh:Data.exists_centralGen	6	Annex I
+grh:Data.centralGen	6	P
+grh:Data.scalarFin_centralGen_mem	6	Annex I
+grh:Data.centralRep	6	C
+grh:Data.ramifyingOp	6	P
+grh:Data.ramifiedColumns	6	C
+grh:Data.exists_eq_sub_centralGen	4	P
+grh:Data.sum_height_mul_kappa_le	6	Annex I
+grh:Data.finrank_ker_one_sub_centralGen_le	6	Annex I
+grh:Data.ramifyingOp_finrank_comap_and_short	6	P
+grh:Data.span_short_ramifiedColumns	6	P
+grh:Data.pairTranslates	6	P
+grh:Data.admissibleTranslations	6	P
+grh:Data.IsGoodDatum	6	C
+grh:Data.notMem_piPlaces_of_ne	none	Annex I
+grh:Data.mem_integralAfter	6	Annex I
+grh:Data.projOn_translateDatum	none	Annex I
+grh:Data.exists_chain_eq_sum	6	P
+grh:Data.IsGoodDatum.translateDatum_mem_standardData	none	Annex I
+grh:Data.IsGoodDatum.gaugeLe_chain	6	Annex I
+grh:Data.norm_star_piG_le_one	none	Annex I
+grh:Data.π_ne_zero	none	Annex I
+grh:Data.piPlaces	6	C
+grh:Data.mem_piPlaces	none	Annex I
+grh:Data.isSplitLevel_piPlaces	3	Annex I
+grh:Data.card_piPlaces	none	Annex I
+grh:Data.columnLevel	4	P
+grh:Data.principalLevel_le_columnLevel	8	Annex I
+grh:Data.isLevel_columnLevel	8	Annex I
+grh:Data.lastIndexEquiv	none	none
+grh:Data.branching	6	C
+grh:Data.card_X	4	P
+grh:Data.classAut_columnLevel_eq_bot	8	P
+grh:Data.Column	4	C
+grh:Data.Stage	4	C
+grh:Data.branchExp	6	C
+grh:Data.borderU	6	C
+grh:Data.restrictToY	6	C
+grh:Data.IsServed.m_dvd_orderOf	8	P
+grh:Data.le_loss	7	Annex I
+grh:Data.placeOfInt_mul_mem_tops_iff	8	P
+grh:Data.p_mem_inducedPlace	none	Annex I
+grh:Data.inducedPlace_mul	none	Annex I
+grh:Data.inducedPlace_neg_pow_mul_of_odd	8	P
+grh:Data.exists_isMarked	9	P
+grh:Data.inducedPlace_eq_or_star_iff	8	Annex I
+grh:Data.IsMarked.card_le	9	Annex I
+grh:Data.IsMarked.not_dvd_gProd_mul_N	9	Annex I
+grh:Data.IsMarked.notMem_thick	9	P
+grh:Data.IsMarked.sum_inducedPlace_sub_star_eq_zero	9	P
+grh:Data.IsMarked.p_mem	9	Annex I
+grh:Data.IsMarked.valuation_p	9	Annex I
+grh:Data.IsMarked.star_ne	9	Annex I
+grh:Data.IsMarked.maxCompactAt_le_columnLevel	8	Annex I
+grh:Data.IsMarked.markOperator	8	P
+grh:Data.jetExponent	7	P
+grh:Data.IsCollision.ne_and_odd_and_dvd	9	P
+grh:Data.collisionSum_le	9	P
+grh:Data.mul_collisionSum_le_loss	9	P
+grh:Data.IsFullMark.collisionSum_evenPlaces_eq_zero	9	P
+grh:Data.lowColumns_lowBoxes_bounds	9	P
+grh:Data.le_jetExponent	9	P
+grh:Data.IsMarked.sum_lowColumns_le	9	P
+grh:Data.liftLoss	7	C
+grh:Data.IsGoodDatum.exists_hecke_transfer	8	P
+grh:Data.IsGoodDatum.mem_raises	9	P
+grh:Data.IsGoodDatum.exists_move_markOperator	9	P
+grh:Data.IsGoodDatum.gaugeLe_markOperator_pow	9	P
+grh:Data.weylNormSq_Bmu_le	9	P
+grh:Data.IsMarked.hasType_prod_markOperator_pow	9	P
+grh:Data.IsGoodDatum.gaugeLe_one	9	P
+grh:Data.IsGoodDatum.gaugeLe_Bmu_of_isMarked	7	P
+grh:Data.IsGoodDatum.gaugeLe_collisionSum	7	P
+grh:Data.IsGoodDatum.gaugeLe_pow_jetCeil_smul	7	P
+grh:Data.exists_indexDvd_Bmu_divisible	7	P
+grh:Data.IsMarked.hasType_markOperator	8	P
+grh:Data.heightPerRow	5	C
+grh:Data.nonsplitPrimes	5	C
+grh:Data.primeSum_eq_sum_localAsk	9	P
+grh:Data.diagramWeight_le_by_index	none	Annex I
+grh:Data.norm_map_star_piG_sq	3	Annex I
+grh:Data.jetSize_le_add	5	Annex I
+grh:Data.card_stdClasses_le_exp_mul_log	9	P
+grh:Data.card_stdClasses_le_exp	9	P
+grh:Data.allowedLoss	5	P
+grh:Data.sum_allowedLoss_mul_log_le	5	P
+grh:Data.norm_detCharAt_diagN_le	6	P
+grh:Data.name_lastColDatum_mem_raises	6	P
+grh:Data.chain₂_pairTranslates_eq_smul_chain	6	P
+grh:Data.gaugeLe_Bmu_at_N	6	P
+grh:Columns.hasType_markOperator	8	P
+grh:isRapid_modKernel	13	P
+grh:explicit_matching_of_sum	13	P
+grh:stdClassSum_rowStabilizer_eq	20	Annex I
+grh:explicit_matching	13	P
+grh:stdClassSum_det_modKernel_eq	13	P
+grh:stdClassSum_carrierXi_eq_carrierForm	13	P
+grh:DividedSplitting.norm_schur_inv_cols_le_weylGauge	14	P
+grh:DividedSplitting.weylGauge_cartanProduct_le	14	P
+grh:smallHookNumber	14	C
+grh:SmallFormValues	14	C
+grh:Data.Tables	14	P
+grh:splittingV	14	C
+grh:classAut_rowFixingLevel_eq_bot	14	P
+grh:glueLattice	14	C
+grh:lineScale	14	C
+grh:comparisonForm	14	P
+grh:inner_adjoint_comparisonForm	14	P
+grh:comparisonForm_mem_integralForms	14	P
+grh:normSqAt_comparisonForm_le	14	P
+grh:tableTheta_adjoint_eq_zero	14	P
+grh:exists_comparison_forms	14	P
+grh:Data.depth_indicator_jet	13	P
+grh:DividedLattice	14	C
+grh:DividedLattice.reducedInverse	14	P
+grh:DividedLattice.weilScalar	14	P
+grh:DividedLattice.reduceAt_conj_eq_one	14	Annex I
+grh:DividedLattice.exists_reducedInverse_eq	14	P
+grh:DividedSplitting.stackOverGenScalar	14	P
+grh:rowFixingLevel_le_levelOf	14	P
+grh:DividedSplitting.congruenceGroup	14	P
+grh:DividedSplitting.reduceAt_liftMod_congruenceGroup	14	Annex I
+grh:DividedSplitting.IsGlued	14	C
+grh:DividedSplitting.productForm	14	C
+grh:DividedSplitting.exists_congruenceGroup_inv_eq_one_sub	14	P
+grh:DividedSplitting.exists_isGlued	14	P
+grh:DividedSplitting.theta_productForm	14	P
+grh:DividedSplitting.theta_stdClassSum_productForm	14	Annex I
+grh:exists_twisted_classSum_ge	20	P
+grh:Data.exists_factorisation_le	20	P
+grh:Data.Pair.xiSum	20	P
+grh:Data.Pair.xiSum_mem	20	Annex I
+grh:Data.Pair.smul_apply_xiSum	20	Annex I
+grh:Data.exists_test_form_inner_kernelForm	20	P
+grh:Data.heightLe_inv_ratio	14	P
+grh:Data.heightLe_inv_heckeValueProd_div	14	P
+grh:Data.compressedGramOp	14	C
+grh:Data.adjoint_comp_eq_conj_smul	14	P
+grh:Data.det_compressedGramOp	14	P
+grh:Data.norm_det_compressedGramOp_padic_le	14	P
+grh:Data.norm_det_compressedGramOp_arch_le	14	P
+grh:Data.heightLe_liftVolume_ratio	14	P
+grh:Data.norm_mul_gProd_pow_mem_modulus	none	Annex I
+grh:Data.lineMultiplier_integral_and_small	14	P
+grh:Data.untwistedModulus	14	C
+grh:Data.ideal_untwistedModulus_eq_span	none	Annex I
+grh:Data.CarrierIndex	13	C
+grh:Data.FlatIndex	14	C
+grh:Data.SmallIndex	14	C
+grh:Data.SmallClasses	14	P
+grh:Data.basisVec	none	none
+grh:Data.LineChoice	14	P
+grh:Data.shortRows	14	C
+grh:Data.twistedChi	20	C
+grh:Data.twistedChi_hasWeight	20	Annex I
+grh:Data.PadIndex	14	C
+grh:Data.BigIndex	14	C
+grh:Data.padSigns	14	P
+grh:Data.negIndex	14	P
+grh:Data.posRowIndex	14	P
+grh:Data.untwistedAuxPair	none	none
+grh:Data.DetIndex	14	C
+grh:Data.linePoly	14	P
+grh:Data.bigCharExp	14	C
+grh:Data.carrierChar	14	C
+grh:Data.carrierChar_hasWeight	14	Annex I
+grh:Data.bigChar	14	P
+grh:Data.MemberIndex	14	P
+grh:Data.fNatural	14	P
+grh:Data.card_detIndex_add_bigCharExp	14	Annex I
+grh:Data.LPlusIndex	14	P
+grh:Data.regroupEquiv	14	C
+grh:Data.posEquiv	none	none
+grh:Data.detRows	14	C
+grh:Data.linePolyCoords	14	P
+grh:Data.forgetTwist	none	none
+grh:Data.lPlusDatum	14	P
+grh:Data.lineMultiplier	14	P
+grh:Data.card_detIndex	14	P
+grh:Data.weylNormSq_linePolyCoords_le	14	P
+grh:Data.toPoly_linePolyCoords	14	Annex I
+grh:Data.exists_denom_linePolyCoords	14	P
+grh:FitsRanks.sum_diagramWeight_eq_boxes	none	Annex I
+grh:Parameters.exists_algEquiv_norm_eq	6	P
+grh:Parameters.norm_jet_le_of_isAdmissibleComb	6	P
+grh:boxes_le_of_isHCParam	none	Annex I
+grh:exists_isHCParam_of_le	none	Annex I
+grh:exists_isHCParam_of_hasGap	11	Annex I
+grh:modKernel_embFin_mul	14	Annex I
+grh:sum_mem_integralAbove	none	Annex I
+grh:exists_modKernel_integral_bound	14	P
+grh:exists_reduceAt_mul_incl_eq	20	P
+grh:pointForm	20	C
+grh:inner_pointForm	20	P
+grh:kernelVector	14	C
+grh:rowFixingLevel	14	P
+grh:cosetKernelSum	14	P
+grh:descentsVanish_hypSum	19	P
+grh:stdClassSum_period_eq_zero	19	P
+grh:DividedSplitting.stdClassSum_inner_productForm_eq_zero	19	Annex I
+grh:Data.Pair.norm_conj_intAlgPart_le	20	P
+grh:Data.iota_goodProjTranslate_apply	none	Annex I
+grh:Data.goodProjTranslate_mem_integralForms	9	P
+grh:Data.normSqAt_goodProjTranslate_le	9	P
+grh:exists_int_vector_harmonicPoly_eq	20	P
+grh:carrierForm_spec	14	P
+grh:carrierForm_ne_zero	14	P
+grh:Data.negIndex_posRowIndex_spec	none	Annex I
+grh:Data.exists_fNatural_approx	14	P
+grh:FixesColsOff	14	C
+grh:rowStabilizer	14	C
+grh:columnDatum	14	C
+grh:columnDatum_mul_ite_eq	none	Annex I
+grh:blockSigns	13	C
+grh:posBlockEmb	13	C
+grh:posBlockEmb_spec	none	Annex I
+grh:matchedPoly	13	P
+grh:posFockVector	13	C
+grh:realPairWeil_stackedDetProd	none	Annex I
+grh:real_matching	13	P
+grh:normDet_sq_eq_pow_mul_det	13	P
+grh:Data.liftVolume	13	C
+grh:Data.volume_iota_eq_prod_liftVolume	13	P
+grh:Data.range_tupleIdem_le	none	Annex I
+grh:Data.groupAlgAction_auxLift	13	Annex I
+grh:Data.range_goodLift_le	13	Annex I
+grh:HasWeightNormLe	14	C
+grh:HasWeightNormLe.prod	14	Annex I
+grh:isRowType_auxPair	17	P
+grh:Data.eSign	14	P
+grh:Data.heckeCount	14	P
+grh:Data.linePair	14	P
+grh:Data.heckeValueProd	14	P
+grh:Data.exists_isFlat	20	P
+grh:Data.heightLe_norm_trivialLift_sq	20	P
+grh:Data.cosetKernelSum_eq_fNatural	14	P
+grh:Data.goodForms_mem_rapidOfLevel	none	Annex I
+grh:Data.mul_fNatural_mem_rapidOfLevel_and_hol	14	P
+grh:Data.tableTheta	14	C
+grh:Data.eq_zero_of_integral_fNatural_tableTheta	14	P
+grh:one_le_maxOpNorm	none	Annex I
+grh:integral_mul_holMinorsPi_le	14	P
+grh:isolation	14	P
+grh:firstMinimum_mul_le_hom	14	P
+grh:dataInner_traceChar	none	Annex I
+grh:norm_modKernel_sub_realInner_le	14	P
+grh:LevelPlaces.ChosenGL	8	C
+grh:firstBlockHom	4	C
+grh:auxLevel	19	C
+grh:AuxPair	19	C
+grh:AuxPair.levelGroup	19	C
+grh:AuxPair.resDetDatum	19	C
+grh:AuxPair.detExp	14	C
+grh:AuxPair.auxLevelChar	19	C
+grh:AuxPair.levelChar	19	C
+grh:AuxPair.FormV	19	C
+grh:AuxPair.chosenGLRep	19	C
+grh:AuxPair.formAction	4	C
+grh:AuxPair.tensorPoly	14	C
+grh:AuxPair.harmonicPoly	14	C
+grh:AuxPair.pairThetaKernel	6	C
+grh:AuxPair.auxDatum	19	C
+grh:AuxPair.fockDatum	13	C
+grh:AuxPair.conjKernel	none	none
+grh:AuxPair.θ	19	P
+grh:AuxPair.heckePolyOnForms	19	P
+grh:AuxPair.heckePolyOnForms_eq_smul	19	Annex I
+grh:AuxPair.rankDiff	19	C
+grh:AuxPair.testValue	19	C
+grh:AuxPair.Lifts	17	C
+grh:LevelPlaces.chosenModulusSq	8	C
+grh:map_block_eq_blockGL	none	Annex I
+grh:levelModulus_ideal_le	none	Annex I
+grh:places_levelModulus_false	none	Annex I
+grh:reduceToR₀	none	none
+grh:liftMod_mem_supportedOn	none	Annex I
+grh:atPlace_twistPlace_eq_one	none	Annex I
+grh:DividedSplitting	14	C
+grh:AuxPair.genIdele	14	P
+grh:AuxPair.genIntAdele	14	P
+grh:genIdele_apply_of_notMem	none	Annex I
+grh:reduction_levelModulus_eq_zero_iff	none	Annex I
+grh:DividedSplitting.genResidue	14	P
+grh:DividedSplitting.genResidue_smul_eq_iff	none	Annex I
+grh:stackedDet	6	C
+grh:unitModulus	none	none
+grh:carrierForm	13	P
+grh:carrierXi	13	P
+grh:exists_det_fromCols	none	Annex I
+grh:twoSidedSubst	none	none
+grh:inFirstCols	none	none
+grh:stackedDetProd	14	C
+grh:twoSidedSubst_stackedDetProd	none	Annex I
+grh:firstColsCoord	20	C
+grh:twoSidedSubst_firstColsCoord	none	Annex I
+grh:Parameters.bigOmega_pos	3	Annex I
+grh:Parameters.jetScale_ne_zero	6	Annex I
+grh:Parameters.exists_isJetConjugate_generator	6	P
+grh:Parameters.integralAfter.of_integral	none	Annex I
+grh:Parameters.finHeisOp_mem_standardData	6	P
+grh:Parameters.omega_mem_standardData	6	P
+grh:Parameters.norm_jetSeries_le	6	P
+grh:Parameters.norm_jet_jetSeries_le_one	6	P
+grh:Kernel.raises	6	C
+grh:Kernel.smul_mem_raises	6	Annex I
+grh:Parameters.pairWeil_mem_standardData	6	P
+grh:Parameters.mem_raises_of_jet_bound	6	P
+grh:Parameters.mem_raises_of_standardData	6	P
+grh:Parameters.mem_raises_of_dvd	6	Annex I
+grh:Parameters.exists_semilinear_isJetConjugate	6	P
+grh:IsFrobPacking	13	P
+grh:Data.ne_d_of_placeClass_eq	none	Annex I
+grh:Data.summable_localAsk	20	Annex I
+grh:Data.depthLossInt	13	P
+grh:Data.exists_isFrobPacking	13	P
+grh:CMLattice.jet_theta_prod_integral	6	P
+grh:exists_norm_eq_inv_pow_bounds	6	Annex I
+grh:norm_coeff_le_of_deriv	6	Annex I
+grh:IsIntegralOnNullCone	6	C
+grh:coeff_subst_tangent	none	Annex I
+grh:CMLattice.exists_formal_parameter	6	P
+grh:Space.taylor_line_eq_subst_jetSeries	6	Annex I
+grh:Space.eq_zero_of_jetSeries_eq_zero	none	Annex I
+grh:Space.jetSeries_eq_prod	6	Annex I
+grh:Parameters.latticeModule_cmCurve	6	Annex I
+grh:Parameters.omega₀_mem_cmCurve_lattice	6	Annex I
+grh:Parameters.norm_map_psi₀	none	Annex I
+grh:Parameters.exists_finitePart_of_isTightFrame	6	P
+grh:isAdmissibleComb_name	6	Annex I
+grh:Parameters.vacuumScale	6	C
+grh:Parameters.intVacuum	6	C
+grh:Parameters.integralAfter	6	P
+grh:Parameters.standardData	6	P
+grh:Parameters.intVacuum_finVec_eq_prod	6	P
+grh:Parameters.norm_intVacuum_le	6	P
+grh:Parameters.norm_intVacuum_le_one	6	P
+grh:Parameters.norm_dataInner_le	6	Annex I
+grh:Parameters.exists_intVacuum_ne_zero	6	P
+grh:exists_null_coupling_frames	7	P
+grh:norm_schurJet_le	7	P
+grh:CMLattice.katz_divisibility_limit	13	P
+grh:Data.localAsk	9	P
+grh:Data.forcedPart	20	P
+grh:Data.gain	9	P
+grh:Data.IsSmallNonsplit	5	C
+grh:Data.IsShortPrime	5	C
+grh:Data.loss	5	P
+grh:Data.ceilLogM	9	C
+grh:Data.deltaP	9	P
+grh:Data.jetCeil	5	P
+grh:Data.o₀	8	C
+grh:Data.IsServed	9	P
+grh:Data.IsCollision	9	P
+grh:Data.collisionSum	9	P
+grh:couplingCount	7	C
+grh:Data.κ	9	P
+grh:Data.lastEntry	none	none
+grh:Data.keptColumns	6	C
+grh:Data.columnsY	6	C
+grh:hasSum_live_inv_pow	none	Annex I
+grh:Parameters.vacuumRoot	6	P
+grh:Parameters.norm_gal_vacuumRoot	6	P
+grh:Parameters.cmCurve	6	C
+grh:Parameters.Ω₀	6	C
+grh:Parameters.areaScale	6	C
+grh:Parameters.periodFactor	6	C
+grh:Parameters.jetScale	6	P
+grh:sum_pow_eq_zero_of_null	6	Annex I
+grh:coeff_sum_frob_ne_zero_iff	6	Annex I
+grh:Parameters.thetaProducts	6	C
+grh:Parameters.exists_frame_rows_frob	6	P
+grh:Parameters.thetaProducts_normal_form	6	P
+grh:Parameters.coe_trace_eq_sum	none	Annex I
+grh:Parameters.herm_mem_quadInt	6	Annex I
+grh:Parameters.adeleExtension_alpha	6	P
+grh:Parameters.norm_iota_periodFactor	6	P
+grh:Parameters.norm_periodFactor_mul_conj_le_one	6	P
+grh:Parameters.norm_iota_periodFactor_eq_one	6	Annex I
+grh:Parameters.isTightFrame_zeta_pow	6	P
+grh:Parameters.exists_cyclotomic_different_factor	6	P
+grh:Parameters.exists_isTightFrame	6	P
+grh:Lift.IsInJumpWindow	18	P
+grh:Lift.raisedAtE	18	P
+grh:Lift.twoWindows	18	C
+grh:Lift.NoMultipleNear	18	P
+grh:Lift.sum_twoWindows_le	18	P
+grh:Lift.KummerChart.JumpLattice.tau_pow_smul_mem_ainfLattice_of_chi	18	P
+grh:Lift.KummerChart.PairingSide.constantAt	18	P
+grh:Lift.KummerChart.PairingSide.liftIdeal	18	P
+grh:Lift.KummerChart.PairingSide.KillsCokernel	18	P
+grh:Lift.KummerChart.PairingSide.mem_liftIdeal_iff	18	Annex I
+grh:Lift.KummerChart.PairingSide.phi_pow_smul_constantAt	18	Annex I
+grh:Lift.KummerChart.PairingSide.mul_E_pow_mem_liftIdeal_one	18	P
+grh:Lift.KummerChart.PairingSide.liftIdeal_le_of_p_pow_mem	18	P
+grh:Lift.KummerChart.PairingSide.constantAt_mem_locLetterPart	18	Annex I
+grh:Lift.KummerChart.PairingSide.phi_pow_mem_liftIdeal_iff	18	P
+grh:Lift.KummerChart.PairingSide.p_pow_mul_z_pow_mem_liftIdeal_iff	18	P
+grh:Lift.KummerChart.PairingSide.exists_lift_of_mem_liftIdeal	18	P
+grh:Lift.KummerChart.PairingSide.mem_liftIdeal_of_derivation	18	P
+grh:Lift.KummerChart.PairingSide.mem_liftIdeal_zero_of_mem_one	18	P
+grh:Lift.KummerChart.PairingSide.mem_liftIdeal_of_mul_E_pow	18	P
+grh:Lift.KummerChart.PairingSide.exists_z_pow_mem_liftIdeal	18	P
+grh:Lift.KummerChart.PairingSide.killsCokernel_of_isUnramified	18	P
+grh:Lift.KummerChart.PairingSide	18	P
+grh:Lift.KummerChart.PairingSide.extLattice	18	C
+grh:Lift.KummerChart.PairingSide.trivLattice	18	C
+grh:Lift.KummerChart.PairingSide.projTriv	18	C
+grh:Lift.KummerChart.PairingSide.wittFst	18	C
+grh:Lift.KummerChart.PairingSide.tensorLattice	18	C
+grh:Lift.Pairing.thirdSide	18	P
+grh:Lift.Pairing.wittPairing	18	C
+grh:Lift.Pairing.IsSafe	18	P
+grh:Lift.Pairing.ScaledCupBounds	18	C
+grh:Lift.Pairing.ScaledCupBounds.of_isSafe	18	P
+grh:Lift.KummerChart.cost	18	P
+grh:Lift.KummerChart.exists_depth_step	18	P
+grh:Lift.KummerChart.exists_depth_step_zero	18	P
+grh:Lift.KummerChart.JumpLattice.withExponents	18	P
+grh:Lift.KummerChart.JumpLattice.locLetterPart	18	P
+grh:Lift.KummerChart.JumpLattice.valueAt_zero	none	Annex I
+grh:Lift.KummerChart.JumpLattice.frobE_smul_mem_kisinLocAinf_iff	18	Annex I
+grh:Lift.KummerChart.JumpLattice.frobEUnit_zpow_smul_mem_kisinLoc	18	Annex I
+grh:Lift.KummerChart.JumpLattice.Hom.wittMap_mem_kisinLocAinf	18	Annex I
+grh:Lift.KummerChart.JumpLattice.Hom.wittMap_mem_kisinLoc	18	Annex I
+grh:Lift.KummerChart.JumpLattice.gal_smul_mem_kisinLocAinf	18	Annex I
+grh:Lift.KummerChart.JumpLattice.mem_withExponents_of_mem_hodgeFil	18	Annex I
+grh:Lift.KummerChart.JumpLattice.mem_withExponents_of_le	18	Annex I
+grh:Lift.KummerChart.JumpLattice.valueAt_mem_hodgeFil_of_mem_ainfLattice	18	Annex I
+grh:Lift.KummerChart.JumpLattice.Hom.map_mem_withExponents	18	Annex I
+grh:Lift.KummerChart.JumpLattice.mem_withExponents_of_smul	18	Annex I
+grh:Lift.KummerChart.JumpLattice.frobEUnit_zpow_mem_withExponents	18	P
+grh:Lift.KummerChart.JumpLattice.kisinLocAinf_le_fracSpan	18	Annex I
+grh:Lift.KummerChart.JumpLattice.valueAt_smul_sub	18	Annex I
+grh:Lift.KummerChart.JumpLattice.smul_sub_mem_withExponents	18	P
+grh:Lift.KummerChart.JumpLattice.smul_sub_mem_zTau_kisinLocAinf	18	P
+grh:Lift.KummerChart.JumpLattice.phi_pow_mem_kisinLoc	18	Annex I
+grh:Lift.KummerChart.JumpLattice.span_kisinLoc	18	Annex I
+grh:Lift.KummerChart.JumpLattice.valueAt_mem_valueField	18	Annex I
+grh:Lift.KummerChart.JumpLattice.exists_coordRetract	18	P
+grh:Lift.KummerChart.JumpLattice.coordRetract	18	C
+grh:Lift.KummerChart.JumpLattice.coordRetract_sum	18	Annex I
+grh:Lift.KummerChart.JumpLattice.coordRetract_of_mem_kisinLoc	18	Annex I
+grh:Lift.KummerChart.JumpLattice.Hom.map_coordRetract	18	P
+grh:Lift.KummerChart.JumpLattice.valueAt_mem_of_hodgeFil_le	18	Annex I
+grh:Lift.KummerChart.JumpLattice.smul_sub_mem_zTauUnit_smul_of_deep	18	Annex I
+grh:Lift.IsTameType	18	C
+grh:Lift.KummerChart.letterJumps	18	C
+grh:Lift.KummerChart.universalSide	18	C
+grh:Lift.KummerChart.mem_cupOrthogonal_of_scaledCupBounds	18	Annex I
+grh:Lift.KummerChart.few_low_jumps	18	P
+grh:Lift.tame_types_exponent	18	P
+grh:Lift.KummerChart.PairingSide.deepConstants	18	C
+grh:Lift.KummerChart.PairingSide.relLength_deepConstants_le	18	P
+grh:Lift.KummerChart.PairingSide.exists_relLength_deepConstants_le	18	P
+grh:Lift.KummerChart.PairingSide.exists_scaledCupBounds_few_low_jumps	18	P
+grh:Lift.KummerChart.JumpLattice.locKisinPart	18	C
+grh:Lift.KummerChart.JumpLattice.invariantsMod	18	C
+grh:Lift.KummerChart.JumpLattice.cost_le_of_isUnramified	18	Annex I
+grh:Lift.KummerChart.JumpLattice.improvedExponent	18	P
+grh:Lift.KummerChart.JumpLattice.mem_withExponents_of_deep	18	P
+grh:Lift.KummerChart.JumpLattice.galMonoid_smul_localFieldOf	18	Annex I
+grh:Lift.KummerChart.JumpLattice.exists_reaches_depth_succ	18	P
+grh:Lift.KummerChart.JumpLattice.wittPairing	18	C
+grh:Lift.KummerChart.JumpLattice.wittPairing_letterProj_left	18	Annex I
+grh:Lift.KummerChart.JumpLattice.wittPairing_mem_saturateBy	18	Annex I
+grh:Lift.KummerChart.JumpLattice.frobExponent	18	P
+grh:Lift.KummerChart.JumpLattice.mem_hodgeFil_of_hodge_basis	18	Annex I
+grh:Lift.KummerChart.JumpLattice.valueAt_coordRetract_sub_mem_hodgeFil	18	Annex I
+grh:Lift.KummerChart.JumpLattice.coordRetract_mem_withExponents	18	P
+grh:Lift.KummerChart.JumpLattice.phi_pow_mem_withExponents	18	Annex I
+grh:Lift.KummerChart.JumpLattice.mem_withExponents_stdExponent_iff	18	P
+grh:Lift.KummerChart.JumpLattice.letterProj_mem_withExponents	18	Annex I
+grh:Lift.KummerChart.JumpLattice.letterProj_mem_of_valueFieldPoints	18	Annex I
+grh:Lift.KummerChart.JumpLattice.wittPairing_mem_withExponents	18	Annex I
+grh:Lift.KummerChart.tateLattice	18	C
+grh:Lift.KummerChart.PairingSide.stepBack_zero	none	Annex I
+grh:Lift.KummerChart.PairingSide.inclKer	18	C
+grh:Lift.KummerChart.PairingSide.projTrivLoc	18	C
+grh:Lift.KummerChart.PairingSide.deepElements	18	C
+grh:Lift.KummerChart.PairingSide.kerWithExponents	18	C
+grh:Lift.KummerChart.PairingSide.Reaches	18	C
+grh:Lift.KummerChart.PairingSide.SidePairing	18	P
+grh:Lift.KummerChart.PairingSide.pointsOver	18	P
+grh:Lift.KummerChart.PairingSide.HasDeepPoint	18	C
+grh:Lift.KummerChart.PairingSide.wittFst_inclKer	18	Annex I
+grh:Lift.KummerChart.PairingSide.isSafe_sum	18	P
+grh:Lift.KummerChart.PairingSide.exists_extend_form	18	P
+grh:Lift.KummerChart.PairingSide.Reaches.mem_of_stable	18	Annex I
+grh:Lift.KummerChart.PairingSide.kerWithExponents_le_deepElements	18	Annex I
+grh:Lift.KummerChart.PairingSide.exists_inclKer_eq_of_projTriv_eq_zero	18	P
+grh:Lift.KummerChart.PairingSide.pointsOver_nonempty_of_killsCokernel	18	P
+grh:Lift.KummerChart.PairingSide.exists_reaches_deep	18	P
+grh:Lift.KummerChart.PairingSide.pointsOver_nonempty_of_costs	18	P
+grh:Lift.KummerChart.PairingSide.smul_sub_mem_kerWithExponents	18	Annex I
+grh:Lift.KummerChart.PairingSide.sub_mem_kerWithExponents_of_pointsOver	18	Annex I
+grh:Lift.KummerChart.PairingSide.phi_pow_smul_mem_pointsOver	18	Annex I
+grh:Lift.KummerChart.PairingSide.wittPairing_constantAt_and_thirdPairing	18	Annex I
+grh:Lift.KummerChart.PairingSide.SidePairing.isSafe_of_exponents	18	P
+grh:Lift.KummerChart.PairingSide.SidePairing.isSafe_smul_sub	18	P
+grh:Lift.KummerChart.PairingSide.pointsOver_nonempty_of_noMultipleNear	18	Annex I
+grh:Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_killsCokernel	18	Annex I
+grh:Lift.KummerChart.JumpLattice.raiseExponent	18	C
+grh:Lift.KummerChart.JumpLattice.exists_comb_of_jumpMultiplicity_le	18	P
+grh:Lift.KummerChart.JumpLattice.shiftedStd	18	C
+grh:Lift.KummerChart.JumpLattice.constantsModE	18	C
+grh:Lift.KummerChart.JumpLattice.coeff_mem_constantsModE	18	P
+grh:Lift.KummerChart.JumpLattice.letterProj_mem_constantsModE	18	Annex I
+grh:Lift.KummerChart.PairingSide.pointsOver_nonempty_of_long_gap	18	P
+grh:Lift.TameChart	18	C
+grh:Lift.TameChart.exists_z_smul_eq_sum_tameGen	18	P
+grh:Lift.TameChart.aeval_linearFrob_extLattice_eq_zero	18	P
+grh:Lift.TameChart.killsCokernel_of_isKilledBy	18	P
+grh:Lift.exists_tameChart	18	Annex I
+grh:Lift.KummerChart.PairingSide.killsCokernel_at_cut	18	P
+grh:Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_cut_windows	18	P
+grh:Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_sparse_thick	18	P
+grh:Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_two_sizes	18	P
+grh:Frame	9	C
+grh:Filling.IsBessel	9	C
+grh:Shape.besselGraph	9	C
+grh:Shape.besselGraphChart	9	C
+grh:Shape.besselGraphMeasure	9	C
+grh:Shape.besselGraphMeasure_finiteOnCompacts	9	Annex I
+grh:Shape.besselGraphMeasure_isMulRightInvariant	9	P
+grh:besselGraph_fst_mem_besselS	9	Annex I
+grh:lintegral_unfold_besselGraphMeasure	9	Annex I
+grh:besselGraph_trace_mul_sub_eq_zero	9	P
+grh:besselPairHom	9	P
+grh:HasPeakAt	9	C
+grh:IsSteep.exists_isTwoFactor_besselPairHom	9	P
+grh:isProperMap_fst_besselPairHom	none	Annex I
+grh:exists_isBesselFunction	9	P
+grh:gapWeightedNormSq	9	C
+grh:sum_norm_lie_coordProj_sq	9	P
+grh:norm_weightMinors_sq_le_exp	9	Annex I
+grh:dsCoeff_gaussian_shape	9	P
+grh:exists_det_compress_eq_exp_logOneAdd	9	P
+grh:exists_principalMinor_eq_exp	9	P
+grh:norm_poincare_period_sub_le	13	P
+grh:IsTwoFactor.laplace_method	9	P
+grh:IsSteep.exists_isTwoFactor_restriction	13	P
+grh:HCParam.phase	9	C
+grh:IsSteep	9	P
+grh:subOnePair	9	C
+grh:HCParam.laplaceIntegrand	9	P
+grh:IsTwoFactor	9	P
+grh:exists_unitary_sub_one_eq_inclMatrix	9	Annex I
+grh:norm_sq_add_re_trace_le	9	Annex I
+grh:IsTwoFactor.phase_logOneAdd	9	Annex I
+grh:dsCoeff_mul_eq_of_zero_weight_block	9	Annex I
+grh:norm_dsCoeff_pow_four_le	9	P
+grh:IsTwoFactor.exists_near_one	9	P
+grh:LevelPlaces.TwistGL	13	C
+grh:LevelPlaces.twistLift	8	C
+grh:AuxPair.levelIndicator	14	C
+grh:AuxPair.pairWeil_upsilon	none	Annex I
+grh:AuxPair.paramV	11	C
+grh:AuxPair.isHCParam_paramV	11	Annex I
+grh:AuxPair.FitsParams	14	C
+grh:realPairWeil_fockLetters	none	Annex I
+grh:AuxPair.realPairWeil_harmonicPoly	13	Annex I
+grh:AuxPair.FitsParams.exists_isJointHarmonic	13	Annex I
+grh:AuxPair.FitsParams.isEdge	13	Annex I
+grh:AuxPair.pairWeil_fockDatum	none	Annex I
+grh:AuxPair.conjKernel_equivariant	14	Annex I
+grh:AuxPair.theta_eq_smul_star_lift_swap	14	Annex I
+grh:IsPrimitiveLabel	11	P
+grh:IsPrimitiveLabel.scaleRoots	17	P
+grh:IsPrimitiveLabel.isPrimitiveRoot_prod_roots	11	Annex I
+grh:goodTuples	11	P
+grh:exists_labelIdem_eq_off_irreducible	none	Annex I
+grh:bad_share_le	11	P
+grh:Data.exists_common_hecke_rallis	13	Annex I
+grh:Data.trace_heckeOnGood_eq	11	Annex I
+grh:Data.det_heckeOnGood_eq	11	Annex I
+grh:Data.goodForms_inf_eigenPart_eq_bot	11	Annex I
+grh:Data.finrank_rows_eq_finrank_goodForms	11	Annex I
+grh:Shape.besselIndexEquiv	9	C
+grh:Data.m_eq_two_mul_varrho_add_two	6	P
+grh:Data.levelNorm_mem_and_notMem_of_mem_Q	none	Annex I
+grh:Data.levelPlaces	5	C
+grh:Data.nonempty_modulus_places	none	Annex I
+grh:Data.chosenIdele	8	C
+grh:Data.ideleA	6	C
+grh:Data.piIdele	9	C
+grh:Data.piIdele_spec	4	Annex I
+grh:Data.latticeScale	6	P
+grh:Data.indexEquivY	6	P
+grh:Data.exists_spaceY	4	Annex I
+grh:Data.spaceY	4	C
+grh:Data.isStd_spaceY	6	Annex I
+grh:Data.spaceW	4	C
+grh:Data.principalForms	8	C
+grh:Data.principalRep	4	P
+grh:Data.goodForms	4	P
+grh:Data.rows	4	P
+grh:Data.rowDim	1	C
+grh:Data.auxPair	13	C
+grh:Data.varsigma_add_w_gap	13	Annex I
+grh:Data.hasGap_signsY_paramW	none	Annex I
+grh:Data.hasGap_paramW	none	Annex I
+grh:Data.isCuspKernel_paramW	none	Annex I
+grh:Data.isCentralProj_e₀	11	Annex I
+grh:Data.reflectionSum_mul_e₀	11	Annex I
+grh:Data.hasParahoricType_chosenGLRep	11	Annex I
+grh:Data.HasRigidLabels	11	C
+grh:Data.hasRigidLabels_spaceW	11	Annex I
+grh:Data.hasRigidLabels_spaceY_zero	11	Annex I
+grh:exists_line_stabilizer_log	19	P
+grh:weightedSum	19	P
+grh:mul_weightedSum	19	P
+grh:map_eq_of_weights_modEq	19	Annex I
+grh:one_prime_first_order	19	P
+grh:BaseLevel.weightedSum_ext	19	Annex I
+grh:BaseLevel.charpoly_mem_heckeAlgebra	19	Annex I
+grh:BaseLevel.traceElem	19	C
+grh:BaseLevel.exists_tie	19	P
+grh:Data.isEigenform_of_hasHeckePolyAt	none	Annex I
+grh:Data.occurringLabels_subsingleton	none	Annex I
+grh:IsConjSelfDual	17	C
+grh:crudeUnit	18	P
+grh:SelmerLengthLe	18	P
+grh:IsColumn	17	C
+grh:IsRow	17	C
+grh:chiOneInv	17	C
+grh:chiOneInv_spec	17	Annex I
+grh:normalisedRep	17	C
+grh:twistedLabel	17	C
+grh:IsApt	11	C
+grh:tupleProj	11	C
+grh:HasRow	17	C
+grh:IsLabelledColumn	17	C
+grh:g_pow_sub_one_dvd_chosenGroupOrder	none	Annex I
+grh:ellVal_le_crudeUnit	17	Annex I
+grh:card_le_of_subset_placesAboveG	none	Annex I
+grh:exists_chosen_notMem_placesDividing	none	Annex I
+grh:IsLatticeIn.exists_algHom	none	Annex I
+grh:IsLatticeIn.continuous	none	Annex I
+grh:IsLatticeIn.eq_one	none	Annex I
+grh:IsLatticeIn.trace_eq	none	Annex I
+grh:IsApt.card_le	none	Annex I
+grh:IsApt.isSymmetric_tupleProj	none	Annex I
+grh:IsApt.tupleProj_eq_self_of_mem_range	none	Annex I
+grh:IsApt.range_tupleProj_mem_invtSubmodule	none	Annex I
+grh:frequently_isSplit_notMem_places	none	Annex I
+grh:exists_baseLevel	19	Annex I
+grh:obeyingCocycles	18	P
+grh:obeyingCocycles.exists_graph_subrepresentation	18	P
+grh:RowBlockIndex	none	none
+grh:blockRep	19	C
+grh:AuxPrimeData	17	C
+grh:IsAnticyclotomicAt	17	C
+grh:IsAuxiliary	17	P
+grh:IsFamily	20	C
+grh:exists_isAnticyclotomicAt	17	P
+grh:evenClasses	18	P
+grh:IsNewPlaces	20	C
+grh:withConjInv	17	C
+grh:IsPrimeTriangle	18	P
+grh:IsAuxTwist	18	C
+grh:four_dvd_cycChar_sub_one	none	Annex I
+grh:IsNewPlaces.cycInv_withConjInv	none	Annex I
+grh:IsNewPlaces.mem_selmerModule_of_tame_eq_zero	17	P
+grh:unionWithConj	17	P
+grh:pointChar	17	C
+grh:twistAtPoint	17	C
+grh:reduceModPow	17	C
+grh:IsBalanced	17	P
+grh:IsPencil	17	C
+grh:tieRelations	17	C
+grh:idOrConjInv_mem_inertiaAbove	none	Annex I
+grh:exists_corepresenting_coords	19	Annex I
+grh:crystalline_defect_le	18	P
+grh:matrixLattice	none	none
+grh:finrank_crysCocycles_eq_add_neg_jumps	18	P
+grh:normLength_defect_le	18	P
+grh:exists_cycChar_pow_sub_one_dvd	19	P
+grh:denominatorLe_rowBudget	19	P
+grh:localChart	none	Annex I
+grh:coeffEmb	none	none
+grh:ZfAt	18	C
+grh:crysRels	19	C
+grh:blockLoss	18	C
+grh:obeying_crysRels	none	Annex I
+grh:cmSign	17	C
+grh:complexEmbOf	20	C
+grh:IsRowType	17	C
+grh:lambdaLoss	18	C
+grh:loss	18	P
+grh:coeffEmb_surjective	none	Annex I
+grh:tateTwist_smul	none	Annex I
+grh:IsCompletionGroup.complexEmbOf_eq_iff	none	Annex I
+grh:IsCompletionGroup.index_eq_card_range	none	Annex I
+grh:sum_complexEmbOf_le	none	Annex I
+grh:norm_gram_det_le_of_operators	19	P
+grh:LevelPlaces.LevelForm.innerAt_heckePolyOnForms	14	P
+grh:AuxPair.groupAlgAction	4	P
+grh:AuxPair.IsTested	20	C
+grh:AuxPair.IsTestForm	20	C
+grh:DenominatorLe	19	C
+grh:AuxPair.isOfFinOrder_prod_psi_det	none	Annex I
+grh:AuxPair.innerAt_formAction	4	Annex I
+grh:AuxPair.range_groupAlgAction_mem_invtSubmodule	none	Annex I
+grh:AuxPair.heckePolyOnForms_comm	19	Annex I
+grh:AuxPair.innerAt_groupAlgAction	11	Annex I
+grh:AuxPair.normSqAt_starProjection_le	14	P
+grh:Data.IsSplitOffLevel	17	C
+grh:Data.heckeAlgebra	19	C
+grh:Data.heckeOperator	19	C
+grh:Data.eigenPart	19	C
+grh:Data.isSphericalWith_of_mem_eigenPart	17	Annex I
+grh:Data.occurringLabels	11	C
+grh:Data.dvd_card_resField_sub_one	none	Annex I
+grh:Data.exists_hecke_proj_eigenPart	19	Annex I
+grh:Data.commute_heckeAlgebra_principalRep	none	Annex I
+grh:Data.heckeOnGood	19	C
+grh:Data.principalRep_mem_eigenPart	none	Annex I
+grh:Data.finite_eigenPart	none	Annex I
+grh:Data.iSup_eigenPart	19	Annex I
+grh:AuxPair.theta_mul_eq_theta_formAction	14	Annex I
+grh:Data.exists_theta_to_principalForms	none	Annex I
+grh:Data.auxLift	13	C
+grh:Data.RankOneIndex	20	C
+grh:Data.goodLift	13	C
+grh:Data.Pair.IsRamified	20	C
+grh:Data.Pair.IsRankOne	14	C
+grh:Data.B₀	14	P
+grh:Data.IsFitFamily	20	C
+grh:exists_isFitFamily	20	P
+grh:isApt_auxPair	19	Annex I
+grh:isApt_rank_one	19	Annex I
+grh:trivialLift_mem_range_tupleProj_rank_one	none	Annex I
+grh:isConjSelfDual_of_attached	17	P
+grh:local_clauses_of_conjPlace	17	Annex I
+grh:orthogonal_mem_invtSubmodule_hecke	none	Annex I
+grh:le_of_isotypic_mem	19	Annex I
+grh:exists_integral_multiple_eval_one	none	Annex I
+grh:exists_eventually_no_eigenvalue_one	19	P
+grh:isRoot_hecke_string	19	P
+grh:eventually_heckePoly_eq_string_mul	19	P
+grh:norm_pow_sub_pow_eq_one	none	Annex I
+grh:exists_inertia_eigenvalues	17	P
+grh:IsLabelledColumn.isRow	17	P
+grh:normalisedRep_quadratic_on_inertia	17	P
+grh:IsLabelledColumn.twist_avatar	17	Annex I
+grh:isLabelledColumn_of_hasProductLabel	17	P
+grh:Data.algebraMap_mem_cycloField	none	Annex I
+grh:AbsGal	16	C
+grh:placesAboveG	8	C
+grh:badPlaces	18	C
+grh:placesDividing_union_subset_badPlaces	none	Annex I
+grh:norm_natCast_le_norm_sub_of_pow_eq_one	none	Annex I
+grh:cycInv_eq_of_isFrob	none	Annex I
+grh:Data.TameChar.invAvatar	20	C
+grh:avatar_conjGal_mul	16	Annex I
+grh:isLabelledAt_avatar	20	Annex I
+grh:isChosen_chosenPlace	none	Annex I
+grh:card_le_torsion_of_isotropic	17	P
+grh:exists_sharp_fitting_poly	15	P
+grh:dvd_one_add_mul_pow_sub_one	none	Annex I
+grh:block_defect_le_at_place	18	P
+grh:LValueData.twistedCentralOp	20	C
+grh:LValueData.inner_twistedCentralOp	none	Annex I
+grh:LValueData.twistedCentralOp_kernelForm	20	P
+grh:LValueData.twistedCentralOp_trivialLift	none	Annex I
+grh:DenominatorLe.rank_one_bound	20	P
+grh:eq_zero_of_mem_evenClasses	18	Annex I
+grh:IsSplitPlace	17	C
+grh:primeBelowPlus	none	none
+grh:IsLaw	18	C
+grh:primeBelowPlus_star	none	Annex I
+grh:exists_isLaw	18	P
+grh:blockFlattenAlgEquiv	none	none
+grh:amitsur_charpoly_mem_matrix	19	P
+grh:exists_ribet_element_cramer	19	P
+grh:ribetNormaliser	19	C
+grh:rowBudget	19	C
+grh:obeyingCocycles.mem_selmerModule	18	P
+grh:isTraceIdeal_withConjInv	19	P
+grh:sum_blockLoss_le	18	P
+grh:ribet_columns	19	P
+grh:HasTriangleCost	19	P
+grh:exists_mem_fittingIdeal_block	19	P
+grh:IsTraceIdeal	19	C
+grh:IsRibetElement	19	C
+grh:ribet_first_order	19	P
+grh:exists_root_of_unity_eval_large	15	P
+grh:exists_roots_of_unity_ellVal_le	15	P
+grh:isTameType_of_roots	none	Annex I
+grh:IsColumn.eq_one_of_mem_inertiaAbove	17	Annex I
+grh:inClass_of_isLatticeIn	18	Annex I
+grh:relLength_obeyingCocycles_le	18	P
+grh:IsRow.eventually_isBalanced	18	P
+grh:exists_row_for_all_twists	17	P
+grh:exists_hasRow_auxPair	17	P
+grh:add_conjGal_mem_evenClasses	18	P
+grh:hasTriangleCost_tateTwist	18	P
+grh:fixes_emb_of_fixes_rootsOfUnity	none	Annex I
+grh:cmSign_spec	none	Annex I
+grh:placeClass_ratio	18	Annex I
+grh:not_thick_of_short_arc	none	Annex I
+grh:cmSign_eq_of_thick	none	Annex I
+grh:evalConjPair	17	C
+grh:mem_selmerZ1_of_mem_selmerModule	19	Annex I
+grh:IsPencil.char_tame_gen	none	Annex I
+grh:IsPencil.pointChar_idOrConjInv	17	Annex I
+grh:IsPencil.length_le_of_drop_ties	17	P
+grh:IsPencil.length_le_of_unseen_class	17	P
+grh:tilting	17	P
+grh:exists_isPrimeTriangle	18	P
+grh:exists_mFoldTwist_selmerLengthLe	18	P
+grh:exists_isPencil	18	P
+grh:exists_anticyclotomic_twist	18	P
+grh:Data.Pair.exists_isIntegralMeasure	20	P
+grh:coprime_q_of_isAuxiliary	17	Annex I
+grh:tameCharOfAuxiliary	20	C
+grh:invAvatar_eq_of_artinMap_eq	20	P
+grh:exists_tameChar_invAvatar_eq	20	P
+grh:exists_isFamily	20	P
+grh:ClassMean.conjSubst	7	P
+grh:ClassMean.map_C_mul_mul_C	7	Annex I
+grh:ClassMean.eq_top_of_eval_monomial	7	Annex I
+grh:ClassMean.exists_invariant_diagonal_form	7	P
+grh:ClassMean.exists_mean	7	P
+grh:index_borel_le	8	Annex I
+grh:TwistingData.excessCone	8	P
+grh:TwistingData.finrank_excessCond_le_volume	8	P
+grh:TwistingData.excessWeight_dotProduct_permStep	8	P
+grh:TwistingData.exists_mem_excessCone_mem_Icc	8	P
+grh:volume_sum_mem_Icc_le	8	P
+grh:HeckeSizes	8	C
+grh:TwistingData.index_mul_finrank_excessCond_le	8	P
+grh:TwistingData.sum_finrank_deepForms_le	8	P
+grh:TwistingData.sum_deepIndicator	8	P
+grh:TwistingData.exists_le_weight_of_mem_deepForms	8	P
+grh:TwistingData.card_le_finrank_translatesIn	7	Annex I
+grh:TwistingData.of_pairing	7	P
+grh:TwistingData.exists_depth_factorization	8	P
+grh:exists_tensor_dual	none	Annex I
+grh:TwistingData.exists_projector	8	P
+grh:TwistingData.hasType_twisted_hecke	8	P
+grh:TwistingData.frobGenericMatrix	8	C
+grh:TwistingData.frobOperator	8	C
+grh:TwistingData.letterConj	8	C
+grh:TwistingData.indexWeight	8	P
+grh:TwistingData.frobOperator_map	8	Annex I
+grh:TwistingData.frobOperator_mem	8	P
+grh:TwistingData.X_mem_gaussFiltration	8	Annex I
+grh:TwistingData.p_dvd_cj_frobenius_sub	8	P
+grh:TwistingData.pow_dvd_coeff_conj_frobOperator	8	P
+grh:TwistingData.degree_le_of_coeff_frobOperator	8	Annex I
+grh:permStep	8	C
+grh:slab	8	C
+grh:pieriCone	8	C
+grh:det_interlacing_indicator	8	P
+grh:isBounded_inter_slab	8	Annex I
+grh:volume_inter_slab_eq_signed_sum	8	P
+grh:prod_mul_volume_inter_slab	8	P
+grh:stepanov_count	8	P
+grh:IsRealFiltration	8	P
+grh:adicFiltration	8	C
+grh:gaussFiltration	8	P
+grh:mem_adicFiltration_of_nonpos	none	Annex I
+grh:monomial_mem_gaussFiltration	none	Annex I
+grh:aeval_sub_mem_of_gaussFiltration	8	P
+grh:TwistingData.root_lemma	8	P
+grh:twoBlock	8	C
+grh:TwistingData	8	P
+grh:TwistingData.map	none	none
+grh:TwistingData.letterMatrix	8	C
+grh:TwistingData.polyAction	8	C
+grh:TwistingData.letterRep	8	C
+grh:TwistingData.deepIndicator	8	P
+grh:TwistingData.depth	8	P
+grh:TwistingData.rootVar	8	P
+grh:TwistingData.excessWeight	8	P
+grh:TwistingData.translatesIn	8	P
+grh:TwistingData.excessCond	8	P
+grh:TwistingData.deepForms	8	P
+grh:TwistingData.one_lt_P	none	Annex I
+grh:TwistingData.one_lt_q	none	Annex I
+grh:TwistingData.frobenius_pow_congr	8	Annex I
+grh:TwistingData.w_ne_zero	none	Annex I
+grh:TwistingData.p_dvd_letterMatrix_of_mem_parahoric	none	Annex I
+grh:TwistingData.polyAction_X	none	Annex I
+grh:TwistingData.diagonal_pow_depth	none	Annex I
+grh:TwistingData.polyAction_polyOfCoeffs	none	Annex I
+grh:TwistingData.letterRep_map	none	Annex I
+grh:TwistingData.one_add_val_sub_one_sub	none	Annex I
+grh:TwistingData.five_mul_P_pow_le_q	none	Annex I
+grh:TwistingData.excessWeight_mem_Icc	none	Annex I
+grh:AuxPair.exists_atPlace_eq	none	Annex I
+grh:AuxPair.exists_annihilator_or_congr_inclMatrix	none	Annex I
+grh:AuxPair.smul_chosenGLRep_eq	13	Annex I
+grh:AuxPair.isAutomorphic_star_algFormCoeff	none	Annex I
+grh:AuxPair.descentsVanish_of_reflectionSum	19	P
+grh:eq_zero_of_heckePolyOp_eq_zero	19	P
+grh:DescentsVanish.integral_sourceTerm_eq_zero	19	P
+grh:descentsVanish_add_planes	19	P
+grh:norm_realInner_realHeisOp_le	14	P
+grh:IsAdmissibleComb	6	P
+grh:IsAdmissibleComb.of_sum	6	Annex I
+grh:IsAdmissibleComb.single	6	Annex I
+grh:IsAdmissibleComb.bind	6	P
+grh:IsAdmissibleComb.map	6	P
+grh:IsAdmissibleComb.smul	6	Annex I
+grh:IsAdmissibleComb.smul_of_eq_zero_or_isOfFinOrder	6	P
+grh:IsAdmissibleComb.of_eq_isOfFinOrder_smul	6	Annex I
+grh:IsAdmissibleComb.map_bilinear	6	P
+grh:IsAdmissibleComb.smul_mem	6	Annex I
+grh:IsAdmissibleComb.pure	6	Annex I
+grh:IsAdmissibleComb.normUnit_smul	6	Annex I
+grh:selfOrConj	none	none
+grh:mulVec_mem_weightedTranslations	none	Annex I
+grh:star_mem_weightedTranslations	none	Annex I
+grh:inv_xFin_mulVec_mem_of_spansLattice	none	Annex I
+grh:IsNeighbourVector	4	C
+grh:IsAdmissibleEval	6	C
+grh:exists_isAdmissibleEval_std	6	P
+grh:isAdmissibleEval_finEval	6	P
+grh:Data.filling_fits	11	Annex I
+grh:Data.goodProjTranslate	11	C
+grh:Filling.Fits.poincare_rat_mul	11	Annex I
+grh:Filling.Fits.exists_besselFin_mul_mem_of_ne_zero	9	Annex I
+grh:Filling.Fits.poincare_bessel_normal_form	11	Annex I
+grh:Filling.Fits.isGeneric_poincare	11	Annex I
+grh:integral_theta_eq_lift₂	6	Annex I
+grh:ArrowPair.integral_constTermAtT_mul	6	P
+grh:zeroTermFin	13	C
+grh:zeroTermFin_spec	6	P
+grh:zeroTermFin_finHeisOp_finFrameVector	6	Annex I
+grh:zeroTermFin_support	6	Annex I
+grh:zeroTermFin_finHeisOp_vacElem	6	P
+grh:GradeZeroPart	6	C
+grh:GradeZeroPart.splitting	6	C
+grh:ArrowPair.splitting	6	P
+grh:GradeZeroPart.hom	6	C
+grh:stackedT	6	C
+grh:stackedTFin	6	C
+grh:inclX_mul_stringMap_mul_inclX_inv	none	Annex I
+grh:ArrowPair	6	C
+grh:ArrowPair.homZeroPart	6	C
+grh:ArrowPair.finEval	6	P
+grh:ArrowPair.arrowTensor_finEval	6	Annex I
+grh:ArrowPair.zeroTerm_splitting_tripleWeil	6	P
+grh:ArrowPair.finEval_inclXFin	6	P
+grh:middlePair	6	C
+grh:lastPair	6	C
+grh:flagOrder	6	C
+grh:mul_apply_string_of_blockTriangular	6	P
+grh:Grading.IsAdaptedBasis	6	P
+grh:Grading.IsAdaptedAt	6	P
+grh:Grading.HasNearLines	6	P
+grh:Grading.exists_isAdaptedAt	6	P
+grh:Grading.IsAdaptedAt.gram_string_entry	6	P
+grh:Grading.IsAdaptedBasis.inv	none	Annex I
+grh:Grading.IsAdaptedBasis.ideleLogVal_le	none	Annex I
+grh:Grading.IsAdaptedBasis.ideleLogVal_eq	none	Annex I
+grh:Grading.IsAdaptedAt.exists_mem_besselFin	6	P
+grh:isUnimodular_gradedLatticeBasis_gram	9	Annex I
+grh:exists_frame_gradedGram	none	Annex I
+grh:Data.isAdmissibleEval_pairEvalY	6	P
+grh:Data.exists_isAdmissibleComb_reducedVacuum	6	P
+grh:Data.projOnFinPart_pairTranslates	6	P
+grh:Data.isAdmissibleComb_reducedVacuum	6	P
+grh:Data.exists_isGoodDatum_of_invariant	6	P
+grh:Data.inclY	none	none
+grh:Data.liftTamePart_eq_of_mem_Q	none	Annex I
+grh:Data.levelY	8	C
+grh:Data.levelY_le_chosenLevel	8	Annex I
+grh:Data.upsilonY	13	C
+grh:Data.thetaKernelY	6	C
+grh:Data.liftTame	14	C
+grh:Data.thetaKernelY_omega_upsilonY	13	P
+grh:blockNumber	none	none
+grh:blockNumber_eq_zero	none	Annex I
+grh:Data.FormY	4	C
+grh:Data.datumY	13	C
+grh:Data.isArrow_datumY	none	Annex I
+grh:Data.liftY	4	C
+grh:Data.lastResLevel	13	C
+grh:Data.liftChainY	4	P
+grh:Data.algFormRep_iota	13	Annex I
+grh:Data.lastLevelChar	none	none
+grh:Data.iotaAtLevel	4	C
+grh:Data.groupLift	8	C
+grh:Data.iota_principalRep	13	P
+grh:card_parabolic_blockNumber	none	Annex I
+grh:LevelPlaces.ker_reductionK₀_eq	none	Annex I
+grh:LevelPlaces.card_levelModulus_resRing	none	Annex I
+grh:LevelPlaces.card_GL_levelModulus	none	Annex I
+grh:Data.gradingY	6	C
+grh:Data.lastGrading	6	C
+grh:Data.pairEvalY	6	C
+grh:Data.cutBound	6	C
+grh:Data.translatedUpsilon	none	none
+grh:Data.evaluatedDatum	6	C
+grh:Data.piGBar	1	C
+grh:Data.IsChosen	11	C
+grh:Data.ChosenPlace	11	C
+grh:Data.piGBar_mul_star	none	Annex I
+grh:Data.piGBar_ne_zero	none	Annex I
+grh:Data.exists_cofactor	none	Annex I
+grh:Data.isChosen_iff	none	Annex I
+grh:Data.q_eq_g	none	Annex I
+grh:Data.finite_isChosen	none	Annex I
+grh:Data.exists_residue_char_of_order	20	Annex I
+grh:Data.ω	20	C
+grh:Data.orderOf_ω	20	Annex I
+grh:Data.omega_eq_one_of_not_isChosen	none	Annex I
+grh:Data.omega_zpow_mul_pow_eq_one	none	Annex I
+grh:Data.exists_char_hasWeight	20	Annex I
+grh:Data.muFlat	20	C
+grh:Data.muFlat_hasWeight	20	Annex I
+grh:Data.chi_hasWeight	20	Annex I
+grh:Data.Pair	20	P
+grh:Data.rowParameter	4	P
+grh:Data.logLevelTarget	5	C
+grh:Data.logLevelTarget_mem_Icc	3	P
+grh:Data.N	3	P
+grh:Data.N_prime	3	P
+grh:Data.N_modEq_one	3	P
+grh:Data.log_N_mem_window	3	P
+grh:Data.π_mul_star	4	P
+grh:Data.TameChar	5	C
+grh:Data.TameChar.levelNorm	5	P
+grh:Data.Twist	5	C
+grh:Data.μ₀	14	C
+grh:Data.mu₀_hasWeight	none	Annex I
+grh:Data.liftChar	14	C
+grh:Data.liftTamePart	20	C
+grh:Data.hasWeight_liftChar	none	Annex I
+grh:Data.LiftIndex	14	C
+grh:BlockIndex	13	C
+grh:BlockIndex.firstBlock	none	none
+grh:BlockIndex.equivSum	none	none
+grh:BlockIndex.card	none	Annex I
+grh:Data.InitIndex	none	none
+grh:Data.shape	10	C
+grh:Data.RowIndex	9	C
+grh:Data.card_rowIndex	4	P
+grh:Data.basisNumber	none	none
+grh:Data.paramW	13	C
+grh:Data.entrySign	13	C
+grh:Data.ite_odd_eq_sub_emod	none	Annex I
+grh:Data.signsW	14	C
+grh:Data.chosen	4	C
+grh:Data.goodTupleFamilies	11	C
+grh:Data.e₀	11	P
+grh:coverMultiplicity	6	C
+grh:coverMultiplicity_smul	6	Annex I
+grh:exists_cut_coverMultiplicity_dvd	6	P
+grh:measure_union_cosets	none	Annex I
+grh:Grading.exists_integral_eq_sum_over_cut	6	P
+grh:div_mem_integralAway	none	Annex I
+grh:localLevel_le_integralAbove_of_coprime	none	Annex I
+grh:Parameters.norm_finMultiplier_eq_one	6	P
+grh:AutChar.HasWeight.norm_padic_det	none	Annex I
+grh:gradedLatticeBasis	6	C
+grh:Grading.SpansLattice	6	C
+grh:integralAway	14	C
+grh:IsAdmissibleCoeffs	6	C
+grh:weightedTranslations	6	C
+grh:translations	6	C
+grh:IsSplitSquarefree	6	C
+grh:Data.GaugeLe.restrictToY_of_diag	6	P
+grh:Data.weylNormSq_restrictToY_le	6	Annex I
+grh:Data.nonInducedPlaces	6	C
+grh:Data.isSplitLevel_nonInducedPlaces	none	Annex I
+grh:Data.diagPointN	6	P
+grh:Data.conjEmbedGL	6	C
+grh:Data.nonInducedRep	6	C
+grh:Data.adeleExtension_map_diagN	none	Annex I
+grh:Data.lastColDatum_conj_ne_zero_iff	none	Annex I
+grh:Data.atPlaces_conj_mem_mirabolic	none	Annex I
+grh:Data.mem_ramified_of_mem_ramifiedColumns	4	P
+grh:Data.fourierOp_mem_column	6	P
+grh:Data.exists_indexDvd_fourierOp_pow	6	P
+grh:Data.charUnramifiedAt_rankTwist_of_N_mem	6	Annex I
+grh:Data.spaceChar_rankTwist	6	Annex I
+grh:Grading.IsAdaptedAt.ideleLogVal_add_rev_nonpos	6	P
+grh:Grading.HasNearLines.step	6	P
+grh:isAdmissibleComb_weil_vacElem	6	Annex I
+grh:IsSplitLevel	6	C
+grh:residueOverN	6	C
+grh:idem_mul_residueOverN	none	Annex I
+grh:IsSplitLevel.diagN	6	P
+grh:IsSplitLevel.residueEquiv	6	C
+grh:IsSplitLevel.reduction	6	C
+grh:IsSplitLevel.reduction_eq_iff	none	Annex I
+grh:IsSplitLevel.inclGL	none	none
+grh:IsSplitLevel.reductionGL	6	C
+grh:IsSplitLevel.liftGL	6	C
+grh:IsSplitLevel.diagNInv	6	P
+grh:IsSplitLevel.psiN	6	P
+grh:IsSplitLevel.lastBasisVector	6	P
+grh:IsSplitLevel.exists_GL_last_col_and_row	6	Annex I
+grh:IsSplitLevel.fourierOp	6	P
+grh:IsSplitLevel.mirabolic	6	C
+grh:IsSplitLevel.ramified	6	P
+grh:IsSplitLevel.liftFn	6	C
+grh:IsSplitLevel.lastRowDatum	6	P
+grh:IsSplitLevel.lastColDatum	6	P
+grh:IsSplitLevel.charDatum	6	P
+grh:IsSplitLevel.LiftLaw	6	P
+grh:IsSplitLevel.lastRowDatum_conj_u₀	6	P
+grh:IsSplitLevel.exists_inclGL_eq	none	Annex I
+grh:IsSplitLevel.lastColDatum_ne_zero	none	Annex I
+grh:IsSplitLevel.mirabolic_fix_fourierOp	6	Annex I
+grh:IsSplitLevel.liftFn_comp_eq_sum_smul	none	Annex I
+grh:IsSplitLevel.LiftLaw.eq_zero_of_smul_invariant	6	Annex I
+grh:IsSplitLevel.LiftLaw.inclGL_lastColDatum	none	Annex I
+grh:IsSplitLevel.LiftLaw.u₀_charDatum_eq_fourierOp	6	P
+grh:IsSplitLevel.compUpTo_pairs_eq_smul	6	P
+grh:chain	7	C
+grh:chain_equivariant	7	Annex I
+grh:chain₂	7	C
+grh:twoKernelAction	6	C
+grh:chain₂_equivariant	7	Annex I
+grh:exists_linear_chain_eq_pure	none	Annex I
+grh:IsJointlyInvariant	6	C
+grh:IsJointlyInvariant.sum_chain_mem_nsmul	6	P
+grh:pairWeilFinite_scalarFin	none	Annex I
+grh:translateSum	6	P
+grh:Space.projOnFinPart	6	C
+grh:IsSplitLevel.detCharAt	8	C
+grh:IsSplitLevel.embedGL	6	C
+grh:IsSplitLevel.atPlaces_embedGL	none	Annex I
+grh:IsSplitLevel.embedGL_mem_supportedOn	none	Annex I
+grh:IsSplitLevel.disjoint_star	none	Annex I
+grh:IsSplitLevel.natCast_mem	none	Annex I
+grh:IsSplitLevel.mem_integralAbove_of_inclGL_eq	none	Annex I
+grh:IsSplitLevel.reduction_eq_iff_idem_mul_mem	none	Annex I
+grh:IsSplitLevel.exists_embedGL_scalar_eq_scalarFin	none	Annex I
+grh:IsSplitLevel.name	6	C
+grh:IsSplitLevel.liftFn_eq_residueDatum	19	Annex I
+grh:IsSplitLevel.isSchwartzBruhat_liftFn	none	Annex I
+grh:IsSplitLevel.pairWeilFinite_name	6	P
+grh:IsSplitLevel.detCharAt_inclGL	8	Annex I
+grh:IsSplitLevel.norm_detCharAt_diagN_anti	6	Annex I
+grh:IsSplitLevel.diagN_eq_sdiff_mul	6	P
+grh:IsSplitLevel.exists_sub_residueOverN_mem_iff	6	Annex I
+grh:IsSplitLevel.translateSum_eq_sum_name	6	P
+grh:exists_branching_pairing	6	P
+grh:Data.gridSpace	13	C
+grh:Data.gridKernel	13	C
+grh:Data.GridForm	13	C
+grh:Data.gridChar	13	C
+grh:Data.gridTamePart	20	C
+grh:Data.triangleOrder	13	C
+grh:Data.Node	13	C
+grh:Data.NodeIndex	13	C
+grh:Data.nodeLevel	13	C
+grh:Data.levelIndex	13	C
+grh:Data.gridLevelForms	6	C
+grh:Data.isConjKernelPair_gridKernel	none	Annex I
+grh:Data.gridChar_hasWeight	13	Annex I
+grh:Data.isEdgeFamily_grid	13	P
+grh:Data.gridSpace_diag	13	P
+grh:Data.gridSpace_subdiag	13	Annex I
+grh:Data.pointDescent	13	C
+grh:Data.iotaPlus	13	C
+grh:Data.descentMove	13	C
+grh:Data.liftMove	13	C
+grh:Data.gridChar_det	none	Annex I
+grh:Data.levelIndex_eq_untwisted	13	Annex I
+grh:Data.absNorm_piGBar	8	P
+grh:Data.v_chosenIdele	none	Annex I
+grh:Data.valuation_shift_const_eq_ideleA_norm	6	Annex I
+grh:Data.spansLattice_gradingY	none	Annex I
+grh:Data.chosenLevel_inf_trivialOn_le	none	Annex I
+grh:Data.reducedVacuum	6	P
+grh:Data.exists_stage_cut	6	P
+grh:Data.exists_isAdmissibleComb_unfolding	6	P
+grh:Data.seesaw	6	P
+grh:Grading.hasNearLines_zero	6	P
+grh:Grading.inclXFin_mem_Kf	none	Annex I
+grh:Data.unfoldStage	6	C
+grh:Data.unfoldStage_update	none	Annex I
+grh:Data.isGeneric_unfoldStage	6	Annex I
+grh:Data.unfoldStage_even	6	P
+grh:Data.evaluatedDatum_out	6	Annex I
+grh:Data.hasNearLines_of_unfoldStage_ne_zero	6	P
+grh:BaseLevel.exists_diagOp_mem_ellIntegralForms	19	P
+grh:Data.le_branchExp	6	P
+grh:exists_hasLargeSplit_of_pairs	13	P
+grh:AuxPair.upsilon_eq_sum	13	Annex I
+grh:Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_points_at_cuts	18	P
+grh:theta_pointForm	20	Annex I
+grh:IndexDvd	5	P
+grh:IndexDvd.comap	7	Annex I
+grh:IndexDvd.trans	5	Annex I
+grh:IndexDvd.map	7	P
+grh:IndexDvd.sup	7	Annex I
+grh:IndexDvd.comp	7	Annex I
+grh:HasType	7	P
+grh:HasType.prod	9	P
+grh:IndexDvd.of_det_dvd	7	P
+grh:Data.chosenEquiv	8	C
+grh:Data.card_chosenPlace	8	Annex I
+grh:Data.v_N_eq_exp_neg_one	3	Annex I
+grh:Data.intValuation_pi	3	Annex I
+grh:Data.chosenGroupOrder	8	C
+grh:Data.prod_q_chosenPlace	8	P
+grh:Data.chosenLevel	8	P
+grh:Data.isChosen_star_iff	8	Annex I
+grh:Data.card_GL_dvd_chosenGroupOrder	8	Annex I
+grh:Data.isConjApart_chosen	8	Annex I
+grh:Data.range_chosen	8	Annex I
+grh:Data.principalLevel_le_chosenLevel	8	Annex I
+grh:Data.classAut_eq_bot_of_le_chosenLevel	8	P
+grh:Data.card_classAut_dvd_chosenGroupOrder	8	Annex I
+grh:Data.IsChosen.not_star	8	Annex I
+grh:Data.omega_zpow_ne_one	14	P
+grh:Parameters.c	3	C
+grh:Data	3	P
+grh:Data.b	1	P
+grh:Data.f	3	P
+grh:Data.cycloConductor	3	C
+grh:Data.rootDisc	3	C
+grh:Data.t	3	P
+grh:Data.roundUp	3	P
+grh:Data.h₂	3	P
+grh:Data.reducedHalfGap	14	P
+grh:Data.a	3	P
+grh:Data.b₁	3	P
+grh:Data.b₂	3	P
+grh:Data.n	4	P
+grh:Data.posRank	14	C
+grh:Data.gProd	3	P
+grh:Data.tops	3	P
+grh:Data.w	3	P
+grh:Data.nominalWeight	3	P
+grh:Data.primeSum	3	P
+grh:Data.budget	5	P
+grh:Data.jetSize	3	P
+grh:Data.dirCost	3	P
+grh:exists_three_term_free	3	P
+grh:exists_mul_principal	3	P
+grh:exists_data	3	P
+grh:Space.card_classes_le	9	P
+grh:Data.nominalWeight_mem_Icc	3	Annex I
+grh:Data.nominalWeight_nonneg	3	Annex I
+grh:Data.nominalWeight_add_le	3	Annex I
+grh:Data.nominalWeight_le_w_sub	3	Annex I
+grh:Data.w_le_nominalWeight_add	3	Annex I
+grh:Data.w_le_two_mul_b	3	Annex I
+grh:Data.HasLogBound	3	C
+grh:Data.HasLogUpper	3	C
+grh:Data.HasLogLower	3	C
+grh:Data.c_ge	3	Annex I
+grh:Data.r_odd	3	P
+grh:Data.m_even	3	P
+grh:Data.placeClass_of_thick	3	P
+grh:Data.HasLogBound.pos	3	Annex I
+grh:Data.HasLogBound.of_mem_Icc	3	Annex I
+grh:Data.hasLogUpper_of_abs_le	3	Annex I
+grh:Data.hasLogUpper_of_le_of_nonneg	3	Annex I
+grh:Data.hasLogUpper_of_le	3	Annex I
+grh:Data.hasLogLower_of_le	3	Annex I
+grh:Data.lt_of_hasLogBound	3	Annex I
+grh:Data.le_of_hasLogBound	3	Annex I
+grh:Data.nat_lt_of_hasLogBound	3	Annex I
+grh:Data.nat_le_of_hasLogBound	3	Annex I
+grh:Data.le_m	3	Annex I
+grh:Data.r_add	3	P
+grh:Data.k_le_r	3	Annex I
+grh:Data.roundUp_mem_Icc	3	Annex I
+grh:Data.hundred_mul_m_le_k	3	Annex I
+grh:Data.k_pos	3	P
+grh:Data.n_mono	4	Annex I
+grh:Data.k_even	3	P
+grh:Data.t_odd	3	P
+grh:Data.r_add_six_le_t	3	Annex I
+grh:Data.k_add_t_add_one_le_h₂	3	Annex I
+grh:Parameters.galOfPlaceInt	3	C
+grh:Parameters.mem_smul	3	Annex I
+grh:Parameters.frobElem	8	P
+grh:Parameters.isCoprime_N₀_of_not_dvd	8	Annex I
+grh:Parameters.frob_ext	8	Annex I
+grh:Parameters.frob_iff_eq_frobElem_pow	8	Annex I
+grh:Parameters.smul_eq_iff_exists_frobElem_pow	8	Annex I
+grh:Parameters.q_eq_pow	8	Annex I
+grh:Parameters.natCast_notMem_sq	8	Annex I
+grh:Parameters.intValuation_p	8	Annex I
+grh:Parameters.exists_smul_eq_or_star	3	Annex I
+grh:Parameters.not_dvd_N₁_mul_d_of_inert	8	Annex I
+grh:Parameters.smul_eq_iff_inert	8	Annex I
+grh:Parameters.smul_eq_star_iff_inert	8	Annex I
+grh:Parameters.q_eq_inert	8	Annex I
+grh:Parameters.chiK_eq_one_of_modEq_one	3	P
+grh:Parameters.not_dvd_N₁_mul_d_of_modEq_one	3	Annex I
+grh:Parameters.frobElem_eq_one	3	Annex I
+grh:Parameters.smul_ne_star	3	Annex I
+grh:Parameters.smul_eq_self_iff_eq_one	3	Annex I
+grh:Parameters.q_eq_of_modEq_one	3	Annex I
+grh:Parameters.star_mem_iff	3	Annex I
+grh:Parameters.intValuation_eq_of_mul_star	3	Annex I
+grh:Parameters.nonempty_infinitePlace_equiv_finPlace	3	Annex I
+grh:Parameters.valuation_map_relDifferentGen	6	Annex I
+grh:Parameters.α	6	P
+grh:Parameters.inv_α_mem	6	Annex I
+grh:Parameters.v_alpha_mul_relDifferentGen	6	Annex I
+grh:Parameters.N₁_mul_α_mem	6	Annex I
+grh:Parameters	3	P
+grh:Parameters.instHeegD	3	P
+grh:towerDeg	3	P
+grh:Parameters.N₁	3	P
+grh:Parameters.dvd_norm_c₀	3	Annex I
+grh:Parameters.lt_d	3	Annex I
+grh:Parameters.chiK_eq_one_of_dvd	3	P
+grh:Parameters.thirteen_le_of_chiK_ne_one	3	Annex I
+grh:Parameters.K	3	P
+grh:Parameters.Mω	3	P
+grh:Parameters.N₁_mul_d_dvd_M_omega	3	Annex I
+grh:Parameters.coprime_N₁_d	3	P
+grh:Parameters.E	3	P
+grh:Parameters.bigOmega	3	P
+grh:Parameters.irreducible_cyclotomic	3	P
+grh:Parameters.toCycloField	3	C
+grh:Parameters.algHom_eq_of_mk_eq	3	Annex I
+grh:Parameters.galOfPlace	3	C
+grh:Parameters.placeMulEquiv	3	P
+grh:Parameters.placeOfInt	3	C
+grh:Parameters.placeClass	3	P
+grh:Parameters.phi_algebraMap	3	Annex I
+grh:Parameters.expand_pow_cyclotomic	3	Annex I
+grh:Parameters.expand_towerDeg_cyclotomic	3	Annex I
+grh:Parameters.card_infinitePlace_E	3	Annex I
+grh:Parameters.card_placeClass_eq	3	Annex I
+grh:Parameters.isPrimitiveRoot_zeta	3	Annex I
+grh:Parameters.phi_mul	3	Annex I
+grh:Parameters.star_ζ	3	Annex I
+grh:Parameters.galOfPlace_zeta	3	Annex I
+grh:Parameters.two_pow_dvd_N₁	3	Annex I
+grh:Parameters.placeOfInt_pow	3	Annex I
+grh:Parameters.placeClass_placeOfInt	3	Annex I
+grh:Parameters.galOfPlace_placeOfInt_zeta	3	Annex I
+grh:Parameters.pow_d_ne_neg_one	3	Annex I
+grh:Parameters.placePerm	3	C
+grh:Parameters.placePerm_spec	3	Annex I
+grh:Parameters.exists_zeta_pow_eq	3	Annex I
+grh:Parameters.prod_phi_eq_norm	3	Annex I
+grh:Parameters.zetaInt	3	C
+grh:Parameters.coe_zetaInt	3	Annex I
+grh:Parameters.isPrimitiveRoot_zetaInt	3	Annex I
+grh:Parameters.c₀InE	6	P
+grh:Parameters.sqrtNegDInE	3	Annex I
+grh:Parameters.star_sqrtNegDInE	3	Annex I
+grh:Parameters.star_zetaInt_pow_mul	3	Annex I
+grh:Parameters.sqrtNegDInE_dvd	3	Annex I
+grh:Parameters.c₀InE_mul_one_sub	6	P
+grh:Parameters.star_c₀InE	6	P
+grh:Parameters.relDifferent_spec	3	P
+grh:Parameters.relDifferentGen	3	P
+grh:Parameters.relDifferentGen_dvd_N₁	3	P
+grh:Parameters.relDifferentGen_ne_zero	3	Annex I
+grh:Parameters.different_eq_span_relDifferentGen_mul	3	Annex I
+grh:Parameters.cycloConductor_mem_different	3	Annex I
+grh:Parameters.exists_unit_mul_relDifferentGen_real	3	P
+grh:Parameters.star_ϖ	3	P
+grh:Parameters.different_eq_span_varpi	3	P
+grh:Parameters.prod_varpi_eq_rootDiscr_pow	3	P
+grh:Parameters.infinitePlace_apply_varpi	3	Annex I
+grh:Data.card_Y_le	13	Annex I
+grh:Data.isHCParam_Y	13	Annex I
+grh:Data.card_V	13	Annex I
+grh:Data.card_filter_basisNumber	13	Annex I
+grh:Data.varsigma_strictAnti	13	Annex I
+grh:Data.paramW_lt_iff	13	Annex I
+grh:Data.card_neg_signsW	14	Annex I
+grh:Data.fitsParams_auxPair	13	Annex I
+grh:LevelPlaces.LevelForm.inner_eq_petersson	20	Annex I
+grh:chosenIndexEmb	none	none
+grh:LValueData	20	C
+grh:LValueData.kernelValue	20	C
+grh:LValueData.isLiftWeight	20	Annex I
+grh:LValueData.a_hasWeight	20	Annex I
+grh:LValueData.b_hasWeight	20	Annex I
+grh:LValueData.liftKernel	20	C
+grh:LValueData.kernelForm	20	P
+grh:LValueData.trivialLift	20	P
+grh:LValueData.kernelForm_invariant	20	Annex I
+grh:LValueData.trivialLift_eq_stdClassSum_translate	20	Annex I
+grh:LValueData.toPoly_eq_rename_harmonicPoly	20	Annex I
+grh:LValueData.harmonicPoly_eq_schurCoeffPoly	20	Annex I
+grh:LValueData.theta_pairWeil_fockDatum	20	Annex I
+grh:LValueData.kernelForm_of_jetDeg_eq_zero	20	Annex I
+grh:LValueData.theta_eq_inner_kernelForm	20	Annex I
+grh:LValueData.inner_trivialLift	20	Annex I
+grh:LValueData.hookNumber_eq_prod_factorial	20	P
+grh:Data.Pair.HasLiftRank	20	P
+grh:Data.Pair.IsFlat	20	P
+grh:Data.Pair.denomBound	20	P
+grh:Data.Pair.lValueData	20	C
+grh:Data.Pair.intAlgPart	20	P
+grh:LValueData.map_trivialLift	20	P
+grh:Data.Pair.log_norm_map_norm_sq_trivialLift	20	P
+grh:exists_common_coset_reps	13	Annex I
+grh:localSection	13	P
+grh:matchingPairs	13	C
+grh:mul_firstCols	13	Annex I
+grh:matchingPairs.translate_mem	13	Annex I
+grh:localSection_of_primitive	13	Annex I
+grh:TameLocalChar.isClopen_primitive	13	Annex I
+grh:matchingPairs.exists_linear_factor	13	P
+grh:partner_block	13	Annex I
+grh:Data.stdLevelIndex_lastResLevel_eq	13	Annex I
+grh:Data.inner_iotaAtLevel	13	Annex I
+grh:Data.iotaAtLevel_injective	13	P
+grh:Data.CostsSquares	13	P
+grh:Data.CostsSquares.mul	13	P
+grh:Data.card_𝔪	20	Annex I
+grh:Data.CostsSquares.of_norm_sq_eq_mul_card_zpow	13	Annex I
+grh:Data.isPrimitiveMulChar_of_isTameFor	13	Annex I
+grh:Data.exists_isTameFor_costsSquares_one	13	P
+grh:AuxPair.adjoint_theta_eq_formLift	20	Annex I
+grh:AuxPair.lift_auxDatum_eq_lift_modDatum	20	Annex I
+grh:AuxPair.levelIndicator_support_and_normSq	20	P
+grh:AuxPair.gramFactor	20	P
+grh:Data.rallisTerm	13	C
+grh:Data.exists_isSphericalWith_iota	13	Annex I
+grh:Data.inner_auxLift	13	Annex I
+grh:Data.auxLift_injective_and_hasSum_inner	13	Annex I
+grh:Data.lifts_auxLift	17	Annex I
+grh:Data.auxLift_injective	13	Annex I
+grh:Data.auxLift_principalRep	13	Annex I
+grh:LValueData.auxPair_lifts_trivialLift	20	Annex I
+grh:LValueData.inner_trivialLift_self_eq_L	20	P
+grh:Data.isLiftWeight_kappa	6	Annex I
+grh:Data.homX	6	C
+grh:Data.liftKernel	6	C
+grh:Data.Translations	6	C
+grh:Data.translateDatum	6	C
+grh:Data.chainComb	6	P
+grh:Data.Bμ	6	P
+grh:span_piGBar	3	Annex I
+grh:Data.inducedPlace	8	C
+grh:Data.IsMarked	7	P
+grh:Data.IsFullMark	7	P
+grh:Data.integralColumns	7	P
+grh:Data.evenPlaces	7	C
+grh:Data.markExponent	9	P
+grh:Data.lowColumns	9	P
+grh:Data.lowBoxes	9	P
+grh:Modulus.card_resRing_le	13	Annex I
+grh:Parameters.smul_vacuumDatum_mem_standardData	6	Annex I
+grh:Parameters.isAdmissibleComb_vacuumDatum	6	P
+grh:Data.exists_isTidy_integral_eq_gridPeriod	13	P
+grh:Data.HasRoute	13	C
+grh:Data.hasRoute_succ	13	P
+grh:Data.gridPeriod_climb	13	P
+grh:Data.exists_mul_endPeriod_mem_embValRing	13	P
+grh:Data.endPeriod_le	13	P
+grh:Data.crude_rows	13	P
+grh:posCoordMatrix	13	C
+grh:detVectorFn	13	C
+grh:detVectors	13	C
+grh:frameAt_real_unitary	13	Annex I
+grh:posProj_eq	13	Annex I
+grh:PositivePart.exists_slice_eq	13	Annex I
+grh:surjOn_cone_integral_detVectors	13	P
+grh:exists_isBaseAdapted	13	Annex I
+grh:slice_zero_congr	13	Annex I
+grh:slice_zero_comp	13	P
+grh:exists_stdExchange_removing_planes	13	Annex I
+grh:exchange_of_partners	13	P
+grh:exists_equalRankThetaRatio_value	13	P
+grh:thetaSmall	13	C
+grh:exists_isEquivariantLift	13	Annex I
+grh:exchange_theorem	13	P
+grh:Data.triangleOrder_eq_mul_levelIndex	13	Annex I
+grh:Data.diagonalPeriodForm_formRep	13	Annex I
+grh:Data.exists_restrict_bordered	13	P
+grh:Data.formRep_legDescents_tupleAction	13	Annex I
+grh:Data.diagonalPeriodForm_tupleAction	13	Annex I
+grh:Data.gridPeriod_eq_endPeriod	13	P
+grh:Data.endPeriod_mem	13	Annex I
+grh:Data.exists_isLevelTidy_iotaPlus_eq	13	P
+grh:Data.exists_isTidy_diagonalPeriodForm_eq	13	Annex I
+grh:LValueData.fitsParams_auxPair	13	Annex I
+grh:AuxPair.heckePolyOnForms_testValue_eq_zero	14	Annex I
+grh:Data.nStar	14	P
+grh:Data.nStar_bounds	14	Annex I
+grh:Data.orderW	14	P
+grh:Data.conjHolWeight	14	C
+grh:Data.kernelWeight	14	C
+grh:Data.rank_bounds_card_bigIndex	14	Annex I
+grh:Data.two_mul_card_detIndex_add_le	14	Annex I
+grh:Data.conjHolWeight_eq_add_kernelWeight	14	Annex I
+grh:Data.conjHolWeight_kernelWeight_bounds	14	Annex I
+grh:Data.isPosFirstOrder_orderW	14	Annex I
+grh:Data.paramW_lt_of_orderW_lt	14	Annex I
+grh:Data.places_modulus_eq_union	13	Annex I
+grh:Data.isTameFor_of_hasWeight	13	Annex I
+grh:Data.isTameFor_twistedChi	13	Annex I
+grh:Data.instNeZeroNatB₁	13	Annex I
+grh:Data.gridLevelGen	13	C
+grh:Data.gridModulus	13	P
+grh:Data.gridModulus_one_ideal	13	Annex I
+grh:Data.triangleModulus	13	C
+grh:Data.reduceToTriangle	13	C
+grh:Data.piGBar_dvd_gridLevelGen	13	Annex I
+grh:Data.EdgeTuple	13	P
+grh:Data.GridDatum	13	P
+grh:Data.IsMuEdge	13	P
+grh:Data.edgeChar	13	C
+grh:Data.IsAdmissibleFamily	13	P
+grh:Data.tupleAction	13	P
+grh:Data.edgeCharProd	13	P
+grh:Data.tupleBound	13	P
+grh:Data.LeftInvOnMuEdges	13	P
+grh:Data.IsShortSum	13	P
+grh:Data.GridDatum.bind	13	C
+grh:Data.IsTidy	13	P
+grh:Data.IsLevelTidy	13	C
+grh:Data.verticalEdge	13	C
+grh:Data.rowEdge	13	C
+grh:Data.legEdges	13	C
+grh:Data.gridPath	13	P
+grh:Data.path	13	P
+grh:Data.legDescents	13	P
+grh:Data.gridPathMap	13	P
+grh:Data.diagonalPeriodForm	13	P
+grh:Data.gridPeriod	13	P
+grh:Data.edgeCharProd_mul	13	Annex I
+grh:Data.legDescents_congr	13	Annex I
+grh:Data.gridPathMap_congr	13	Annex I
+grh:Data.card_matrix_le_tupleBound	13	Annex I
+grh:Data.EndIndex	13	C
+grh:Data.endWeightData	13	Annex I
+grh:Data.endDetExp	13	C
+grh:Data.endLevel	13	C
+grh:Data.endLevel_le_principalLevel	13	Annex I
+grh:Data.endKernel	13	C
+grh:Data.boxes_endWeightData_le	13	Annex I
+grh:Data.endBranching	13	P
+grh:Data.endPairing	13	P
+grh:Data.endBlockPoint	13	Annex I
+grh:Data.isStd_gridSpace	13	Annex I
+grh:Data.endToAlgForm	13	C
+grh:Data.FixedByEndLevels	13	C
+grh:Data.endDatum	13	C
+grh:Data.endChain	13	Annex I
+grh:Data.endPeriod	13	P
+grh:Data.IsTidy.exists_square_move	13	P
+grh:Data.IsShortSum.bind	13	Annex I
+grh:Data.GridIndex	13	P
+grh:Data.gridNumber	13	C
+grh:Data.gridBlockEquiv	13	P
+grh:Data.entrySign_eq	13	Annex I
+grh:Data.gridSigns	13	P
+grh:Data.gridParam	13	P
+grh:Data.signsY	13	P
+grh:Data.paramY	13	P
+grh:Data.gridWeight	13	P
+grh:Data.gridHarmonic	13	C
+grh:Data.card_gridIndex	13	P
+grh:Data.card_neg_gridSigns_eq_sum	13	Annex I
+grh:Data.card_neg_gridSigns	13	Annex I
+grh:Data.gridSigns_zero	13	Annex I
+grh:Data.gridDiagEquiv	13	P
+grh:Data.gridDiagEquiv_spec	13	Annex I
+grh:Data.card_gridIndex_mod_two	13	Annex I
+grh:Data.w_add_gap_le	13	Annex I
+grh:Data.gridSigns_eq_one	13	Annex I
+grh:Data.hasGap_gridParam	13	Annex I
+grh:Data.gridParam_interlace	13	P
+grh:Data.abs_gridParam_le	13	Annex I
+grh:Data.card_gridIndex_le	13	Annex I
+grh:Data.paramsCorrespond_grid	13	P
+grh:Data.paramsCorrespond_first_arrow	13	Annex I
+grh:Data.TameChar.pow	20	C
+grh:Data.MFoldTwist	5	P
+grh:Data.chainChar	4	C
+grh:Data.MFoldTwist.powTwist	5	C
+grh:Data.twist_one_spec	20	Annex I
+grh:Data.Pair.ratio	14	P
+grh:thetaOnRealData	13	C
+grh:thetaTerm_stdDatum_spec	13	Annex I
+grh:thetaOnRealData_boxProd_eq_mul	13	Annex I
+grh:thetaLarge_eq_apply_one_of_even_rank	13	P
+grh:equalRankThetaRatio	13	P
+grh:StdExchange	13	P
+grh:stdExchange_of_periods	13	P
+grh:centreCoeff_eq_zero_of_not_negative	13	P
+grh:integral_integral_sum_eq	13	Annex I
+grh:apply_eq_mul_of_formRep_one	13	Annex I
+grh:exists_integrable_kernel_bound	13	P
+grh:one_square	13	P
+grh:IsPartner.mem_matchingPairs	13	P
+grh:exists_rapid_with_realSlice	13	P
+grh:exists_contDiff_witt	13	P
+grh:exists_stdExchange_top	13	P
+grh:Data.exists_squareLaw_grid	13	P
+grh:Data.descent_past_gridPathMap	13	P
+grh:Data.iotaPlus_adjoint_weightedChain	13	Annex I
+grh:Data.gridLevelForms_eq_map_iotaPlus	13	P
+grh:eq_zero_of_petersson_restrict_eq_zero	13	P
+grh:Data.eq_zero_of_orthogonal_gridLevelForms	13	P
+grh:isForm_neg_iff_and_integral_neg	13	Annex I
+grh:thetaLarge_move	13	Annex I
+grh:SquareLaw	13	P
+grh:inclusionDatum	13	C
+grh:nextDatum	13	C
+grh:swapFirstTwo	13	C
+grh:sum_eq_sum_fromRows	13	Annex I
+grh:sum_eq_sum_fromCols	13	Annex I
+grh:injective_gl_inv_mul_mul	13	Annex I
+grh:inclMatrix_inl	13	Annex I
+grh:SquareLaw.sum_eq_nextDatum	13	Annex I
+grh:blockInlGL	13	C
+grh:graphKernel	13	C
+grh:graphKernel_invLastRows_firstCols	13	Annex I
+grh:exists_eq_of_graphKernel_ne_zero	13	Annex I
+grh:graphKernel_equivariant	13	Annex I
+grh:sum_graphKernel_mul	13	Annex I
+grh:exists_partner_kernel	13	P
+grh:SquareLaw.sum_fourier_eq_nextDatum	13	Annex I
+grh:IntegralFrame.exists_stdRowDatum_eq_stdDatum	13	Annex I
+grh:partner_mem_of_stdColDatum	13	P
+grh:IntegralFrame.partner_mem_of_unimodular_vanishing	13	P
+grh:IsEquivariantLift.apply_stdColDatum_eq_zero	13	P
+grh:Data.exists_isSteep	13	P
+grh:formNegEquiv	13	C
+grh:IsEdgeFamily.exists_adjoint_first_arrow	13	Annex I
+grh:Data.TriForm	13	P
+grh:Data.triLift	13	P
+grh:Data.triNegEquiv	13	C
+grh:Data.triBase	13	C
+grh:Data.triNegEquiv_formRep	13	Annex I
+grh:Data.hasSum_inner_triLift	13	P
+grh:Data.exists_isTriangle	13	P
+grh:IsTriangle	13	P
+grh:weightedChain	13	P
+grh:IsTriangle.weightedChain_descent	13	P
+grh:IsTriangle.eq_zero_of_weightedChain	13	P
+grh:IsTriangle.inner_weightedChain_eq	13	P
+grh:Data.TameChar.IsIntegralMeasure	20	P
+grh:Data.TameChar.IsIntegralMeasure.norm_sq	20	Annex I
+grh:Data.TameChar.IsIntegralMeasure.norm_apply_one_le	20	P
+grh:Data.Pair.pointDatum	20	P
+grh:Data.Pair.pointKernel	20	P
+grh:Data.Pair.trivialLift_apply	20	Annex I
+grh:Data.Pair.weylGauge_pointKernel_le_one	20	P
+grh:Data.Pair.isIntegralMeasure_intAlgPart	20	P
+grh:Data.Pair.intAlgPart_eq_mul_L	20	Annex I
+grh:Data.Pair.ratio_ne_zero_and_real	14	P
+grh:Data.Pair.ratio_eq_intAlgPart_div	14	P
+grh:Data.Pair.intAlgPart_ne_zero	20	Annex I
+grh:Data.Pair.trivialLift_ne_zero	20	Annex I
+grh:Data.IsFitFamily.heightLe_of_eq_zpow_mul	20	Annex I
+grh:Data.Pair.lowerPoint	20	C
+grh:Data.Pair.lValueProd_eq	14	P
+grh:Filling.isStable_besselS	11	Annex I
+grh:Filling.measurePreserving_pi_orbitMeasure	11	Annex I
+grh:Filling.tsum_integral_apply	10	Annex I
+grh:Filling.besselFn_mul_of_mem_classUnip	11	Annex I
+grh:Filling.besselKernel_besselU_mul	11	Annex I
+grh:Filling.lintegral_classCutoff_mul_prod	11	Annex I
+grh:Filling.amplitudeAbs_lt_top_and_cut_le	10	P
+grh:Filling.summable_amplitude	10	P
+grh:Filling.hasSum_amplitudeSum_change_of_weight	10	Annex I
+grh:Filling.amplitudeSum_move	11	Annex I
+grh:Filling.amplitudeSum_besselU_mul	11	Annex I
+grh:Filling.amplitudeSum_eq_zero_of_not_agrees	11	P
+grh:Filling.amplitudeSum_besselS_one	11	P
+grh:Shape.openCellConst	10	P
+grh:Shape.openCellConst_pos	10	Annex I
+grh:Shape.bandConst	10	P
+grh:besselSize	9	P
+grh:InCut	9	P
+grh:frameBox	10	P
+grh:gramDiscReal	10	P
+grh:cellMass	10	P
+grh:besselCorrelation	10	P
+grh:SchurLe	10	P
+grh:HasSchurBound	10	C
+grh:normCorrelation	10	P
+grh:HasBandLimits	10	P
+grh:IsCutPair	10	P
+grh:BesselSystem	10	P
+grh:Filling.sum_latticeDisc_inv_le	10	P
+grh:Filling.HasLevel.norm_shared_vector_lt	10	P
+grh:Filling.tsum_invPowWeight_le_of_codim_le	10	P
+grh:Filling.submoduleIndex_gIdele_smul	10	Annex I
+grh:Filling.sum_pairWeight_le	10	P
+grh:Filling.enorm_amplitudeSum_le_classSize_top	10	P
+grh:Filling.enorm_amplitudeSum_le_classSize	10	P
+grh:Filling.liouville_gram	10	P
+grh:Filling.linkMetric	10	P
+grh:Filling.linkDiscSq	10	C
+grh:Filling.framePair_last_eq_zFormPair_mul	10	Annex I
+grh:Filling.classCoord_eq_fromBlocks	10	Annex I
+grh:Filling.HasIntegralLifts	10	P
+grh:Filling.finrank_link	10	P
+grh:Filling.gram_classCoordX₀	10	Annex I
+grh:Filling.classCoord_gram	10	Annex I
+grh:Filling.linkMetric_posDef	10	Annex I
+grh:Filling.gram_linkForm_eq_zero_of_le_link	10	P
+grh:Filling.det_gram_linkMetric_ne_zero	10	Annex I
+grh:Filling.card_eq_finrank_colSpan	10	Annex I
+grh:Filling.gram_linkMatrix_mul	10	Annex I
+grh:Filling.classCoord_mul_framePair	10	Annex I
+grh:Filling.classCoord_mul_isotropicFramePair	10	Annex I
+grh:Filling.isIntMatrix_framePair	10	Annex I
+grh:Filling.le_genIndex_det_of_fixesNormAtLeast	10	P
+grh:Filling.exists_mem_classUnip	10	Annex I
+grh:Filling.exists_eichler_classUnip	10	Annex I
+grh:Filling.tsum_le_of_encard_range_le	10	Annex I
+grh:Filling.tsum_le_of_colouring	10	Annex I
+grh:Filling.encard_integral_le	10	P
+grh:Filling.submoduleIndex_smul_intVectors	10	Annex I
+grh:Filling.submoduleIndex_smul_ne_zero	10	Annex I
+grh:Filling.IndexBelow	10	C
+grh:Filling.xRows	10	C
+grh:Filling.paddedLeading	10	P
+grh:Filling.det_paddedLeading	10	P
+grh:Filling.frameMiddle	10	C
+grh:Filling.latticeDisc	10	P
+grh:Filling.frameValueIndex	10	P
+grh:Filling.xRowsIndex	10	P
+grh:Filling.saturationIndex	10	P
+grh:Filling.pairInvariant	10	P
+grh:Filling.termElem	9	P
+grh:Filling.minorNorm	10	P
+grh:Filling.classGauge	10	P
+grh:Filling.IsNearRep	10	P
+grh:Filling.invPowWeight	10	C
+grh:Filling.termWeight	10	P
+grh:Filling.pairWeight	10	P
+grh:Filling.IsLabelledTerm	10	P
+grh:Filling.HasLevel.minorNorm_pos	10	Annex I
+grh:Filling.HasLevel.paddedLeading_mul_inv	10	Annex I
+grh:Filling.HasLevel.exists_shared_frame_vector	10	Annex I
+grh:Filling.xRows_conjTranspose_mul_eq	10	Annex I
+grh:Filling.frameVector_sub_eq_sum	10	P
+grh:Filling.isBoxPartition_epsilon	10	P
+grh:Filling.tsum_classCutoff_eq_one	10	Annex I
+grh:Filling.tsum_classCutoff_box_le	10	P
+grh:Filling.exists_classUnip_mul_mem_boxedPoints	10	Annex I
+grh:Filling.Fits.mem_unipotent_iff	9	Annex I
+grh:Filling.Fits.adelicToFin_adelicEquiv_inclX	9	Annex I
+grh:Filling.Fits.finiteEquiv_inclX	9	Annex I
+grh:Filling.Fits.adelicToInf_inclX	9	Annex I
+grh:Filling.Fits.weylBesselEquiv	9	P
+grh:Filling.Fits.columnCoords	4	P
+grh:Filling.reduction_apply_congr	10	Annex I
+grh:Filling.exists_reduceAboveG_eq	10	Annex I
+grh:Filling.vectorFixer	10	C
+grh:Filling.FixesNormAtLeast	10	P
+grh:Filling.fixingSet	11	P
+grh:Filling.zFormPair	10	P
+grh:commonLink	10	P
+grh:HasCommonFlagVector	10	C
+grh:IsNormalForm	10	P
+grh:Filling.ratGram	10	P
+grh:Filling.linkForm	10	P
+grh:Filling.classCoord	10	C
+grh:Filling.classCoordX₀	10	C
+grh:Filling.countWeight	10	P
+grh:Filling.HasLevel	10	P
+grh:Filling.CongruentTerms	10	P
+grh:Filling.termDiscNorm	10	C
+grh:Filling.boxedPoints	10	P
+grh:Filling.IsNear	10	P
+grh:Filling.CharsAgree	10	P
+grh:Filling.amplitudeSum_eq_zero_of_not_charsAgree	11	P
+grh:Filling.hasCommonFlagVector_of_le	10	Annex I
+grh:Filling.CharsAgree.exists_hasLevel	10	P
+grh:Filling.energy_le_of_level_pairs	10	P
+grh:Filling.energy_le_of_level_lt	10	P
+grh:Filling.energy_le_of_linkEnergy_le	10	P
+grh:Data.exists_last_stage_map	6	P
+grh:latMiddleGram	9	P
+grh:middleBaseChange	9	P
+grh:besselLatticeBasis	9	P
+grh:frameDisc	10	P
+grh:gram_besselLatticeBasis	9	Annex I
+grh:framePair	10	C
+grh:isotropicFramePair	10	C
+grh:linkMatrix	10	P
+grh:link	10	P
+grh:dampedPower	10	P
+grh:headWeight	10	P
+grh:SieveSystem	11	P
+grh:SieveSystem.pi	11	Annex I
+grh:SieveSystem.step_sum	11	P
+grh:SieveSystem.nonneg_and_lowerSemicontinuous	11	P
+grh:finHeadWeight	10	P
+grh:isUnimodular_latMiddleGram	9	Annex I
+grh:frameImage_one_mulVec	10	Annex I
+grh:frameImage_mulVec	10	Annex I
+grh:exists_star_vecMul_eq	10	Annex I
+grh:exists_mem_besselU_eq_eichlerMap	10	Annex I
+grh:Data.stdClassSum_carrierXi_eq_lineMultiplier	14	P
+grh:Data.card_X₀	4	Annex I
+grh:Data.unitarySignFrameY	4	C
+grh:Data.exists_besselSystem	9	P
+grh:Data.filling	11	C
+grh:Data.columnLevel_zero_eq_comap	9	Annex I
+grh:Data.poincare	11	P
+grh:Data.ramifiedColumns_fill_rows	12	P
+grh:Data.finrank_rows_ne_zero	12	P
+grh:Filling.exists_step_function	9	Annex I
+grh:Filling.IsFillingLevel.siegel_sum_le_lintegral_quadric	9	P
+grh:Filling.IsFillingLevel.sum_blocks_le_topKernel	9	P
+grh:Filling.IsFillingLevel.exists_finite_sieveSystem	10	P
+grh:Filling.volume_nonunits_le	11	Annex I
+grh:Filling.IsFillingLevel.exists_intermediateGroup_one_prime	11	P
+grh:Filling.IsFillingLevel.exists_intermediateGroup_lines	11	P
+grh:Filling.charOnPlaces	11	C
+grh:Filling.charOnPlaces_evalPlaces	11	Annex I
+grh:Filling.frequencyGain	11	P
+grh:Filling.ratPoint	11	C
+grh:Filling.sum_frequencies_le	11	P
+grh:Filling.one_sided_poisson	11	P
+grh:Filling.sieve	11	P
+grh:Filling.IsIntegralOff	9	C
+grh:Filling.cosetAmplitude	9	P
+grh:Filling.toPlaces	9	C
+grh:Filling.IsFillingLevel	9	P
+grh:Filling.eventually_mem_integralOff	9	Annex I
+grh:Filling.eventually_isIntegralOff	9	Annex I
+grh:Filling.exists_places_integralOff	9	Annex I
+grh:Filling.ratToInf_weylElem_mul	9	Annex I
+grh:Filling.exists_toPlaces_eq	9	Annex I
+grh:Filling.mem_unitaryLevel_iff	9	Annex I
+grh:Filling.mem_latStabilizer_iff	9	Annex I
+grh:Filling.exists_isFillingLevel	9	Annex I
+grh:Filling.termPosition_floorGroup_spec	9	Annex I
+grh:Filling.exists_hasSum_cosetAmplitude	9	Annex I
+grh:Filling.tailVector_evalPlaces	9	Annex I
+grh:IntegralPlace.md_evalPlaces_rpow_half	9	Annex I
+grh:Filling.IsFillingLevel.mem_principalLevel_iff	9	P
+grh:Filling.IsFillingLevel.reduction_eq_iff	9	Annex I
+grh:Filling.IsFillingLevel.psi_simpleRootSum_eq_unipotentChar	9	Annex I
+grh:Filling.IsFillingLevel.md_g	9	Annex I
+grh:Filling.IsFillingLevel.g_pow_mul_unipotentMass	9	Annex I
+grh:Filling.IsFillingLevel.card_reducedImage_mul	9	Annex I
+grh:Filling.card_reducedImage_besselS	9	Annex I
+grh:Filling.IsFillingLevel.correlation_smul_eq_cosetAmplitude	9	P
+grh:Filling.finAdeleMat	10	C
+grh:Filling.finAdeleMat_conjTranspose	10	Annex I
+grh:Filling.map_conjTranspose	10	Annex I
+grh:Filling.mul_eq_zero_of_range_le_ker	10	Annex I
+grh:Filling.exists_basis_extend_ker	10	Annex I
+grh:Filling.sublatticeBasis	10	C
+grh:Filling.sublatticeDisc	10	P
+grh:Filling.sublatticeDisc_mul_index_sq_le	10	P
+grh:Filling.continuous_besselKernel	9	Annex I
+grh:Filling.enorm_besselKernel	9	Annex I
+grh:Filling.enorm_amplitude_le	9	Annex I
+grh:Filling.isIntMatrix_middleBaseChange_mul	9	Annex I
+grh:Filling.forall_inclHFin_sub_one_iff	9	Annex I
+grh:Filling.isIntMatrix_scaleAt_sub_one	9	Annex I
+grh:Filling.inclHFin_mem_latStabilizer	9	Annex I
+grh:Filling.reduction_inclHFin_eq_one_iff	9	Annex I
+grh:Filling.classSum_eq_sum	9	Annex I
+grh:Filling.card_resField_eq_levelPrime	9	Annex I
+grh:Filling.map_splitGram_latMiddle	10	Annex I
+grh:Membership.mem.map_mem_unitriangularOn	9	Annex I
+grh:Filling.toLatBasis_mem_besselU	9	Annex I
+grh:Filling.ratToFin_mem_besselU	9	Annex I
+grh:Filling.inclHFin_mem_besselH	9	Annex I
+grh:Filling.range_inclHFin	9	Annex I
+grh:Filling.ratToFin_toBesselH	9	Annex I
+grh:Filling.classBasis	9	C
+grh:Filling.coe_termPosition	9	Annex I
+grh:Membership.mem.termPosition_mem_besselU	9	Annex I
+grh:Filling.termsOver.mul	9	Annex I
+grh:Filling.simpleRootSum_adelicToFin	9	Annex I
+grh:Filling.norm_selfDualChar	9	Annex I
+grh:Membership.mem.ratToInf_mem_unitriangularOn	9	Annex I
+grh:Filling.besselFn_adelicToInf_mul	9	Annex I
+grh:Filling.besselFn_ratToInf_mul	9	P
+grh:Filling.isUnimodular_latMiddle	10	Annex I
+grh:Filling.transpose_splitGram	10	Annex I
+grh:Filling.idOrInvAdjoint	9	C
+grh:Filling.reduceAboveG	9	C
+grh:Filling.intGL_map_reduceAboveG	9	Annex I
+grh:Filling.gIdele_val	9	Annex I
+grh:Filling.gIdele_mem	9	Annex I
+grh:Filling.forall_selfDualChar_mul_eq_one_iff	9	Annex I
+grh:Filling.selfDualChar_eq_one_of_mem	9	Annex I
+grh:Filling.inv_gIdele_smul_mem_iff	9	Annex I
+grh:Filling.principalLevel_eq_unitaryLevel	9	Annex I
+grh:Filling.HasLevel.abs_norm_bordered_det	10	P
+grh:Filling.exists_lifts_linkDiscSq_le	10	P
+grh:Filling.HasIntegralLifts.exists_isIntMatrix	10	Annex I
+grh:Filling.HasIntegralLifts.exists_orthogonal_split	10	Annex I
+grh:Filling.HasLevel.exists_mem_link_termDisc_eq	10	P
+grh:Filling.one_le_xRowsIndex_and_saturationIndex	10	P
+grh:Filling.minorNorm_sq_le_linkDiscSq_mul	10	P
+grh:Filling.exists_link_split_le_classGauge	10	P
+grh:Filling.pairInvariant_mul_le	10	P
+grh:Filling.re_trace_besselS_le	11	P
+grh:Filling.energy_fixingSet_le	11	P
+grh:Filling.energy_compl_besselS_le	10	P
+grh:Filling.sum_le_of_positive_type	11	Annex I
+grh:Filling.sum_norm_amplitudeSum_le	11	P
+grh:Filling.Fits.exists_translate_finrank_comap_le	12	P
+grh:Filling.siegel_lemma	10	P
+grh:Filling.tsum_sublatticeDisc_inv_le	10	P
+grh:besselU_dense	11	Annex I
+grh:Filling.exists_besselU_approx	9	P
+grh:Filling.unipotentChar_eq_of_mem_principalLevel	11	Annex I
+grh:Filling.eq_and_mem_classUnip_of_besselS	11	Annex I
+grh:Filling.exists_rat_approx_unipotentChar_eq	9	P
+grh:Filling.exists_besselS_mem_termsOver	11	Annex I
+grh:Filling.eq_one_of_reduceAt_eq_one	8	Annex I
+grh:Filling.frameImage_mul	10	Annex I
+grh:Filling.frameImage_mul_of_mem_besselU0	10	Annex I
+grh:Filling.frameImage_inv_mul_eq_iff	10	Annex I
+grh:Filling.star_mul_last_eq_of_frameImage_eq	10	Annex I
+grh:Filling.frameProducts_mulVec_of_frameImage_eq	10	Annex I
+grh:Filling.eq_zero_of_ratMiddle_form_eq_zero	10	Annex I
+grh:Filling.norm_sq_middle_part_eq	10	Annex I
+grh:Filling.map_termDisc_eq_norm	10	Annex I
+grh:Filling.hasLevel_last	10	Annex I
+grh:Filling.gramDiscReal_realFrameGram_ratToInf	10	Annex I
+grh:Filling.ratToInf_mem_besselU0	10	Annex I
+grh:Filling.mul_mem_boxedPoints_iff	10	Annex I
+grh:Filling.termsOver.isIntMatrix_termPosition	10	Annex I
+grh:Filling.classCoord_conj_splitGram	10	Annex I
+grh:Filling.frameImage_termPosition	10	Annex I
+grh:Filling.frameGram_termPosition	10	Annex I
+grh:Filling.IsNear.mul_of_mem_besselU0	10	Annex I
+grh:Filling.mem_besselS_iff_frameImage	10	Annex I
+grh:Filling.pow_le_tailScale	10	P
+grh:Filling.tailScale_pow_four	10	P
+grh:Filling.of_size_bounds	10	Annex I
+grh:Filling.IsNear.norm_frameProducts_le	10	P
+grh:Filling.IsNear.norm_map_leadingMinor_le	10	P
+grh:Filling.termsOver.eq_and_mem_classUnip₀	10	P
+grh:Filling.isIntegral_frameProducts	10	P
+grh:Filling.Fits	9	C
+grh:Filling.stdPrincipalLevel	9	C
+grh:Filling.Fits.ratEquiv	9	C
+grh:Filling.Fits.adelicEquiv	9	C
+grh:Filling.Fits.adelicEquiv_ratEquiv	9	Annex I
+grh:Filling.Fits.realHomeo	9	C
+grh:Filling.Fits.realHomeo_mul	9	Annex I
+grh:Filling.Fits.finiteEquiv	9	C
+grh:Filling.Fits.finiteEquiv_eq_adelicToFin	9	Annex I
+grh:Filling.Fits.reduction_finiteEquiv_iff	9	Annex I
+grh:Filling.Fits.mem_stdPrincipalLevel_iff	9	Annex I
+grh:Filling.Fits.cutBessel	9	P
+grh:Filling.Fits.cutBessel_ratEquiv_mul	9	Annex I
+grh:Filling.Fits.poincare	9	P
+grh:Filling.Fits.measurable_cutBessel	none	Annex I
+grh:Filling.Fits.tsum_cutBessel_classUnip	9	Annex I
+grh:Filling.Fits.tsum_cutBessel_le	9	P
+grh:Filling.Fits.integral_poincare	9	P
+grh:Filling.Fits.poincareMap	9	P
+grh:Filling.Fits.petersson_poincare	9	Annex I
+grh:Data.decrPosition_paramW	4	Annex I
+grh:Data.finrank_rows_le_mass	11	Annex I
+grh:Filling.energy	10	C
+grh:Filling.linkEnergy	10	C
+grh:Filling.amplitudeSum_split	10	Annex I
+grh:Filling.energy_add_le	10	Annex I
+grh:Filling.energy_sub_cut_le	10	P
+grh:Filling.classSize	10	P
+grh:Filling.IsNear.le_classSize_and_cellMass_le	10	P
+grh:Filling.boxCutoff	10	C
+grh:Filling.schurWeight	10	P
+grh:Filling.schurIntegral	10	C
+grh:Filling.inCut_of_besselKernel_ne_zero	10	Annex I
+grh:Filling.measurable_boxCutoff	none	Annex I
+grh:Filling.measurable_schurWeight	none	Annex I
+grh:Filling.amplitudeAbs_sq_le	10	P
+grh:Filling.lintegral_boxCutoff_le_of_average	10	P
+grh:Filling	11	C
+grh:Filling.ratMiddle	9	P
+grh:Filling.latMiddle	9	P
+grh:Filling.G	9	P
+grh:Filling.GFin	9	C
+grh:Filling.GRes	11	C
+grh:Filling.BesselCoord	9	C
+grh:Filling.Classes	9	P
+grh:Filling.frameProducts	10	P
+grh:Filling.latStabilizer	9	C
+grh:Filling.reduction	9	C
+grh:Filling.principalLevel	9	P
+grh:Filling.reducedImage	9	C
+grh:Filling.kappa	11	P
+grh:Filling.basisScale	9	P
+grh:Filling.map_splitGram_ratMiddle	9	Annex I
+grh:Filling.selfDualChar	9	P
+grh:Filling.varpi_ne_zero	9	Annex I
+grh:Filling.frameScaleSq	9	P
+grh:Filling.frameScaleProd	9	P
+grh:Filling.unipCovolume	9	P
+grh:Filling.siegelConst	9	P
+grh:Filling.termDisc	10	P
+grh:Filling.basisScale_besselFrame	11	Annex I
+grh:Filling.coe_kappa	11	Annex I
+grh:Filling.frameScaleSq_pos	9	Annex I
+grh:Filling.frameScaleProd_pos	9	Annex I
+grh:Filling.basisScale_ne_zero	11	Annex I
+grh:Filling.basisScaleGL	11	C
+grh:Filling.gram_basisScaleGL	11	Annex I
+grh:Filling.latBasis	9	P
+grh:Filling.toLatBasis	9	C
+grh:Filling.ratToAdelic	9	C
+grh:Filling.adelicToInf	9	C
+grh:Filling.adelicToFin	9	C
+grh:Filling.ratToInf	9	C
+grh:Filling.ratToFin	9	C
+grh:Filling.inclHFin	9	P
+grh:Filling.h	9	P
+grh:Filling.termPosition	9	P
+grh:Filling.termsOver	9	P
+grh:Filling.classUnip	9	P
+grh:Filling.classUnip₀	9	C
+grh:Filling.boxSize	10	C
+grh:Filling.IsBoxPartition	10	P
+grh:Filling.besselFn	11	C
+grh:Filling.besselKernel	11	P
+grh:Filling.columnDim	9	P
+grh:Filling.besselDegree	9	P
+grh:Filling.besselDegree_pos	10	Annex I
+grh:Filling.mainEnergy	9	P
+grh:Filling.unipOrder	9	P
+grh:Filling.packetConst	9	P
+grh:Filling.besselEnergy	10	C
+grh:Filling.tailScale	10	P
+grh:Filling.codimFactor	10	P
+grh:Filling.IsAdmissible	10	C
+grh:Filling.adelicToInf_apply	9	Annex I
+grh:Filling.ratToInf_apply	9	Annex I
+grh:Filling.coe_ratToFin	9	Annex I
+grh:Filling.finite_classUnip_inter_compact	9	Annex I
+grh:Filling.exists_cutoff_classUnip	9	P
+grh:Filling.classCutoff	9	P
+grh:Filling.amplitude	9	P
+grh:Filling.amplitudeAbs	9	C
+grh:Filling.amplitudeSum	9	C
+grh:Filling.abs_kappa_eq	11	Annex I
+grh:Filling.realFrameGram_ratToInf	10	Annex I
+grh:Filling.det_submatrix_realFrameGram_ratToInf	10	Annex I
+grh:Filling.unipCovolume_pos	9	Annex I
+grh:Filling.gIdele	9	C
+grh:Filling.unipotentChar	9	C
+grh:Filling.Agrees	10	P
+grh:Filling.IsStable	10	C
+grh:Filling.termsOfLink	10	C
+grh:splitGram_mulVec	10	Annex I
+grh:linkMatrix_mulVec	none	Annex I
+grh:isotropicFramePair_mulVec_eq_zero_iff	10	Annex I
+grh:mem_link	10	Annex I
+grh:IsNormalForm.inv	10	Annex I
+grh:Filling.exists_frameImage_eq_of_isNormalForm	10	Annex I
+grh:IsNormalForm.besselU_mul	10	Annex I
+grh:Filling.link_besselU_mul	10	Annex I
+grh:Filling.frameDisc_frameGram_besselU_mul	10	Annex I
+grh:Filling.isStable_hasLevel	10	Annex I
+grh:mem_link_iff_orthogonal	10	P
+grh:Filling.frameDisc_weylElem_mul	10	Annex I
+grh:Filling.link_big_cell_eq_iff	10	Annex I
+grh:tailVector	9	P
+grh:form_tailVector	9	Annex I
+grh:continuous_tailVector	none	Annex I
+grh:HyperbolicBasis.eventually_mass_near_quadric_le	9	Annex I
+grh:Level.congGroup	9	P
+grh:IntegralPlace.IsLatticeLevel	10	P
+grh:IntegralPlace.IsStdLevel	10	C
+grh:IntegralPlace.exists_isLatticeLevel	10	P
+grh:IntegralPlace.IsStdLevel.gauge	10	P
+grh:IntegralPlace.IsStdLevel.heisenbergMeasure_eq_floorModulus	9	P
+grh:IntegralPlace.IsStdLevel.ascConv_unitaryLevel	9	Annex I
+grh:IntegralPlace.IsStdLevel.unfold_besselU	9	Annex I
+grh:IntegralPlace.IsStdLevel.groupMeasure_boxSet_le	11	P
+grh:IntegralPlace.IsStdLevel.le_stackMeasure_boxSet	11	Annex I
+grh:IntegralPlace.IsStdLevel.isHaarMeasure_groupMeasure	10	Annex I
+grh:Filling.terms_of_class_spec	10	Annex I
+grh:Filling.tsum_schurIntegral_le	10	P
+grh:Filling.tsum_amplitudeAbs_class_le	10	P
+grh:IntegralPlace.phase	9	P
+grh:IntegralPlace.exists_besselU_of_phase_ne_zero	9	Annex I
+grh:IntegralPlace.norm_phase_le_one	10	Annex I
+grh:IntegralPlace.phase_eq	9	Annex I
+grh:IntegralPlace.phase_besselS_mul	9	Annex I
+grh:IntegralPlace.phase_mul_of_mem_unitaryLevel	9	Annex I
+grh:IntegralPlace.phase_besselU_mul	9	Annex I
+grh:IntegralPlace.unitaryLevel_le_unitaryLevel_one	9	P
+grh:Level.IntermediateGroup	10	P
+grh:Level.unipotentMass	10	P
+grh:Level.floorZeroForm	10	P
+grh:Level.IntermediateGroup.Cosets	10	C
+grh:Level.IntermediateGroup.massRatio	10	P
+grh:Level.IntermediateGroup.besselVector	9	P
+grh:Level.unipotentMass_ne_zero_and_ne_top	10	Annex I
+grh:Level.exists_of_inner_besselVector_ne_zero	10	P
+grh:Level.IntermediateGroup.isOpen	10	Annex I
+grh:Level.IntermediateGroup.exists_coset	10	Annex I
+grh:IntegralPlace.inv_md_eq_sqrt_genIndex_sq	10	P
+grh:IntegralPlace.IsStdLevel.groupMeasure_ne_top	10	Annex I
+grh:IntegralPlace.IsStdLevel.massRatio_ne_zero_and_ne_top	10	Annex I
+grh:IntegralPlace.IsStdLevel.floorZeroForm_on_congGroup	10	P
+grh:IntegralPlace.IsStdLevel.isCut_besselVector	9	P
+grh:IntegralPlace.IsStdLevel.unipotentMass_mul_inner_besselVector	10	P
+grh:IntegralPlace.IsStdLevel.pairingNorm_mul_le_massRatio	10	P
+grh:IntegralPlace.IsStdLevel.enorm_integral_phase_eq_upperPairing	10	P
+grh:IntegralPlace.IsStdLevel.inv_two_pow_le_groupMeasure	11	Annex I
+grh:IntegralPlace.IsStdLevel.exists_unit_mem_floorValues	10	P
+grh:IntegralPlace.IsStdLevel.exists_close_of_inner_ne_zero	10	Annex I
+grh:IntegralPlace.IsStdLevel.exists_gauge_depth_of_ne_zero	10	P
+grh:IntegralPlace.IsStdLevel.lintegral_shells_le	10	P
+grh:IntegralPlace.IsStdLevel.lintegral_formMajorant_ne_top	10	P
+grh:IntegralPlace.IsStdLevel.enorm_floorForm_le	10	P
+grh:IntegralPlace.IsStdLevel.floorZeroForm_le_main_term	10	P
+grh:Level.correlation	9	P
+grh:Level.topKernel	9	P
+grh:Level.energy	9	P
+grh:IntegralPlace.IsStdLevel.exists_gauge_isHead	9	Annex I
+grh:IntegralPlace.IsStdLevel.eventually_correlation_eq	9	P
+grh:IntegralPlace.IsStdLevel.eventually_sum_packets_le_energy	9	P
+grh:IntegralPlace.IsStdLevel.floorForm_top_eq_integral	10	P
+grh:IntegralPlace.IsStdLevel.lintegral_energy_le_topKernel	9	P
+grh:IntegralPlace.IsStdLevel.continuous_topKernel	9	Annex I
+grh:Filling.lintegral_classCutoff_eq_unipCovolume	9	Annex I
+grh:star_inequality	4	P
+grh:eventually_primeError_le_rpow	4	P
+grh:New.grh	1	P
+grh:sieveVector	10	P
+grh:IsCutBessel.continuous_sieveVector	10	P
+grh:hasBandLimits_of_isCutBessel	10	P
+grh:IsBesselFunction.hasSchurBound_of_convolve_eq	10	P
+grh:HasPeakAt.exists_cut_isCutPair	9	Annex I
+grh:BesselSystem.orthonormal	10	Annex I
+grh:openCellChart	10	P
+grh:chartCoords	10	C
+grh:besselTangent	10	C
+grh:logDerivU_unipotentOf_mul_embedH	10	Annex I
+grh:exists_symm_eq_chartCoords_skewOfReal	10	Annex I
+grh:openCellChart_jacobian	10	P
+grh:openCellChart_injOn	10	P
+grh:mem_openCell_and_bounds_of_near	10	P
+grh:euclidean_enorm_sq_eq_sum	none	Annex I
+grh:RealPlaceSizes	10	P
+grh:RealPlaceSizes.haarRatio	10	P
+grh:RealPlaceSizes.haarRatio_spec	10	P
+grh:exists_orthonormal_ker_lintegral_le	10	P
+grh:RealPlaceSizes.ten_le	10	Annex I
+grh:RealPlaceSizes.gauge	10	P
+grh:IsCutBessel	10	P
+grh:IsCutBessel.formConst	10	P
+grh:IsCutBessel.isCut_complexLevel	10	Annex I
+grh:IsCutBessel.volumeExponent_eq	10	Annex I
+grh:IsCutBessel.exists_gauge_isHead	10	P
+grh:IsCutBessel.formConst_mul_lintegral_le	10	P
+grh:IsCutBessel.lintegral_formMajorant_ne_top	10	P
+grh:IsCutBessel.norm_floorForm_le	10	P
+grh:Size.mem_vecsOfSize_of_heisenbergElem	10	Annex I
+grh:Level.isNear_mul_iff	10	Annex I
+grh:Level.IsNear.of_floorGroup_mul	10	Annex I
+grh:Level.measurableSet_isNear	10	Annex I
+grh:Level.upperMeasure_isNear_le	10	Annex I
+grh:Level.floorValues_mul	10	Annex I
+grh:Level.floorWeight_succ	10	P
+grh:Level.floorWeight_mul_left	10	Annex I
+grh:Gauge.measurableSet_vecsOfSize	10	Annex I
+grh:Gauge.mem_vecsOfSize_of_floorBasis_mulVec	10	P
+grh:Gauge.HasFibreBound	10	C
+grh:Gauge.setLIntegral_le_of_hasFibreBound	10	Annex I
+grh:Gauge.hasFibreBound_floorQuadric_of_le	10	Annex I
+grh:Gauge.hasFibreBound_floorQuadric	10	P
+grh:Gauge.hasFibreBound_floorVolume	10	P
+grh:Gauge.lintegral_heisenbergMeasure_le	10	Annex I
+grh:Gauge.setLIntegral_orthonormalPart_le	10	Annex I
+grh:Gauge.measurableSet_positionsOfSize	10	Annex I
+grh:Gauge.conj_mul_inv_close_to_one	10	P
+grh:Gauge.orbitPoint_mem_vecsOfSize	10	Annex I
+grh:Gauge.exists_hasMatSize_of_isNear	10	P
+grh:Gauge.hasMatSize_sub_one_of_floorValues	10	P
+grh:Level.exists_ne_zero_of_pivotModulus	10	Annex I
+grh:Level.lintegral_upperPairing_sq_le	10	Annex I
+grh:Level.IsPairingKernel.integrable_upperMeasure	10	Annex I
+grh:Level.IsPairingKernel.upperPairing_eq_integral_succ	10	Annex I
+grh:Level.IsPairingKernel.enorm_upperPairing_le	10	Annex I
+grh:Level.IsPairingKernel.upperPairing_invariant	10	Annex I
+grh:Level.IsPairingKernel.weightedSquare_invariant_support	10	Annex I
+grh:Level.IsPairingKernel.weightedSquareSum_invariant_support	10	Annex I
+grh:Level.IsPairingKernel.pivotModulus_sq_le	10	Annex I
+grh:Level.IsPairingKernel.selfNorm_eq_add_succ	10	P
+grh:Level.IsPairingKernel.selfNorm_le_selfNorm_zero	10	P
+grh:frameVector_mul	10	Annex I
+grh:frameVector_eq_sum	10	Annex I
+grh:norm_frameVector_le	10	Annex I
+grh:norm_sum_le_mul_norm_sum_frameVector	10	Annex I
+grh:besselSize_le	10	Annex I
+grh:exists_norm_le_of_besselSize_le	10	Annex I
+grh:besselSize_besselS_mul	9	P
+grh:besselSize_le_norm_mul	9	P
+grh:norm_inclMatrix_le_one	10	Annex I
+grh:norm_J₁	10	Annex I
+grh:norm_le_of_mem_frameBox	10	P
+grh:norm_inner_J₁_le	10	Annex I
+grh:realFrameGram_eq_inner	10	Annex I
+grh:realFrameGram_mul_invariant	10	Annex I
+grh:realFrameGram_eq_frameMatrix_mul	10	Annex I
+grh:norm_realFrameGram_le_mul	10	Annex I
+grh:besselSize_le_of_dual	9	P
+grh:sectionMatrix_mul_frameCols	10	P
+grh:frameCols_gram_sectionMatrix	10	P
+grh:gramSection	10	P
+grh:diagLast_sqrt_mul_inv	10	Annex I
+grh:coe_gramSection	10	Annex I
+grh:gramSection_eventuallyEq	10	Annex I
+grh:realFrameGram_gramSection	10	P
+grh:exists_eq_mul_gramSection_mul	10	Annex I
+grh:invCorner	10	P
+grh:Shape.openCell	10	P
+grh:cornerDefect	10	P
+grh:IsBoundedInCell	10	P
+grh:diagLast	10	P
+grh:sectionCoeff	10	P
+grh:sectionFrame	10	P
+grh:sectionMatrix	10	P
+grh:gramDiscReal_eq	10	P
+grh:mem_openCell_iff	10	Annex I
+grh:continuous_gramDiscReal	10	Annex I
+grh:isOpen_openCell	10	Annex I
+grh:differentiableAt_sectionMatrix_uncurry	10	Annex I
+grh:cornerDefect_pos	10	Annex I
+grh:differentiableAt_sectionMatrix	10	Annex I
+grh:norm_sectionMatrix_le	10	Annex I
+grh:Level	10	P
+grh:Level.floorMeasure	10	P
+grh:Level.stackMeasure	10	C
+grh:Level.groupMeasure	10	P
+grh:Level.upperMeasure	10	P
+grh:Level.IsNear	10	P
+grh:Level.orthonormalPart	10	C
+grh:Level.closePairs	10	P
+grh:Level.floorValues	10	P
+grh:Level.volumeExponent	10	P
+grh:Level.floorWeight	10	P
+grh:Level.floorModulus	10	P
+grh:Level.measurePreserving_orbitPoint	10	Annex I
+grh:Level.measurePreserving_mulVec_orbitPoint	10	Annex I
+grh:Level.ae_floorMeasure_mem	10	Annex I
+grh:Level.lintegral_floorMeasure_congr	10	Annex I
+grh:Level.floorMeasure_top	10	Annex I
+grh:Level.upperMeasure_eq_succ_mconv	10	Annex I
+grh:Level.descConv_floorMeasure_succ	10	Annex I
+grh:Level.lintegral_weylRatio_mul	10	Annex I
+grh:Level.lintegral_floorMeasure_mul_right	10	Annex I
+grh:Level.ae_stackMeasure_mem	10	Annex I
+grh:Level.stackMeasure_mconv_dirac	10	Annex I
+grh:Level.isMulRightInvariant_groupMeasure	10	Annex I
+grh:Level.stackMeasure_zero_eq	10	Annex I
+grh:Level.stackMeasure_ne_zero	10	Annex I
+grh:Level.lintegral_mul_left_eq_of_factor	10	Annex I
+grh:Level.lintegral_stackMeasure_mul_left	10	Annex I
+grh:Level.FloorMassLe	10	C
+grh:Level.upperPairing	10	P
+grh:Level.IsPairingKernel	10	C
+grh:Level.invWeight	10	C
+grh:Level.pivotModulus	10	C
+grh:Level.weightedSquare	10	P
+grh:Level.weightedSquareSum	10	P
+grh:Level.selfNorm	10	P
+grh:Gauge	10	P
+grh:Gauge.one_le_Lambda	10	Annex I
+grh:Gauge.positionsOfSize	10	P
+grh:Level.headDensity	10	P
+grh:translatePairing	10	P
+grh:Place.IsBessel	10	P
+grh:Level.IsCut	10	P
+grh:Level.pairingNorm	10	P
+grh:Level.formIntegrandOne	10	C
+grh:Level.formIntegrand	10	P
+grh:Level.floorForm	10	P
+grh:Level.formModulus	10	P
+grh:Level.formMajorant	10	P
+grh:Gauge.selfNormProduct	10	P
+grh:frameGram_diag_mul	10	Annex I
+grh:Gauge.pivotModulus_sq_le_of_capped	10	P
+grh:Gauge.lintegral_selfNorm_le	10	P
+grh:Level.enorm_floorForm_le	10	P
+grh:Level.stackMeasure_top	10	Annex I
+grh:Gauge.isCompact_hasMatSize	10	Annex I
+grh:Level.IsCut.isNear_of_ne_zero	10	Annex I
+grh:Level.IsCut.formModulus_le_formMajorant	10	Annex I
+grh:Gauge.hasMatSize_of_ne_zero	10	Annex I
+grh:Gauge.inner_besselCorrelation	10	P
+grh:Gauge.isPairingKernel_translatePairing	10	Annex I
+grh:Gauge.isPairingKernel_self	10	Annex I
+grh:Level.formIntegrandOne_eq	10	Annex I
+grh:Level.integral_succ_floor_eq	10	Annex I
+grh:Gauge.integral_floorForm_succ	10	P
+grh:Gauge.lintegral_positions_le	10	P
+grh:Gauge.sq_lintegral_le_selfNormProduct	10	P
+grh:Gauge.formMajorant_sq_le	10	P
+grh:Gauge.formModulus_sq_le_of_char	10	P
+grh:Gauge.formModulus_sq_le_of_heads	10	P
+grh:BesselSystem.open_cell	10	P
+grh:Size	10	P
+grh:weylRatio	10	P
+grh:coe_weylRatio	10	Annex I
+grh:weylRatio_inv	10	Annex I
+grh:card_succ_le_floorOf	9	P
+grh:Size.vecsOfSize	10	P
+grh:Size.HasMatSize	10	P
+grh:Size.IsHead	10	P
+grh:Size.IsHead.star_head	10	Annex I
+grh:Size.mem_ofSize_mono	10	Annex I
+grh:Size.sub_mem_ofSize	10	Annex I
+grh:Size.HasMatSize.mono	10	Annex I
+grh:Size.HasMatSize.one	10	Annex I
+grh:Size.HasMatSize.sub	10	Annex I
+grh:Size.dotProduct_mem_ofSize	10	Annex I
+grh:Size.HasMatSize.mulVec	10	Annex I
+grh:Size.HasMatSize.mul	10	Annex I
+grh:Size.det_mem_ofSize	10	Annex I
+grh:Size.adjoint_apply_mem_ofSize	10	Annex I
+grh:Size.HasMatSize.inv	10	P
+grh:Size.row_mem_ofSize_of_dual_frame	10	P
+grh:Size.hasMatSize_one_sub_inv	10	P
+grh:Size.minor_mul_dual_mem_ofSize	10	P
+grh:Size.minors_mem_ofSize	10	P
+grh:Size.head_entries_mem_ofSize	10	Annex I
+grh:Size.hasMatSize_of_isHead	10	Annex I
+grh:le_lintegral_of_gramSection	10	P
+grh:lintegral_mul_le_of_frameMatrix_le	10	P
+grh:lintegral_gramSection_integral_le	10	P
+grh:Filling.tsum_inv_index_pow_le_of_congr	10	P
+grh:Filling.HasLevel.middle_shared_vector_le	10	P
+grh:Filling.col_eq_zero_of_norm_lt_one	10	Annex I
+grh:Filling.IsLabelledTerm.eq_of_frameImage_eq	10	Annex I
+grh:Filling.HasLevel.exists_frameImage_toRows₂_eq_add	10	P
+grh:frameVolume	10	P
+grh:frameX₀Part	10	C
+grh:frameVolume_pos	10	P
+grh:exists_kernel_frameVolume_le	10	P
+grh:frameX₀Part_unipotentOf_inv_mul	10	Annex I
+grh:Gauge.floorMassLe_of_chart	10	Annex I
+grh:Gauge.floorMassLe_floorWeight_div	10	P
+grh:Gauge.floorMassLe_one	10	Annex I
+grh:Gauge.floorConst	10	P
+grh:Gauge.lintegral_floorWeight_le	10	P
+grh:Gauge.globalConst	10	P
+grh:Gauge.lintegral_mul_invWeight_le	10	P
+grh:Gauge.amplitude_support_and_plancherel	10	Annex I
+grh:Gauge.parseval_heisenbergMeasure_of_box	10	Annex I
+grh:IndexDvd.of_le	5	Annex I
+grh:Parameters.kappa₀_ne_zero	6	P
+grh:Data.κ_le	9	Annex I
+grh:Data.x	1	P
+grh:Data.x₁	1	P
+grh:Data.Φ	3	P
+grh:Data.k	3	P
+grh:Data.h	3	P
+grh:Parameters.Φ	3	P
+grh:Parameters.ζ	3	P
+grh:Parameters.placeClass_placeOfInt_eq_neg_one	3	Annex I
+grh:Parameters.coe_sqrtNegDInE	3	Annex I
+grh:Parameters.ϖ	3	P
+grh:Data.log_w_le	10	Annex I
+grh:Parameters.coe_galOfPlaceInt	3	Annex I
+grh:LValueData.auxPair	20	C
+grh:LValueData.conjWeylRep_eq_one	20	Annex I
+grh:LValueData.chosenLevel	20	P
+grh:Data.CostsSquares.one	13	Annex I
+grh:name_vacElem_of_isEmpty	13	Annex I
+grh:graphKernel_mul_right	13	Annex I
+grh:Filling.measurable_classCutoff	9	Annex I
+grh:Data.card_besselCoord_mul_factorial_le	10	P
+grh:Data.rowParameter_sub_mem	10	Annex I
+grh:Data.log_filling_besselDegree_mem_Icc	10	P
+grh:Data.relIndex_latStabilizer	9	P
+grh:Data.card_classes_filling	9	P
+grh:Filling.finAdeleMat_smul	10	Annex I
+grh:Filling.continuous_besselFn	11	Annex I
+grh:Filling.termsOver.inv	9	Annex I
+grh:Filling.simpleRootSum_ratToAdelic	9	Annex I
+grh:Filling.unipotentChar_one	9	Annex I
+grh:IsNormalForm.ratToInf	10	Annex I
+grh:Filling.g	3	P
+grh:Filling.kappa_ne_zero	11	Annex I
+grh:IntegralPlace.continuous_phase	9	Annex I
+grh:Lift.KummerChart.PairingSide.p_pow_mem_liftIdeal_self	18	Annex I
+grh:Lift.wittFst_smul	18	Annex I
+grh:Lift.Pairing.smul_wittPairing	18	Annex I
+grh:New.zeros_on_line	22	P
+grh:New.zeta_zeros_on_line	22	P
+grh:Level.isOpen_floorValues	10	Annex I
+grh:Level.volume_floorValues_ne_zero_ne_top	10	P
+grh:Level.floorWeight_ne_zero_and_ne_top	10	Annex I
+grh:Level.invWeight_mul	10	Annex I
+grh:measurable_floorWeight	10	Annex I
+grh:Level.measurable_invWeight	10	Annex I
+grh:Level.IsPairingKernel.stronglyMeasurable_upperPairing	10	Annex I
+grh:Level.IsPairingKernel.mono	10	Annex I
+grh:Level.IsPairingKernel.measurable_weightedSquareSum	10	Annex I
+grh:continuous_frameVector	10	Annex I
+grh:continuous_besselSize	9	Annex I
+grh:measurable_gramSection	10	Annex I
+grh:sqrt_eq_sqrt_cornerDefect	10	Annex I
+grh:frameVolume_mul_left	10	P
+grh:continuous_frameVolume	10	Annex I
+grh:DividedSplitting.loss	14	P
+grh:card_neg_blockSigns	13	Annex I
+grh:Data.Θ	5	P
+grh:Data.𝔷	14	P
+grh:cmSign_star	17	Annex I
+grh:AuxPair.κ	14	C
+grh:AuxPair.tensorPoly_vecMulVec	14	Annex I
+grh:AuxPair.a	6	C
+grh:AuxPair.b	6	C
+grh:ratCoordMatrix_sum	6	Annex I
+grh:Data.ι	4	P
+grh:Data.piG_ne_zero	3	Annex I
+grh:Data.χ	14	C
+grh:Data.log_N_mem_Icc	3	P
+grh:Data.exists_pi_mul_star	3	P
+grh:Data.π	3	P
+grh:Data.TameChar.one	5	P
+grh:Data.ϱ	6	P
+grh:Data.X	4	C
+grh:Data.Y	4	C
+grh:Data.G	4	P
+grh:Data.GaugeLe.restrictToY	9	P
+grh:residueOverN_apply	6	Annex I
+grh:scalarFin_atPlace	6	Annex I
+grh:star_mem_placesAboveG	19	Annex I
+grh:continuous_cycInv	17	Annex I
+grh:LValueData.centralRep	20	C
+grh:Data.𝔪	13	C
+grh:TwistingData.P	8	P
+grh:TwistingData.q	8	P
+grh:Data.E	3	P
+grh:Data.N₁	3	P
+grh:Data.placeOfInt	3	C
+grh:Data.Pair.trivialLift	20	P
+grh:Side	10	C
+grh:Filling.HasLevel.inv	10	Annex I
+grh:DividedSplitting.theta_pointForm	14	P
+grh:Data.columnCoords	4	C

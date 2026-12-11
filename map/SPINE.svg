@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1066" height="725" viewBox="0 0 1066 725">
+<rect width="100%" height="100%" fill="white"/>
+<svg x="0" y="0" width="1066" height="725"
+ viewBox="0.00 0.00 1066.00 725.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 721)">
+<title>spine</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-721 1062,-721 1062,4 -4,4"/>
+<text text-anchor="start" x="338" y="-700.4" font-family="DejaVu Sans" font-weight="bold" font-size="17.00">GRH, line by line: the spine of the proof</text>
+<text text-anchor="start" x="205" y="-687.4" font-family="DejaVu Sans" font-size="12.00" fill="#5d697b">Read from the bottom up. Each box: what the step says, its Lean name, and the result of the paper it states.</text>
+<text text-anchor="start" x="527" y="-675.4" font-family="DejaVu Sans" font-size="12.00"> </text>
+<g id="clust1" class="cluster">
+<title>cluster_zeros</title>
+<path fill="#f3f8f3" stroke="#dfe5ed" d="M616,-381C616,-381 1018,-381 1018,-381 1024,-381 1030,-387 1030,-393 1030,-393 1030,-514 1030,-514 1030,-520 1024,-526 1018,-526 1018,-526 616,-526 616,-526 610,-526 604,-520 604,-514 604,-514 604,-393 604,-393 604,-387 610,-381 616,-381"/>
+<text text-anchor="start" x="612" y="-514.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00" fill="#44546a">From primes to zeros (paper Sections 2 and 22)</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_lower</title>
+<path fill="#f8f4fb" stroke="#dfe5ed" d="M616,-219C616,-219 1038,-219 1038,-219 1044,-219 1050,-225 1050,-231 1050,-231 1050,-352 1050,-352 1050,-358 1044,-364 1038,-364 1038,-364 616,-364 616,-364 610,-364 604,-358 604,-352 604,-352 604,-231 604,-231 604,-225 610,-219 616,-219"/>
+<text text-anchor="start" x="612" y="-352.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00" fill="#44546a">Lower bound: no family is too small (Section 14)</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_upper</title>
+<path fill="#f2f6fb" stroke="#dfe5ed" d="M20,-8C20,-8 584,-8 584,-8 590,-8 596,-14 596,-20 596,-20 596,-352 596,-352 596,-358 590,-364 584,-364 584,-364 20,-364 20,-364 14,-364 8,-358 8,-352 8,-352 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="start" x="16" y="-352.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00" fill="#44546a">Upper bound: short forms, and enough of them (Sections 4, 5, 12)</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_cancel</title>
+<path fill="#fbf6ef" stroke="#dfe5ed" d="M234,-381C234,-381 584,-381 584,-381 590,-381 596,-387 596,-393 596,-393 596,-514 596,-514 596,-520 590,-526 584,-526 584,-526 234,-526 234,-526 228,-526 222,-520 222,-514 222,-514 222,-393 222,-393 222,-387 228,-381 234,-381"/>
+<text text-anchor="start" x="230" y="-514.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00" fill="#44546a">Cancellation: the main term drops out (Section 4)</text>
+</g>
+<!-- entireL_ne_zero_of_primeError_le -->
+<g id="node1" class="node">
+<title>entireL_ne_zero_of_primeError_le</title>
+<g id="a_node1"><a xlink:title="for M &gt;= 1, a a unit mod M, beta &gt; 1/2: if every prime d = a (mod M) has d = 7 (mod 8), gcd(d, M) = 1 and R_{d,M}(x) &lt;= x^{beta &#45; 1} for all large x, then for every Dirichlet character chi mod M and every rho with Re rho &gt; beta, L(chi, rho) != 0 (entireL).">
+<path fill="#ffffff" stroke="#9aa5b1" stroke-width="1.3" stroke-dasharray="5,2" d="M951,-498C951,-498 643,-498 643,-498 637,-498 631,-492 631,-486 631,-486 631,-471 631,-471 631,-465 637,-459 643,-459 643,-459 951,-459 951,-459 957,-459 963,-465 963,-471 963,-471 963,-486 963,-486 963,-492 957,-498 951,-498"/>
+<text text-anchor="start" x="645" y="-485.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">If R(x) ≤ x^(β−1), no L(s, χ) vanishes for Re s &gt; β</text>
+<text text-anchor="start" x="712.5" y="-475.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">entireL_ne_zero_of_primeError_le</text>
+<text text-anchor="start" x="760" y="-466.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Proposition 22.2</text>
+</a>
+</g>
+</g>
+<!-- New.grh -->
+<g id="node13" class="node">
+<title>New.grh</title>
+<g id="a_node13"><a xlink:title="∀ N ≥ 1, ∀ Dirichlet character χ mod N, ∀ s ∈ ℂ with Re s &gt; 1/2 (and s ≠ 1 when χ is principal): L(s, χ) ≠ 0.">
+<path fill="#e8f1fb" stroke="#2370b9" stroke-width="1.3" d="M763,-589C763,-589 531,-589 531,-589 525,-589 519,-583 519,-577 519,-577 519,-562 519,-562 519,-556 525,-550 531,-550 531,-550 763,-550 763,-550 769,-550 775,-556 775,-562 775,-562 775,-577 775,-577 775,-583 769,-589 763,-589"/>
+<text text-anchor="start" x="533" y="-576.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">GRH: L(s, χ) ≠ 0 whenever Re s &gt; 1/2</text>
+<text text-anchor="start" x="628.5" y="-566.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">New.grh</text>
+<text text-anchor="start" x="618" y="-557.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Theorem 1.1</text>
+</a>
+</g>
+</g>
+<!-- entireL_ne_zero_of_primeError_le&#45;&gt;New.grh -->
+<g id="edge10" class="edge">
+<title>entireL_ne_zero_of_primeError_le&#45;&gt;New.grh</title>
+<path fill="none" stroke="#6b7a8c" stroke-width="1.2" d="M765.56,-498.16C741.95,-512.16 709.55,-531.39 684.58,-546.2"/>
+<polygon fill="#6b7a8c" stroke="#6b7a8c" stroke-width="1.2" points="683.17,-544.19 678.4,-549.87 685.67,-548.4 683.17,-544.19"/>
+</g>
+<!-- isPolar_primeError -->
+<g id="node2" class="node">
+<title>isPolar_primeError</title>
+<g id="a_node2"><a xlink:title="for d = 7 (mod 8) and gcd(M, d) = 1: E(v) = R_{d,M}(e^v) is polar with residue function r(s) = (Σ_ξ (ord_s L̃(ξ) − ord_s L̃(ξ(·/d)))) / (φ(M) s (1 − s)), ξ over the characters mod M; that is, E is measurable, |E(v)| ≤ C e^v for v ≥ 0, and some meromorphic Φ equals ∫_0^∞ E(v) e^{(1−s)v} dv for Re s &gt; 2, (s − 1)Φ(s) is analytic on Re s ≥ 1, and (z − ρ)Φ(z) → r(ρ) as z → ρ, z ≠ ρ, for every ρ with Re ρ &gt; 0.">
+<path fill="#ffffff" stroke="#9aa5b1" stroke-width="1.3" stroke-dasharray="5,2" d="M1010,-428C1010,-428 624,-428 624,-428 618,-428 612,-422 612,-416 612,-416 612,-401 612,-401 612,-395 618,-389 624,-389 624,-389 1010,-389 1010,-389 1016,-389 1022,-395 1022,-401 1022,-401 1022,-416 1022,-416 1022,-422 1016,-428 1010,-428"/>
+<text text-anchor="start" x="626" y="-415.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">Zeros of the L&#45;functions are poles of the Mellin transform of R</text>
+<text text-anchor="start" x="769.5" y="-405.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">isPolar_primeError</text>
+<text text-anchor="start" x="791" y="-396.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Lemma 2.1</text>
+</a>
+</g>
+</g>
+<!-- isPolar_primeError&#45;&gt;entireL_ne_zero_of_primeError_le -->
+<g id="edge12" class="edge">
+<title>isPolar_primeError&#45;&gt;entireL_ne_zero_of_primeError_le</title>
+<path fill="none" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,2" d="M811.53,-428.08C809.37,-435.43 806.86,-443.99 804.53,-451.91"/>
+<polygon fill="#9aa5b1" stroke="#9aa5b1" stroke-width="1.2" points="802.08,-451.53 802.46,-458.94 806.78,-452.92 802.08,-451.53"/>
+</g>
+<!-- eventually_primeError_le_rpow -->
+<g id="node11" class="node">
+<title>eventually_primeError_le_rpow</title>
+<g id="a_node11"><a xlink:title="∀ parameters (N₀, d) with 18480 | N₀, d prime and d ≡ N₀/2 − 1 (mod N₀), ∀ ε with 0 &lt; ε &lt; 1/100: for all sufficiently large x, R_{N₀,d}(x) ≤ x^{8ε + 1/2 − 1} = x^{8ε − 1/2}.">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M575.5,-498C575.5,-498 242.5,-498 242.5,-498 236.5,-498 230.5,-492 230.5,-486 230.5,-486 230.5,-471 230.5,-471 230.5,-465 236.5,-459 242.5,-459 242.5,-459 575.5,-459 575.5,-459 581.5,-459 587.5,-465 587.5,-471 587.5,-471 587.5,-486 587.5,-486 587.5,-492 581.5,-498 575.5,-498"/>
+<text text-anchor="start" x="244.5" y="-485.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">The prime&#45;count error: R(x) ≤ x^(−1/2+8ε) for large x</text>
+<text text-anchor="start" x="332.5" y="-475.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">eventually_primeError_le_rpow</text>
+<text text-anchor="start" x="375" y="-466.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Proposition 4.4</text>
+</a>
+</g>
+</g>
+<!-- isPolar_primeError&#45;&gt;eventually_primeError_le_rpow -->
+<g id="edge13" class="edge">
+<title>isPolar_primeError&#45;&gt;eventually_primeError_le_rpow</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M705.78,-428.04C650.46,-437.26 583.56,-448.41 527.3,-457.78"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="526.64,-455.41 520.14,-458.98 527.45,-460.24 526.64,-455.41"/>
+</g>
+<!-- Data.heightLe_volume_ratio_sq -->
+<g id="node3" class="node">
+<title>Data.heightLe_volume_ratio_sq</title>
+<g id="a_node3"><a xlink:title="for a fit family theta: the family iota &#45;&gt; Z(1)^2 / Z(theta_iota)^2 has height at most 2 rowDim (2 logB budget &#45; mainHeight).">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M914,-266C914,-266 662,-266 662,-266 656,-266 650,-260 650,-254 650,-254 650,-239 650,-239 650,-233 656,-227 662,-227 662,-227 914,-227 914,-227 920,-227 926,-233 926,-239 926,-239 926,-254 926,-254 926,-260 920,-266 914,-266"/>
+<text text-anchor="start" x="664" y="-253.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">Height bound on ratios of lifted volumes</text>
+<text text-anchor="start" x="711.5" y="-243.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">Data.heightLe_volume_ratio_sq</text>
+<text text-anchor="start" x="756" y="-234.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Theorem 14.4</text>
+</a>
+</g>
+</g>
+<!-- Data.integral_forms_long -->
+<g id="node4" class="node">
+<title>Data.integral_forms_long</title>
+<g id="a_node4"><a xlink:title="for n linearly independent rows y with n &gt;= (1 &#45; 4/b^2) rowDim, index at most delta and untwisted covolume^2 at every sigma at most e^V: rowDim (mainHeight &#45; 3 logB budget) &lt;= V + 2 delta.">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M1029.5,-336C1029.5,-336 624.5,-336 624.5,-336 618.5,-336 612.5,-330 612.5,-324 612.5,-324 612.5,-309 612.5,-309 612.5,-303 618.5,-297 624.5,-297 624.5,-297 1029.5,-297 1029.5,-297 1035.5,-297 1041.5,-303 1041.5,-309 1041.5,-309 1041.5,-324 1041.5,-324 1041.5,-330 1035.5,-336 1029.5,-336"/>
+<text text-anchor="start" x="626.5" y="-323.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">Lower bound: such a family has covolume at least about e^(D·H)</text>
+<text text-anchor="start" x="763.5" y="-313.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">Data.integral_forms_long</text>
+<text text-anchor="start" x="795" y="-304.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Theorem 14.4</text>
+</a>
+</g>
+</g>
+<!-- Data.heightLe_volume_ratio_sq&#45;&gt;Data.integral_forms_long -->
+<g id="edge5" class="edge">
+<title>Data.heightLe_volume_ratio_sq&#45;&gt;Data.integral_forms_long</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M798.66,-266.08C802.96,-273.58 807.98,-282.34 812.6,-290.39"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="810.75,-292.09 816.36,-296.94 815,-289.65 810.75,-292.09"/>
+</g>
+<!-- star_inequality -->
+<g id="node12" class="node">
+<title>star_inequality</title>
+<g id="a_node12"><a xlink:title="∀ parameters P, ∀ admissible data D over P: m·R ≤ (log b)²·𝓑, where R = D.remainder and 𝓑 = f·a·(log b)³ = D.budget.">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M551.5,-428C551.5,-428 266.5,-428 266.5,-428 260.5,-428 254.5,-422 254.5,-416 254.5,-416 254.5,-401 254.5,-401 254.5,-395 260.5,-389 266.5,-389 266.5,-389 551.5,-389 551.5,-389 557.5,-389 563.5,-395 563.5,-401 563.5,-401 563.5,-416 563.5,-416 563.5,-422 557.5,-428 551.5,-428"/>
+<text text-anchor="start" x="268.5" y="-415.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">The main term cancels: m·R ≤ (log b)²·budget</text>
+<text text-anchor="start" x="369.5" y="-405.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">star_inequality</text>
+<text text-anchor="start" x="375" y="-396.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Proposition 4.3</text>
+</a>
+</g>
+</g>
+<!-- Data.integral_forms_long&#45;&gt;star_inequality -->
+<g id="edge6" class="edge">
+<title>Data.integral_forms_long&#45;&gt;star_inequality</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M740.9,-336.04C671.35,-351.01 573.64,-372.05 502.25,-387.42"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="501.32,-385.12 494.99,-388.99 502.35,-389.91 501.32,-385.12"/>
+</g>
+<!-- Data.enough_forms -->
+<g id="node5" class="node">
+<title>Data.enough_forms</title>
+<g id="a_node5"><a xlink:title="dim(columns) &gt; 0, D_rows &gt; 0, and there is a finite set t of translates with #t dim(columns) &lt;= 5 D_rows log(1 + b^2) and (1 &#45; 4/b^2) D_rows &lt;= dim(sum over s in t of range(projectedPoincare s)).">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M306,-266C306,-266 28,-266 28,-266 22,-266 16,-260 16,-254 16,-254 16,-239 16,-239 16,-233 22,-227 28,-227 28,-227 306,-227 306,-227 312,-227 318,-233 318,-239 318,-239 318,-254 318,-254 318,-260 312,-266 306,-266"/>
+<text text-anchor="start" x="30" y="-253.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">Few translates span all but 4/b² of the space</text>
+<text text-anchor="start" x="122" y="-243.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">Data.enough_forms</text>
+<text text-anchor="start" x="130" y="-234.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Proposition 12.3</text>
+</a>
+</g>
+</g>
+<!-- Data.exists_family_covolumeSq_le -->
+<g id="node6" class="node">
+<title>Data.exists_family_covolumeSq_le</title>
+<g id="a_node6"><a xlink:title="for every datum D: there exist n and rows y_1..y_n, linearly independent over C, with n &gt;= (1 &#45; 4/b^2) D_rows, IndexLe(y, delta) for some delta &lt;= 5 D_rows log(1 + b^2) budget, and covolume^2_sigma(Theta_1 o y) &lt;= exp(n (h_main &#45; m rem + log b . budget)) for every sigma.">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M576,-336C576,-336 196,-336 196,-336 190,-336 184,-330 184,-324 184,-324 184,-309 184,-309 184,-303 190,-297 196,-297 196,-297 576,-297 576,-297 582,-297 588,-303 588,-309 588,-309 588,-324 588,-324 588,-330 582,-336 576,-336"/>
+<text text-anchor="start" x="198" y="-323.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">Upper bound: almost D independent forms of small covolume</text>
+<text text-anchor="start" x="301.5" y="-313.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">Data.exists_family_covolumeSq_le</text>
+<text text-anchor="start" x="352" y="-304.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Proposition 4.2</text>
+</a>
+</g>
+</g>
+<!-- Data.enough_forms&#45;&gt;Data.exists_family_covolumeSq_le -->
+<g id="edge1" class="edge">
+<title>Data.enough_forms&#45;&gt;Data.exists_family_covolumeSq_le</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M226.84,-266.08C255.45,-274.96 289.8,-285.63 319.25,-294.77"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="318.82,-297.21 326.23,-296.94 320.27,-292.53 318.82,-297.21"/>
+</g>
+<!-- Data.exists_family_covolumeSq_le&#45;&gt;star_inequality -->
+<g id="edge2" class="edge">
+<title>Data.exists_family_covolumeSq_le&#45;&gt;star_inequality</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M390.77,-336.15C394.16,-349.42 398.76,-367.42 402.49,-382.02"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="400.13,-382.7 404.24,-388.88 404.88,-381.49 400.13,-382.7"/>
+</g>
+<!-- Data.finrank_rows_ne_zero -->
+<g id="node7" class="node">
+<title>Data.finrank_rows_ne_zero</title>
+<g id="a_node7"><a xlink:title="dim_ℂ rows ≠ 0.">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M394.5,-195C394.5,-195 209.5,-195 209.5,-195 203.5,-195 197.5,-189 197.5,-183 197.5,-183 197.5,-168 197.5,-168 197.5,-162 203.5,-156 209.5,-156 209.5,-156 394.5,-156 394.5,-156 400.5,-156 406.5,-162 406.5,-168 406.5,-168 406.5,-183 406.5,-183 406.5,-189 400.5,-195 394.5,-195"/>
+<text text-anchor="start" x="211.5" y="-182.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">The space of rows is not zero</text>
+<text text-anchor="start" x="236" y="-172.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">Data.finrank_rows_ne_zero</text>
+<text text-anchor="start" x="265" y="-163.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Proposition 12.3</text>
+</a>
+</g>
+</g>
+<!-- Data.finrank_rows_ne_zero&#45;&gt;Data.heightLe_volume_ratio_sq -->
+<g id="edge4" class="edge">
+<title>Data.finrank_rows_ne_zero&#45;&gt;Data.heightLe_volume_ratio_sq</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M406.56,-191.34C477.91,-201.48 573.17,-215 650.64,-226"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="650.33,-228.43 657.61,-226.99 651.02,-223.58 650.33,-228.43"/>
+</g>
+<!-- Data.finrank_rows_ne_zero&#45;&gt;Data.enough_forms -->
+<g id="edge3" class="edge">
+<title>Data.finrank_rows_ne_zero&#45;&gt;Data.enough_forms</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M265.47,-195.17C248.36,-203.92 227.86,-214.39 210.01,-223.52"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="208.68,-221.45 203.56,-226.81 210.91,-225.81 208.68,-221.45"/>
+</g>
+<!-- Data.ramifiedColumns_fill_rows -->
+<g id="node8" class="node">
+<title>Data.ramifiedColumns_fill_rows</title>
+<g id="a_node8"><a xlink:title="∀ c ∈ ℂ^×: the family s ↦ goodProjTranslate(s) ∘ poincare ∘ (c·ramifyingOp(univ)) spreads with error b⁻² (IsSpread): for every subspace F of the rows, with share φ = dim F/dim(rows), some s has dim(preimage of F) ≤ ((1 + φ)/2 + b⁻²)·dim(source).">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M470.5,-125C470.5,-125 133.5,-125 133.5,-125 127.5,-125 121.5,-119 121.5,-113 121.5,-113 121.5,-98 121.5,-98 121.5,-92 127.5,-86 133.5,-86 133.5,-86 470.5,-86 470.5,-86 476.5,-86 482.5,-92 482.5,-98 482.5,-98 482.5,-113 482.5,-113 482.5,-119 476.5,-125 470.5,-125"/>
+<text text-anchor="start" x="135.5" y="-112.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">Translates of the ramified forms spread over the rows</text>
+<text text-anchor="start" x="223" y="-102.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">Data.ramifiedColumns_fill_rows</text>
+<text text-anchor="start" x="265" y="-93.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Proposition 12.3</text>
+</a>
+</g>
+</g>
+<!-- Data.ramifiedColumns_fill_rows&#45;&gt;Data.finrank_rows_ne_zero -->
+<g id="edge7" class="edge">
+<title>Data.ramifiedColumns_fill_rows&#45;&gt;Data.finrank_rows_ne_zero</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M302,-125.08C302,-132.43 302,-140.99 302,-148.91"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="299.55,-148.94 302,-155.94 304.45,-148.94 299.55,-148.94"/>
+</g>
+<!-- Data.short_forms -->
+<g id="node9" class="node">
+<title>Data.short_forms</title>
+<g id="a_node9"><a xlink:title="there are a rational q &gt; 0 and B = q . projectedPoincare such that: (a) some S contained in the integral ramified columns spans the ramified columns (span S = V^ram) and |Theta_1(B_s phi)|^2_sigma &lt;= exp(h_main &#45; m rem + log b . budget) for all phi in S, s, sigma; (b) for every finite t in G and rows y_1..y_n each in B_s(integral ramified) with s in t, IndexLe(y, #t . dim(columns) . budget).">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M575.5,-266C575.5,-266 352.5,-266 352.5,-266 346.5,-266 340.5,-260 340.5,-254 340.5,-254 340.5,-239 340.5,-239 340.5,-233 346.5,-227 352.5,-227 352.5,-227 575.5,-227 575.5,-227 581.5,-227 587.5,-233 587.5,-239 587.5,-239 587.5,-254 587.5,-254 587.5,-260 581.5,-266 575.5,-266"/>
+<text text-anchor="start" x="354.5" y="-253.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">Integral forms whose lifts are short</text>
+<text text-anchor="start" x="421.5" y="-243.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">Data.short_forms</text>
+<text text-anchor="start" x="430" y="-234.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Proposition 5.1</text>
+</a>
+</g>
+</g>
+<!-- Data.short_forms&#45;&gt;Data.exists_family_covolumeSq_le -->
+<g id="edge8" class="edge">
+<title>Data.short_forms&#45;&gt;Data.exists_family_covolumeSq_le</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M442.69,-266.08C433.4,-274.18 422.42,-283.75 412.6,-292.31"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="410.95,-290.49 407.29,-296.94 414.17,-294.19 410.95,-290.49"/>
+</g>
+<!-- Filling.Fits.exists_translate_finrank_comap_le -->
+<g id="node10" class="node">
+<title>Filling.Fits.exists_translate_finrank_comap_le</title>
+<g id="a_node10"><a xlink:title="∀ unitary representation ρ, Q with ⟨ρ(s)Qe_y, Qe_x⟩ = c·A(x, s, y), c &gt; 0, R = ρ(Π g_i) for central idempotents with Re(1 − g_i)(1) ≤ b⁻⁸/2, rank R ≤ |G|·deg·mass: ∀ F ⊆ im R of share φ, ∃ s with dim (Rρ(s)Q)⁻¹F ≤ ½(1 + φ + 19b⁻⁴)·D_c.">
+<path fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2" d="M490,-55C490,-55 114,-55 114,-55 108,-55 102,-49 102,-43 102,-43 102,-28 102,-28 102,-22 108,-16 114,-16 114,-16 490,-16 490,-16 496,-16 502,-22 502,-28 502,-28 502,-43 502,-43 502,-49 496,-55 490,-55"/>
+<text text-anchor="start" x="116" y="-42.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">Filling: a translate cuts any subspace to about half its share</text>
+<text text-anchor="start" x="181" y="-32.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">Filling.Fits.exists_translate_finrank_comap_le</text>
+<text text-anchor="start" x="265" y="-23.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Proposition 12.3</text>
+</a>
+</g>
+</g>
+<!-- Filling.Fits.exists_translate_finrank_comap_le&#45;&gt;Data.ramifiedColumns_fill_rows -->
+<g id="edge9" class="edge">
+<title>Filling.Fits.exists_translate_finrank_comap_le&#45;&gt;Data.ramifiedColumns_fill_rows</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M302,-55.08C302,-62.43 302,-70.99 302,-78.91"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="299.55,-78.94 302,-85.94 304.45,-78.94 299.55,-78.94"/>
+</g>
+<!-- eventually_primeError_le_rpow&#45;&gt;New.grh -->
+<g id="edge11" class="edge">
+<title>eventually_primeError_le_rpow&#45;&gt;New.grh</title>
+<path fill="none" stroke="#6b7a8c" stroke-width="1.2" d="M458.6,-498.05C497.11,-512.45 550.52,-532.42 590.64,-547.42"/>
+<polygon fill="#6b7a8c" stroke="#6b7a8c" stroke-width="1.2" points="590.05,-549.82 597.46,-549.97 591.76,-545.23 590.05,-549.82"/>
+</g>
+<!-- star_inequality&#45;&gt;eventually_primeError_le_rpow -->
+<g id="edge14" class="edge">
+<title>star_inequality&#45;&gt;eventually_primeError_le_rpow</title>
+<path fill="none" stroke="#1f6f8b" stroke-width="1.8" d="M409,-428.08C409,-435.43 409,-443.99 409,-451.91"/>
+<polygon fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.8" points="406.55,-451.94 409,-458.94 411.45,-451.94 406.55,-451.94"/>
+</g>
+<!-- New.zeros_on_line -->
+<g id="node14" class="node">
+<title>New.zeros_on_line</title>
+<g id="a_node14"><a xlink:title="(∀ N ≥ 1, ∀ χ mod N, ∀ s with Re s &gt; 1/2 and (χ ≠ 1 or s ≠ 1): L(s, χ) ≠ 0) ⟹ ∀ N ≥ 1, ∀ χ mod N, ∀ s with 0 &lt; Re s &lt; 1: L(s, χ) = 0 ⟹ Re s = 1/2.">
+<path fill="#fdf1e6" stroke="#b5651d" stroke-width="1.3" stroke-dasharray="5,2" d="M632,-668C632,-668 318,-668 318,-668 312,-668 306,-662 306,-656 306,-656 306,-641 306,-641 306,-635 312,-629 318,-629 318,-629 632,-629 632,-629 638,-629 644,-635 644,-641 644,-641 644,-656 644,-656 644,-662 638,-668 632,-668"/>
+<text text-anchor="start" x="320" y="-655.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">Nontrivial zeros of every L(s, χ) have real part 1/2</text>
+<text text-anchor="start" x="430" y="-645.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">New.zeros_on_line</text>
+<text text-anchor="start" x="446" y="-636.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Theorem 1.1</text>
+</a>
+</g>
+</g>
+<!-- New.grh&#45;&gt;New.zeros_on_line -->
+<g id="edge15" class="edge">
+<title>New.grh&#45;&gt;New.zeros_on_line</title>
+<path fill="none" stroke="#b5651d" stroke-width="1.2" stroke-dasharray="5,2" d="M605.36,-589.14C580.53,-600.26 548.89,-614.42 523,-626.01"/>
+<polygon fill="#b5651d" stroke="#b5651d" stroke-width="1.2" points="521.94,-623.8 516.55,-628.9 523.94,-628.27 521.94,-623.8"/>
+<text text-anchor="start" x="571" y="-606.8" font-family="DejaVu Sans" font-size="9.00" fill="#b5651d">Main.lean</text>
+</g>
+<!-- New.zeta_zeros_on_line -->
+<g id="node15" class="node">
+<title>New.zeta_zeros_on_line</title>
+<g id="a_node15"><a xlink:title="(∀ N ≥ 1, ∀ χ mod N, ∀ s with Re s &gt; 1/2 and (χ ≠ 1 or s ≠ 1): L(s, χ) ≠ 0) ⟹ ∀ s ∈ ℂ: ζ(s) = 0, s ∉ {−2, −4, −6, ...}, s ≠ 1 ⟹ Re s = 1/2.">
+<path fill="#fdf1e6" stroke="#b5651d" stroke-width="1.3" stroke-dasharray="5,2" d="M962.5,-668C962.5,-668 677.5,-668 677.5,-668 671.5,-668 665.5,-662 665.5,-656 665.5,-656 665.5,-641 665.5,-641 665.5,-635 671.5,-629 677.5,-629 677.5,-629 962.5,-629 962.5,-629 968.5,-629 974.5,-635 974.5,-641 974.5,-641 974.5,-656 974.5,-656 974.5,-662 968.5,-668 962.5,-668"/>
+<text text-anchor="start" x="679.5" y="-655.2" font-family="DejaVu Sans" font-weight="bold" font-size="11.00">The Riemann hypothesis for the zeta function</text>
+<text text-anchor="start" x="762" y="-645.8" font-family="DejaVu Sans Mono" font-size="9.00" fill="#44546a">New.zeta_zeros_on_line</text>
+<text text-anchor="start" x="782" y="-636.8" font-family="DejaVu Sans" font-size="9.00" fill="#5d697b">Section 22 proof</text>
+</a>
+</g>
+</g>
+<!-- New.grh&#45;&gt;New.zeta_zeros_on_line -->
+<g id="edge16" class="edge">
+<title>New.grh&#45;&gt;New.zeta_zeros_on_line</title>
+<path fill="none" stroke="#b5651d" stroke-width="1.2" stroke-dasharray="5,2" d="M688.88,-589.14C713.86,-600.26 745.68,-614.42 771.72,-626.01"/>
+<polygon fill="#b5651d" stroke="#b5651d" stroke-width="1.2" points="770.82,-628.29 778.21,-628.9 772.81,-623.81 770.82,-628.29"/>
+<text text-anchor="start" x="743" y="-606.8" font-family="DejaVu Sans" font-size="9.00" fill="#b5651d">Main.lean</text>
+</g>
+</g>
+</svg>
+
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#1b2838">
+<text x="614.0" y="540.0" font-weight="bold">Legend</text>
+<text x="616.0" y="564.0">A</text>
+<line x1="628.0" y1="560.0" x2="672.0" y2="560.0" stroke="#1f6f8b" stroke-width="1.8"/>
+<path d="M672.0,560.0 l-8,-4 l0,8 z" fill="#1f6f8b"/>
+<text x="676.0" y="564.0">B</text>
+<text x="700.0" y="564.0">B depends on A</text>
+<rect x="616.0" y="573.0" width="70" height="14" rx="5" fill="#ffffff" stroke="#1f6f8b" stroke-width="2.2"/>
+<text x="700.0" y="584.0">construction-specific step (the paper&#x27;s term)</text>
+<rect x="616.0" y="593.0" width="70" height="14" rx="5" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="700.0" y="604.0">step built from classical methods</text>
+<text x="616.0" y="624.0">A</text>
+<line x1="628.0" y1="620.0" x2="672.0" y2="620.0" stroke="#b5651d" stroke-width="1.8" stroke-dasharray="5,3"/>
+<path d="M672.0,620.0 l-8,-4 l0,8 z" fill="#b5651d"/>
+<text x="676.0" y="624.0">B</text>
+<text x="700.0" y="624.0">Main.lean applies New.grh</text>
+<text x="614.0" y="646.0" fill="#5d697b" font-size="10">An arrow takes the style of the step it points to.</text>
+<text x="614.0" y="660.0" fill="#5d697b" font-size="10">R(x): error term of the weighted prime count (Section 2).</text>
+<text x="614.0" y="674.0" fill="#5d697b" font-size="10">Styles follow the paper; they are not a claim of priority.</text>
+</g>
+</svg>
