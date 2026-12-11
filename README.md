@@ -1,5 +1,9 @@
 # GRH, line by line
 
+[![DOI](https://zenodo.org/badge/github/1493289856.svg)](https://doi.org/10.5281/zenodo.25108399)
+
+Explorer online: https://MohBani.github.io/grh-line-by-line/map/EXPLORER.html
+
 In 2026 a proof of the generalized Riemann hypothesis for Dirichlet L-functions was completed and checked by the Lean proof assistant. Its last line, `New.grh`, says that for every Dirichlet character χ, the L-function L(s, χ) has no zero with real part greater than 1/2 (apart from the pole at s = 1 when χ is principal). The same project then derives, in a few lines, that all nontrivial zeros of these L-functions lie on the critical line, and in particular the Riemann hypothesis for the zeta function.
 
 The proof is Levent Alpöge's, with Claude (https://alpo.ge/remark.pdf). The compact Lean edition used here, grh-compact, is by Sernau and colleagues at Anthropic. "Covolumes and Dirichlet Zeros", a 289-page exposition published by Ulam (https://www.ulam.ai/research/grh_complete.pdf), tells the same argument in ordinary mathematics.
@@ -68,6 +72,12 @@ These are the 16 Annex I items whose step needs a substantial argument or result
 - The whole Lean project was rebuilt from source at the pinned commit (`lake build`, Lean v4.35.0, Mathlib 56a00585: 9,843 jobs, no errors), and `#print axioms LFunction_eq_zero_re` reports only Lean's standard axioms `propext`, `Classical.choice` and `Quot.sound`: nothing the theorem depends on uses `sorry` or an added axiom. tools/print_axioms.lean repeats the check (REFERENCE.md, Build and axiom check). The individual Lean files of this work were compiled when this work was built, not recompiled for this release. Most records link a file that carries the declaration's own proof text and imports its module; REFERENCE.md says exactly what each kind of file shows, and lists the small modifications made to the source text. The first line of each Lean file says it is modified "as described in REFERENCE.md": that description is in REFERENCE.md, Fragments.
 - The checks against the frozen source tree and the paper text run only when those are given to tools/validate.py (`--source`, `--paper`); a reader without them gets the internal checks only.
 - Statements and arguments in Annex I are written prose. The Lean text each item carries is the formal proof; where the prose and the Lean differ, the Lean is right. Some Mathlib lemma names cited in the prose have not been checked one by one.
+
+## How to cite
+
+Bani, M. (2026). GRH, line by line (2026-12-11). Zenodo. https://doi.org/10.5281/zenodo.25108400
+
+The DOI above is this release. To cite every release, use https://doi.org/10.5281/zenodo.25108399, which always resolves to the latest.
 
 ## Credits and licence
 
